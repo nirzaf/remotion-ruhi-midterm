@@ -1,4 +1,5 @@
 import React from 'react';
+import {Grade5Compositions} from "../grade5/Course";
 import { CalculateMetadataFunction, Composition, Still } from 'remotion';
 import {
   ChapterId,
@@ -42,6 +43,7 @@ export const RemotionRoot: React.FC = () => {
 
   return (
     <>
+      <Grade5Compositions />
       {/* 1. Complete Full-Length Educational Video (14–18 min Full HD 30fps) */}
       <Composition
         id="ScienceExplorerVideo"

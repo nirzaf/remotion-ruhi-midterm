@@ -1,0 +1,50 @@
+[
+  {
+    "file": "Unit01_Plant_Adaptations.mp4",
+    "frames": 28219,
+    "videoSeconds": 940.633333,
+    "audioSeconds": 940.633,
+    "captions": 154,
+    "quietChecks": 6,
+    "fullDecode": "passed",
+    "checks": 6,
+    "wpm": 119,
+    "clippedSamples": 154,
+    "spokenRmsDbfs": -15.6
+  },
+  {
+    "file": "Unit02_Living_Things_in_Danger.mp4",
+    "frames": 25211,
+    "videoSeconds": 840.366667,
+    "audioSeconds": 840.366,
+    "captions": 131,
+    "quietChecks": 5,
+    "fullDecode": "passed",
+    "checks": 5,
+    "wpm": 119.1,
+    "clippedSamples": 131,
+    "spokenRmsDbfs": -15.6
+  },
+  {
+    "file": "Unit03_Diet_and_Digestion.mp4",
+    "frames": 31199,
+    "videoSeconds": 1039.966667,
+    "audioSeconds": 1039.966667,
+    "captions": 169,
+    "quietChecks": 6,
+    "fullDecode": "passed",
+    "checks": 6,
+    "wpm": 116.1,
+    "clippedSamples": 169,
+    "spokenRmsDbfs": -15.6
+  },
+  {
+    "file": "Grade5_Science_FirstTerm_Units1-3.mp4",
+    "frames": 84629,
+    "videoSeconds": 2820.966667,
+    "audioSeconds": 2820.966667,
+    "captions": 454,
+    "quietChecks": 17,
+    "fullDecode": "passed"
+  }
+]

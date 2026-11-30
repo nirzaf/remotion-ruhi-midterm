@@ -14,12 +14,16 @@
     "audio:generate": "tsx scripts/generate-audio.ts",
     "audio:mix": "tsx scripts/mix-full-audio.ts",
     "render:full": "remotion render src/remotion/index.ts ScienceExplorerVideo public/deliverables/science-explorer-living-things.mp4",
-    "verify:render": "tsx scripts/verify-and-render.ts"
+    "verify:render": "tsx scripts/verify-and-render.ts",
+    "grade5:documents": "tsx scripts/grade5/documents.ts",
+    "grade5:render": "tsx scripts/grade5/render.ts",
+    "grade5:verify": "tsx scripts/grade5/verify.ts"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",
     "@remotion/bundler": "^4.0.547",
     "@remotion/cli": "^4.0.547",
+    "@remotion/media": "4.0.547",
     "@remotion/player": "^4.0.547",
     "@remotion/renderer": "^4.0.547",
     "@tailwindcss/vite": "^4.3.3",

@@ -1,0 +1,583 @@
+1
+00:00:00,000 --> 00:00:04,900
+Trace how a change to a habitat can affect a food chain.
+
+2
+00:00:05,067 --> 00:00:12,200
+An environmental change alters the conditions where organisms live.
+
+3
+00:00:12,367 --> 00:00:24,467
+Planting native trees or cleaning up a polluted pond can help
+wildlife by restoring shelter or improving water quality.
+
+4
+00:00:24,633 --> 00:00:30,833
+Cutting down and removing trees from
+a forest is called deforestation.
+
+5
+00:00:31,000 --> 00:00:36,500
+People may clear forest for wood or to make space to grow crops.
+
+6
+00:00:36,667 --> 00:00:44,233
+Pollution, forest fires and floods
+can also change habitats quickly.
+
+7
+00:00:44,400 --> 00:00:52,633
+Our simple forest model has trees, leaf eating
+caterpillars and birds that eat the caterpillars.
+
+8
+00:00:52,800 --> 00:00:57,300
+The arrows point from the food to the organism that eats it.
+
+9
+00:00:57,467 --> 00:01:01,767
+They show the direction energy passes along the chain.
+
+10
+00:01:01,933 --> 00:01:10,300
+Trees also provide branches where birds can build
+nests, and leaves where caterpillars can hide.
+
+11
+00:01:10,467 --> 00:01:14,733
+One part of a habitat can support several different needs.
+
+12
+00:01:14,900 --> 00:01:20,467
+Use paper trees, caterpillar counters and bird counters.
+
+13
+00:01:20,633 --> 00:01:24,967
+Put the counters wherever the trees offer food or shelter.
+
+14
+00:01:25,133 --> 00:01:30,133
+Remove half of the paper trees and leave the others in place.
+
+15
+00:01:30,300 --> 00:01:36,167
+Look for leaf patches and nesting places that have disappeared.
+
+16
+00:01:36,333 --> 00:01:45,033
+Caterpillars could have fewer leaves, and birds
+might have less food or fewer places to build nests.
+
+17
+00:01:45,200 --> 00:01:48,800
+Some animals might move to another area.
+
+18
+00:01:48,967 --> 00:01:52,767
+We observed paper spaces vanish in the model.
+
+19
+00:01:52,933 --> 00:01:56,833
+Changes in real animal numbers are predictions.
+
+20
+00:01:57,000 --> 00:02:08,300
+To find out what happens outdoors, compare similar plots and
+count insects or look for signs of nesting in the same season.
+
+21
+00:02:08,467 --> 00:02:11,767
+Repeating the visits gives more evidence.
+
+22
+00:02:11,933 --> 00:02:21,867
+Rainfall, other food sources and the animals' ability
+to move can all change what happens in a real forest.
+
+23
+00:02:22,033 --> 00:02:31,800
+If fewer caterpillars survive after trees are removed,
+what might happen to the birds that feed on them, and why?
+
+24
+00:02:31,967 --> 00:02:36,000
+Pause the video and answer in your own words.
+
+25
+00:02:45,167 --> 00:02:51,667
+Explain how fast changes affect food, shelter and movement.
+
+26
+00:02:51,833 --> 00:02:59,800
+In a forest fire, smoke can make breathing
+difficult and flames can injure animals.
+
+27
+00:02:59,967 --> 00:03:08,200
+When trees and bushes burn, wildlife may
+lose leaves, seeds and places to hide.
+
+28
+00:03:08,367 --> 00:03:13,200
+Some animals can fly or move to safer areas.
+
+29
+00:03:13,367 --> 00:03:18,767
+Others may be trapped or may have
+trouble finding food after the fire.
+
+30
+00:03:18,933 --> 00:03:26,967
+We can study these effects using drawings,
+with no flames and no real animals.
+
+31
+00:03:27,133 --> 00:03:32,033
+Build a channel in a tray using sand or modelling clay.
+
+32
+00:03:32,200 --> 00:03:37,633
+Make land on both sides and one side higher than the other.
+
+33
+00:03:37,800 --> 00:03:43,167
+Put a marker on the low bank for a
+burrow and on the higher bank for a tree.
+
+34
+00:03:43,333 --> 00:03:47,300
+Pour a little water into the channel and mark the level.
+
+35
+00:03:47,467 --> 00:03:53,600
+Then add water slowly in equal
+amounts to model rising river levels.
+
+36
+00:03:53,767 --> 00:03:59,433
+When the water reaches the top of
+the low bank, it spills onto land.
+
+37
+00:03:59,600 --> 00:04:05,767
+The burrow marker gets wet while the
+higher bank remains dry in our example.
+
+38
+00:04:05,933 --> 00:04:12,100
+A small mammal might climb or move to higher ground if it can.
+
+39
+00:04:12,267 --> 00:04:19,167
+A bird might fly away and still
+lose the nest or food it depends on.
+
+40
+00:04:19,333 --> 00:04:24,300
+Floodwater can also move soil and cover plants.
+
+41
+00:04:24,467 --> 00:04:30,633
+A tray gives us a way to see how height
+affects which places flood first.
+
+42
+00:04:30,800 --> 00:04:38,933
+Real riverbanks can break, soil can soak
+up water, and rivers can flow quickly.
+
+43
+00:04:39,100 --> 00:04:42,367
+Our tray leaves out those effects.
+
+44
+00:04:42,533 --> 00:04:47,567
+Try predicting what would change
+if both banks were the same height.
+
+45
+00:04:47,733 --> 00:04:57,300
+In the real world, areas of vegetation beside a
+river can give wildlife some shelter during changes.
+
+46
+00:04:57,467 --> 00:05:05,167
+During a flood, why might a bird and a small
+burrowing mammal face different dangers?
+
+47
+00:05:05,333 --> 00:05:09,200
+Pause the video and answer in your own words.
+
+48
+00:05:18,367 --> 00:05:23,600
+Choose a conservation action that deals with a particular threat.
+
+49
+00:05:23,767 --> 00:05:31,467
+Conservation means taking care of
+wildlife and the places where it lives.
+
+50
+00:05:31,633 --> 00:05:37,700
+A nature reserve or national park can protect important habitats.
+
+51
+00:05:37,867 --> 00:05:46,767
+Rangers may also help prevent poaching,
+the illegal hunting or capture of wildlife.
+
+52
+00:05:46,933 --> 00:05:53,433
+Elephants can be targeted for ivory
+tusks, and rhinos for their horns.
+
+53
+00:05:53,600 --> 00:06:01,967
+Protecting habitat and enforcing rules against illegal
+trade deal with different parts of the problem.
+
+54
+00:06:02,133 --> 00:06:06,933
+Look at two patches of woodland with a busy road between them.
+
+55
+00:06:07,100 --> 00:06:13,067
+Put an animal marker in one patch
+and its food or water in the other.
+
+56
+00:06:13,233 --> 00:06:15,567
+Trace a route between them.
+
+57
+00:06:15,733 --> 00:06:20,867
+On our before map, every direct route crosses traffic.
+
+58
+00:06:21,033 --> 00:06:29,000
+A land animal may turn back or risk a collision,
+even though the food can be quite close on the map.
+
+59
+00:06:29,167 --> 00:06:32,533
+Now add a planted bridge across the road.
+
+60
+00:06:32,700 --> 00:06:38,900
+Use short fences to guide animals away
+from traffic and towards the bridge.
+
+61
+00:06:39,067 --> 00:06:41,667
+Move the marker along the new route.
+
+62
+00:06:41,833 --> 00:06:46,867
+It can reach the other patch without crossing the driving lanes.
+
+63
+00:06:47,033 --> 00:06:51,600
+A tunnel can serve the same purpose in a different place.
+
+64
+00:06:51,767 --> 00:06:56,967
+Camera traps or tracks can show
+whether real animals use a crossing.
+
+65
+00:06:57,133 --> 00:07:00,467
+The animation predicts a possible route.
+
+66
+00:07:00,633 --> 00:07:07,967
+Protecting connected bamboo forest can help
+giant pandas move between feeding areas.
+
+67
+00:07:08,133 --> 00:07:16,400
+Forest protection can also help gorillas and Amur
+leopards where their habitats are threatened.
+
+68
+00:07:16,567 --> 00:07:21,700
+Sea turtles need safe nesting beaches and safer seas.
+
+69
+00:07:21,867 --> 00:07:30,567
+Measures such as guarding nests or reducing accidental
+capture in fishing gear address different risks.
+
+70
+00:07:30,733 --> 00:07:37,367
+For every species, ask which threat the action is meant to reduce.
+
+71
+00:07:37,533 --> 00:07:44,500
+How does a wildlife corridor help
+animals if a road divides their habitat?
+
+72
+00:07:44,667 --> 00:07:48,633
+Pause the video and answer in your own words.
+
+73
+00:07:57,800 --> 00:08:05,133
+Compare extinction risk terms and
+explain how evidence informs protection.
+
+74
+00:08:05,300 --> 00:08:11,400
+An endangered species faces a very
+high risk of extinction in the wild.
+
+75
+00:08:11,567 --> 00:08:17,400
+A critically endangered species faces an extremely high risk.
+
+76
+00:08:17,567 --> 00:08:20,700
+Both can still have living members.
+
+77
+00:08:20,867 --> 00:08:24,533
+Extinct means that there are no living members left.
+
+78
+00:08:24,700 --> 00:08:28,433
+Scientists look at more than a single count.
+
+79
+00:08:28,600 --> 00:08:38,100
+They consider changes in numbers, the area where the
+species lives and how quickly the threats are growing.
+
+80
+00:08:38,267 --> 00:08:43,833
+The Pinta giant tortoise lived on an island in the Galápagos.
+
+81
+00:08:44,000 --> 00:08:50,333
+Tortoises were hunted, and introduced
+goats damaged the plants they depended on.
+
+82
+00:08:50,500 --> 00:08:57,967
+The last known Pinta giant tortoise,
+Lonesome George, died in twenty twelve.
+
+83
+00:08:58,133 --> 00:09:05,867
+Draw the links from the threats, to fewer
+animals or less food, to the final loss.
+
+84
+00:09:06,033 --> 00:09:12,533
+It shows why conservation work needs
+to begin while living animals remain.
+
+85
+00:09:12,700 --> 00:09:27,733
+Pearson's answer key records eleven hundred and fourteen wild giant
+pandas for a survey from nineteen seventy four to nineteen seventy seven.
+
+86
+00:09:27,900 --> 00:09:31,833
+Put the dates next to the number on a timeline.
+
+87
+00:09:32,000 --> 00:09:36,167
+That tells us which survey the figure describes.
+
+88
+00:09:36,333 --> 00:09:45,467
+If we compared it with another survey, we would
+also check the areas surveyed and the methods.
+
+89
+00:09:45,633 --> 00:09:51,567
+An old count cannot tell us by itself
+how many animals live there today.
+
+90
+00:09:51,733 --> 00:09:58,433
+Imagine a group of researchers studying
+a forest animal whose range has shrunk.
+
+91
+00:09:58,600 --> 00:10:06,000
+They could map the remaining forest and
+look for tracks, nests or camera images.
+
+92
+00:10:06,167 --> 00:10:11,900
+Repeat observations help them see
+whether the range is still shrinking.
+
+93
+00:10:12,067 --> 00:10:14,867
+Then they can match a plan to the danger.
+
+94
+00:10:15,033 --> 00:10:20,567
+If animals cannot reach new habitat, a corridor may help.
+
+95
+00:10:20,733 --> 00:10:25,267
+If they are hunted, other measures will be needed too.
+
+96
+00:10:25,433 --> 00:10:33,100
+How could protecting habitat help an endangered
+species while being too late for an extinct one?
+
+97
+00:10:33,267 --> 00:10:37,167
+Pause the video and answer in your own words.
+
+98
+00:10:46,333 --> 00:10:54,100
+Explain how fossils form, what they
+reveal and how layers give relative ages.
+
+99
+00:10:54,267 --> 00:10:59,200
+A fossil is preserved evidence of life from long ago.
+
+100
+00:10:59,367 --> 00:11:03,033
+Imagine a fish sinking after it dies.
+
+101
+00:11:03,200 --> 00:11:06,600
+Sand and mud settle on the remains.
+
+102
+00:11:06,767 --> 00:11:10,000
+Soft parts usually decay or are eaten.
+
+103
+00:11:10,167 --> 00:11:16,567
+Hard parts such as bones may last long
+enough to be buried by more sediment.
+
+104
+00:11:16,733 --> 00:11:18,633
+This can protect them.
+
+105
+00:11:18,800 --> 00:11:24,800
+Sometimes minerals replace parts of
+the remains or fill spaces in them.
+
+106
+00:11:24,967 --> 00:11:29,500
+Sometimes the organism leaves an impression instead.
+
+107
+00:11:29,667 --> 00:11:33,300
+Put a few firm sweets on a slice of bread.
+
+108
+00:11:33,467 --> 00:11:37,967
+Let each sweet represent a hard part of an organism.
+
+109
+00:11:38,133 --> 00:11:43,400
+Cover them with more slices to represent more layers of sediment.
+
+110
+00:11:43,567 --> 00:11:48,900
+Put a clean board or sheet between the bread and a heavy book.
+
+111
+00:11:49,067 --> 00:11:54,700
+Press the layers together on a stable table with an adult helping.
+
+112
+00:11:54,867 --> 00:11:59,833
+Remove the book and gently lift the bread away from the sweets.
+
+113
+00:12:00,000 --> 00:12:03,267
+You may see dents in the bread around the sweets.
+
+114
+00:12:03,433 --> 00:12:11,733
+Their shape can help you work out what was pressed
+into the slice, even after the sweets are taken away.
+
+115
+00:12:11,900 --> 00:12:18,967
+The model represents burial and pressure
+and shows how an imprint can hold a shape.
+
+116
+00:12:19,133 --> 00:12:21,000
+It takes minutes.
+
+117
+00:12:21,167 --> 00:12:30,067
+Real fossils can involve decay, minerals and
+gradual rock formation over very long periods.
+
+118
+00:12:30,233 --> 00:12:32,633
+Pressed bread remains bread.
+
+119
+00:12:32,800 --> 00:12:36,433
+Watch layers settle above our buried fish.
+
+120
+00:12:36,600 --> 00:12:43,133
+Over long periods, pressure and minerals
+can help turn sediment into rock.
+
+121
+00:12:43,300 --> 00:12:50,233
+In a stack that has stayed in order, a layer
+below is older than the layer above it.
+
+122
+00:12:50,400 --> 00:12:56,033
+This gives relative age, which is the order of events.
+
+123
+00:12:56,200 --> 00:12:59,367
+It gives no exact number of years.
+
+124
+00:12:59,533 --> 00:13:04,333
+Folds, faults or erosion can complicate what we see.
+
+125
+00:13:04,500 --> 00:13:09,433
+A tail and fins can suggest that an animal swam.
+
+126
+00:13:09,600 --> 00:13:19,867
+Sharp teeth may suggest it ate other animals, especially
+when scientists see similar features in living animals.
+
+127
+00:13:20,033 --> 00:13:23,800
+A footprint can show where an animal walked.
+
+128
+00:13:23,967 --> 00:13:31,200
+Different fossils found in the same rock can help
+tell us what the ancient habitat might have been like.
+
+129
+00:13:31,367 --> 00:13:36,967
+Scientists build the explanation by putting several clues together.
+
+130
+00:13:37,133 --> 00:13:47,033
+If a fossil fish is under a fossil shell in undisturbed
+rock layers, what can you infer about their relative ages?
+
+131
+00:13:47,200 --> 00:13:51,200
+Pause the video and answer in your own words.

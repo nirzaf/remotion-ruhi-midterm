@@ -8,6 +8,7 @@
         "@google/genai": "^3.6.1",
         "@remotion/bundler": "^4.0.547",
         "@remotion/cli": "^4.0.547",
+        "@remotion/media": "4.0.547",
         "@remotion/player": "^4.0.547",
         "@remotion/renderer": "^4.0.547",
         "@tailwindcss/vite": "^4.3.3",

@@ -81,3 +81,7 @@ Available Composition IDs in `src/remotion/Root.tsx`:
 - `SpecialRevision`
 - `MemoryMapFinale`
 - `VideoThumbnail` (1920×1080 PNG still)
+
+## Grade 5 Science — First Term
+
+The Grade 5 course is under **Grade5-Science** in Remotion Studio. It has three standalone units and a combined composition. See [the Grade 5 delivery folder](grade5-delivery/README.md) for editing, narration regeneration, export and source coverage.
