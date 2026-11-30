@@ -12,6 +12,7 @@
     "lint": "tsc --noEmit",
     "remotion:studio": "remotion studio src/remotion/index.ts",
     "audio:generate": "tsx scripts/generate-audio.ts",
+    "audio:mix": "tsx scripts/mix-full-audio.ts",
     "render:full": "remotion render src/remotion/index.ts ScienceExplorerVideo public/deliverables/science-explorer-living-things.mp4",
     "verify:render": "tsx scripts/verify-and-render.ts"
   },

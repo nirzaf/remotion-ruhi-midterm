@@ -1,9 +1,13 @@
 import 'dotenv/config';
+import { execSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
-import { GoogleGenAI } from '@google/genai';
 import { buildAllNarrationItems } from '../src/data/audioManifest';
 import { DEFAULT_VIDEO_CONFIG, VIDEO_FPS } from '../src/data/configSchema';
+
+const VERTEX_PROJECT_ID = process.env.GOOGLE_CLOUD_PROJECT || 'gen-lang-client-0139848869';
+const VERTEX_LOCATION = process.env.GOOGLE_CLOUD_LOCATION || 'us-central1';
+const VERTEX_TTS_MODEL = 'gemini-2.5-flash-tts';
 
 const ROOT = process.cwd();
 const AUDIO_DIR = path.join(ROOT, 'public', 'audio');
@@ -163,54 +167,136 @@ function readWavDurationSec(filePath: string): number {
   return Number(((buf.length - 44) / Math.max(1, byteRate)).toFixed(2));
 }
 
+/**
+ * Wraps raw signed 16-bit little-endian mono PCM bytes in a standard 44-byte RIFF WAV header.
+ */
+function wrapPcmAsWav(pcm: Buffer, sampleRate = 24000): Buffer {
+  const numChannels = 1;
+  const bitsPerSample = 16;
+  const byteRate = (sampleRate * numChannels * bitsPerSample) / 8;
+  const blockAlign = (numChannels * bitsPerSample) / 8;
+  const dataSize = pcm.length;
+  const header = Buffer.alloc(44);
+
+  header.write('RIFF', 0);
+  header.writeUInt32LE(36 + dataSize, 4);
+  header.write('WAVE', 8);
+  header.write('fmt ', 12);
+  header.writeUInt32LE(16, 16);
+  header.writeUInt16LE(1, 20); // PCM
+  header.writeUInt16LE(numChannels, 22);
+  header.writeUInt32LE(sampleRate, 24);
+  header.writeUInt32LE(byteRate, 28);
+  header.writeUInt16LE(blockAlign, 32);
+  header.writeUInt16LE(bitsPerSample, 34);
+  header.write('data', 36);
+  header.writeUInt32LE(dataSize, 40);
+
+  return Buffer.concat([header, pcm]);
+}
+
+/**
+ * Ensures audio bytes start with a valid RIFF WAV header, wrapping raw PCM (e.g. audio/L16) if needed.
+ */
+function ensureWavBuffer(raw: Buffer, mimeType?: string): Buffer {
+  if (raw.length >= 4 && raw.subarray(0, 4).toString('ascii') === 'RIFF') {
+    return raw;
+  }
+  const rateMatch = mimeType?.match(/rate=(\d+)/i);
+  const sampleRate = rateMatch ? Number(rateMatch[1]) : 24000;
+  return wrapPcmAsWav(raw, Number.isFinite(sampleRate) && sampleRate > 0 ? sampleRate : 24000);
+}
+
+function getGcloudAccessToken(): string | null {
+  try {
+    const token = execSync('gcloud auth print-access-token', {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'pipe'],
+    }).trim();
+    return token || null;
+  } catch {
+    return null;
+  }
+}
+
 async function synthesizeClipWithRetry(
-  ai: GoogleGenAI,
+  tokenRef: { value: string },
   id: string,
   text: string,
   outPath: string,
   attempt = 1
 ): Promise<boolean> {
+  const endpoint = `https://${VERTEX_LOCATION}-aiplatform.googleapis.com/v1beta1/projects/${VERTEX_PROJECT_ID}/locations/${VERTEX_LOCATION}/publishers/google/models/${VERTEX_TTS_MODEL}:generateContent`;
   try {
-    const response = await ai.models.generateContent({
-      model: 'gemini-3.8-flash-lite-tts',
-      contents: [
-        {
-          role: 'user',
-          parts: [
-            {
-              text,
-              speechMetadata: {
-                style:
-                  'Warm, cheerful, gentle female Grade 1 primary school teacher speaking slowly and clearly with encouraging expression for six-year-old children',
-              },
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${tokenRef.value}`,
+        'x-goog-user-project': VERTEX_PROJECT_ID,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        contents: [
+          {
+            role: 'user',
+            parts: [{ text }],
+          },
+        ],
+        generationConfig: {
+          responseModalities: ['AUDIO'],
+          speechConfig: {
+            voiceConfig: {
+              prebuiltVoiceConfig: { voiceName: 'Kore' },
             },
-          ],
-        },
-      ],
-      config: {
-        responseModalities: ['AUDIO'],
-        speechConfig: {
-          voiceConfig: {
-            prebuiltVoiceConfig: { voiceName: 'Kore' },
           },
         },
-      },
+      }),
     });
 
-    const base64Audio = response.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
+    if (!res.ok) {
+      const errBody = await res.text();
+      if (res.status === 401 && attempt < 5) {
+        const refreshed = getGcloudAccessToken();
+        if (refreshed) {
+          tokenRef.value = refreshed;
+        }
+      }
+      const retryable = res.status === 401 || res.status === 429 || res.status >= 500;
+      if (retryable && attempt < 5) {
+        const waitMs = 1500 * Math.pow(2, attempt - 1);
+        console.warn(`Retry ${attempt}/5 for ${id} after ${waitMs}ms (HTTP ${res.status})`);
+        await new Promise((r) => setTimeout(r, waitMs));
+        return synthesizeClipWithRetry(tokenRef, id, text, outPath, attempt + 1);
+      }
+      throw new Error(`HTTP ${res.status}: ${errBody.slice(0, 300)}`);
+    }
+
+    const response = (await res.json()) as {
+      candidates?: Array<{
+        content?: {
+          parts?: Array<{
+            inlineData?: { data?: string; mimeType?: string };
+          }>;
+        };
+      }>;
+    };
+
+    const inlineData = response.candidates?.[0]?.content?.parts?.[0]?.inlineData;
+    const base64Audio = inlineData?.data;
     if (!base64Audio) {
       throw new Error(`No audio returned for ${id}`);
     }
-    const wavBuffer = Buffer.from(base64Audio, 'base64');
+    const rawBuffer = Buffer.from(base64Audio, 'base64');
+    const wavBuffer = ensureWavBuffer(rawBuffer, inlineData?.mimeType);
     fs.writeFileSync(outPath, wavBuffer);
     return true;
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);
-    if (attempt < 3) {
-      const waitMs = 1500 * attempt;
-      console.warn(`Retry ${attempt}/3 for ${id} after ${waitMs}ms (${msg})`);
+    if (attempt < 5 && !msg.startsWith('HTTP 400') && !msg.startsWith('HTTP 403') && !msg.startsWith('HTTP 404')) {
+      const waitMs = 1500 * Math.pow(2, attempt - 1);
+      console.warn(`Retry ${attempt}/5 for ${id} after ${waitMs}ms (${msg})`);
       await new Promise((r) => setTimeout(r, waitMs));
-      return synthesizeClipWithRetry(ai, id, text, outPath, attempt + 1);
+      return synthesizeClipWithRetry(tokenRef, id, text, outPath, attempt + 1);
     }
     console.error(`Failed to synthesize ${id}: ${msg}`);
     return false;
@@ -235,20 +321,15 @@ async function main() {
   const items = buildAllNarrationItems();
   const durations: Record<string, number> = {};
 
-  const apiKey = process.env.GEMINI_API_KEY;
-  if (!apiKey || apiKey === 'MY_GEMINI_API_KEY') {
-    console.warn('GEMINI_API_KEY is not configured; skipping remote TTS clip synthesis.');
+  const accessToken = getGcloudAccessToken();
+  if (!accessToken) {
+    console.warn('gcloud access token unavailable; skipping remote TTS clip synthesis.');
   } else {
-    const ai = new GoogleGenAI({
-      apiKey,
-      httpOptions: {
-        headers: {
-          'User-Agent': 'aistudio-build',
-        },
-      },
-    });
-
-    const concurrency = 4;
+    console.log(
+      `Synthesizing ${items.length} narration clips via Vertex AI (${VERTEX_PROJECT_ID}, ${VERTEX_LOCATION}, ${VERTEX_TTS_MODEL})...`
+    );
+    const tokenRef = { value: accessToken };
+    const concurrency = 3;
     let completed = 0;
     const queue = [...items];
 
@@ -262,7 +343,7 @@ async function main() {
           completed++;
           continue;
         }
-        const ok = await synthesizeClipWithRetry(ai, item.id, item.text, outPath);
+        const ok = await synthesizeClipWithRetry(tokenRef, item.id, item.text, outPath);
         if (ok && fs.existsSync(outPath)) {
           durations[item.id] = readWavDurationSec(outPath);
         }

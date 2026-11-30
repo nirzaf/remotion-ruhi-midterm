@@ -6,3 +6,5 @@ coverage/
 *.log
 .env*
 !.env.example
+public/audio/full-mix.wav
+public/deliverables/science-explorer-video-only.mp4

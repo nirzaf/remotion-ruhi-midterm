@@ -1,0 +1,163 @@
+name: Build and Release Video
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: 'Release tag (optional; defaults to vYYYY.MM.DD-runN)'
+        required: false
+        default: ''
+        type: string
+      draft_release:
+        description: 'Create as a draft GitHub Release'
+        required: false
+        default: false
+        type: boolean
+      crf:
+        description: 'H.264 CRF quality (lower = higher quality, larger file)'
+        required: false
+        default: '23'
+        type: string
+      x264_preset:
+        description: 'x264 encoding preset'
+        required: false
+        default: 'veryfast'
+        type: choice
+        options:
+          - veryfast
+          - fast
+          - medium
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-release:
+    name: Build, Render & Release MP4
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.5'
+
+      - name: Cache Remotion headless browser
+        uses: actions/cache@v4
+        with:
+          path: |
+            node_modules/.remotion
+            ~/.cache/remotion
+          key: ${{ runner.os }}-remotion-${{ hashFiles('bun.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-remotion-
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Ensure FFmpeg is installed
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          ffmpeg -version | head -n 2
+
+      - name: Typecheck and build web studio
+        run: |
+          bun run lint
+          bun run build
+
+      - name: Ensure Remotion browser
+        run: bunx remotion browser ensure
+
+      - name: Audit timeline and refresh SRT subtitles
+        run: bunx tsx scripts/verify-and-render.ts audit
+
+      - name: Pre-mix full timeline audio track
+        run: bun run audio:mix
+
+      - name: Render video-only MP4
+        env:
+          CRF: ${{ inputs.crf || '23' }}
+          X264_PRESET: ${{ inputs.x264_preset || 'veryfast' }}
+        run: |
+          bunx remotion render src/remotion/index.ts ScienceExplorerVideo \
+            public/deliverables/science-explorer-video-only.mp4 \
+            --muted \
+            --crf="$CRF" \
+            --x264-preset="$X264_PRESET" \
+            --concurrency=100%
+
+      - name: Mux video and pre-mixed audio into final MP4
+        run: |
+          ffmpeg -y \
+            -i public/deliverables/science-explorer-video-only.mp4 \
+            -i public/audio/full-mix.wav \
+            -c:v copy \
+            -c:a aac -b:a 192k \
+            -movflags +faststart \
+            -shortest \
+            public/deliverables/science-explorer-living-things.mp4
+
+      - name: Verify final MP4 and clean temporary intermediates
+        run: |
+          ls -lh public/deliverables/science-explorer-living-things.mp4
+          ffprobe -v error -show_format -show_streams public/deliverables/science-explorer-living-things.mp4
+          rm -f public/deliverables/science-explorer-video-only.mp4 public/audio/full-mix.wav
+
+      - name: Upload workflow deliverables artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: science-explorer-deliverables
+          retention-days: 14
+          path: |
+            public/deliverables/science-explorer-living-things.mp4
+            public/subtitles/science-explorer-living-things.srt
+            public/deliverables/thumbnail.png
+            public/deliverables/narration-script.txt
+
+      - name: Publish GitHub Release with MP4 asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_TAG: ${{ inputs.release_tag }}
+          DRAFT_RELEASE: ${{ inputs.draft_release }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            TAG="${{ github.ref_name }}"
+          elif [ -n "$INPUT_TAG" ]; then
+            TAG="$INPUT_TAG"
+          else
+            TAG="v$(date -u +%Y.%m.%d)-run${{ github.run_number }}"
+          fi
+
+          ASSETS=(
+            "public/deliverables/science-explorer-living-things.mp4"
+            "public/subtitles/science-explorer-living-things.srt"
+            "public/deliverables/thumbnail.png"
+            "public/deliverables/narration-script.txt"
+          )
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${ASSETS[@]}" --clobber
+          else
+            DRAFT_FLAG=""
+            if [ "$DRAFT_RELEASE" = "true" ]; then
+              DRAFT_FLAG="--draft"
+            fi
+            gh release create "$TAG" "${ASSETS[@]}" \
+              $DRAFT_FLAG \
+              --title "Science Explorer — Living Things ($TAG)" \
+              --generate-notes
+          fi

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:13:31.016Z",
+  "generatedAt": "2026-11-30T09:22:20.300Z",
   "resolution": "1920x1080",
   "fps": 30,
   "audit": {
@@ -46,21 +46,12 @@
     "duplicateQuestionIds": [],
     "countdownStartsAfterPrompt": true,
     "answerHiddenDuringThinking": true,
-    "durationMinutes": 22.52,
-    "totalFrames": 40535,
+    "durationMinutes": 28.96,
+    "totalFrames": 52127,
     "subtitleCount": 420,
-    "generatedAudioCount": 0,
+    "generatedAudioCount": 97,
     "totalAudioClips": 97
   },
-  "renderedStills": [
-    "thumbnail.png",
-    "stills/01-opening-intro.png",
-    "stills/02-chapter1-title.png",
-    "stills/03-q1-thinking-hidden.png",
-    "stills/04-q27-cotton-wool-reveal.png",
-    "stills/05-q35-stem-labels-hidden.png",
-    "stills/06-memory-map.png",
-    "stills/07-final-completion.png"
-  ],
+  "renderedStills": [],
   "renderedVideos": []
 }
