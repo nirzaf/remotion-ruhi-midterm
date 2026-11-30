@@ -3,10 +3,12 @@ import {readFileSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 import {combined, FPS, THINK_FRAMES, units} from '../../src/grade5/content';
 import {timelineFor, total, type Segment} from '../../src/grade5/timeline';
+import {deliveryFolder, exportFolder, videoName} from './export-paths';
 
 const ffmpeg = process.env.FFMPEG ?? 'ffmpeg';
 const ffprobe = process.env.FFPROBE ?? 'ffprobe';
-const folder = path.resolve('grade5-delivery');
+const exportId = process.env.GRADE5_EXPORT_ID;
+const folder = exportFolder(exportId);
 const files = [...units,combined];
 const indices = process.argv[2] ? process.argv.slice(2).map(n=>Number(n)-1) : [0,1,2,3];
 
@@ -40,7 +42,8 @@ function pcmForUnit(unit:number, timeline:Segment[]) {
 }
 async function validate(index:number) {
   const base=files[index].file;
-  const file=path.join(folder,base+'.mp4');
+  const filename=videoName(base, exportId);
+  const file=path.join(folder,filename);
   const timeline=timelineFor(index===3?0:index+1);
   const expected=total(timeline);
   const data=JSON.parse(execFileSync(ffprobe,['-v','error','-show_streams','-show_format','-of','json',file],{encoding:'utf8'}));
@@ -48,7 +51,7 @@ async function validate(index:number) {
   if(video.codec_name!=='h264'||video.width!==1920||video.height!==1080||video.avg_frame_rate!=='30/1'||Number(video.nb_frames)!==expected||
      audio.codec_name!=='aac'||Math.abs(Number(audio.duration)-expected/FPS)>.05)throw new Error(`Bad streams in ${base}`);
   const cues=timeline.filter(s=>!s.quiet);
-  const blocks=readFileSync(path.join(folder,'subtitles',base+'.srt'),'utf8').trim().split('\n\n');
+  const blocks=readFileSync(path.join(deliveryFolder,'subtitles',base+'.srt'),'utf8').trim().split('\n\n');
   if(blocks.length!==cues.length)throw new Error(`Cue count mismatch in ${base}`);
   const ms=(t:string)=>{
     const [h,m,s,x]=t.split(/[:,]/).map(Number);
@@ -76,7 +79,7 @@ async function validate(index:number) {
     child.on('error',reject);
     child.on('exit',code=>code===0?resolve():reject(new Error(`Decode failed for ${base}`)));
   });
-  const result={file:base+'.mp4',frames:expected,videoSeconds:Number(video.duration),audioSeconds:Number(audio.duration),
+  const result={file:filename,frames:expected,videoSeconds:Number(video.duration),audioSeconds:Number(audio.duration),
     captions:blocks.length,quietChecks:timeline.filter(s=>s.quiet).length,fullDecode:'passed',...(index<3?pcmForUnit(index+1,timeline):{})};
   console.log(result);
   return result;

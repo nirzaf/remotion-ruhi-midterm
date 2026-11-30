@@ -12,6 +12,8 @@ public/deliverables/science-explorer-video-only.mp4
 # Rendered Grade 5 video exports (regenerate with the course render command).
 /grade5-delivery/*.mp4
 /grade5-delivery/*.mp4.tmp
+/grade5-delivery/exports/
+/public/grade5/.vertex-*/
 
 # The parent answer guide is supplied privately.
 /grade5-delivery/parent/

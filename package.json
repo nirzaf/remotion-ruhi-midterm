@@ -17,7 +17,8 @@
     "verify:render": "tsx scripts/verify-and-render.ts",
     "grade5:documents": "tsx scripts/grade5/documents.ts",
     "grade5:render": "tsx scripts/grade5/render.ts",
-    "grade5:verify": "tsx scripts/grade5/verify.ts"
+    "grade5:verify": "tsx scripts/grade5/verify.ts",
+    "grade5:narrate:vertex": "python3 scripts/grade5/narrate-vertex.py"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",

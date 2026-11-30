@@ -30,4 +30,4 @@ bun run grade5:render
 bun run grade5:verify
 ```
 
-The exports can also be made one unit at a time with `bun run grade5:render 1`, then `2` and `3`. Run `bun run grade5:render --join` to assemble the combined film from the standalone exports. The verification run used FFmpeg 9.0.2 and FFprobe 7.1. The MP4s include captions burned into the picture. The four SRT files are supplied separately.
+For new exports, set `GRADE5_EXPORT_ID` to the batch ID printed by the renderer before running `grade5:verify`. See the [delivery index](README.md) for rendering units separately and joining them. The verification run used FFmpeg 9.0.2 and FFprobe 7.1. The MP4s include captions burned into the picture. The four SRT files are supplied separately.

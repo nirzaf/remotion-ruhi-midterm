@@ -1,15 +1,13 @@
 import {execFileSync, spawn} from 'node:child_process';
-import {accessSync, copyFileSync, mkdirSync, mkdtempSync, readdirSync, renameSync, rmSync, writeFileSync} from 'node:fs';
+import {accessSync, copyFileSync, existsSync, linkSync, mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync} from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {bundle} from '@remotion/bundler';
 import {renderFrames, selectComposition} from '@remotion/renderer';
 import {combined, FPS, units} from '../../src/grade5/content';
 import {sampleFrames, timelines, total} from '../../src/grade5/timeline';
+import {createExportId, exportFolder, videoName} from './export-paths';
 
-const temp = mkdtempSync(path.join(os.tmpdir(), 'grade5-render-'));
-const output = path.resolve('grade5-delivery');
-mkdirSync(output, {recursive:true});
 const ffmpeg = process.env.FFMPEG ?? 'ffmpeg';
 const ffprobe = process.env.FFPROBE ?? 'ffprobe';
 const browserExecutable = process.env.CHROME_BIN || undefined;
@@ -17,8 +15,25 @@ const reuse = process.env.GRADE5_REUSE_STILLS;
 const replacements = new Set(process.env.GRADE5_REPLACE_LESSONS?.split(',') ?? []);
 const browserConcurrency = Number(process.env.GRADE5_BROWSER_CONCURRENCY ?? 2);
 const encodeThreads = process.env.GRADE5_ENCODE_THREADS ?? '4';
-const selected = process.argv.slice(2).map(Number);
-if (process.argv[2]!=='--join' && selected.some(n=>![1,2,3].includes(n))) throw new Error('Only unit numbers 1, 2 and 3 are supported');
+const args = process.argv.slice(2);
+const joining = args.length === 1 && args[0] === '--join';
+const selected = joining ? [] : args.map(Number);
+if (selected.some(n => ![1, 2, 3].includes(n)) || new Set(selected).size !== selected.length) {
+  throw new Error('Specify distinct unit numbers 1, 2 and 3, or pass --join.');
+}
+const requestedId = process.env.GRADE5_EXPORT_ID;
+if (joining && !requestedId) throw new Error('Set GRADE5_EXPORT_ID to the unit render batch before using --join.');
+const exportId = requestedId ?? createExportId();
+const output = exportFolder(exportId);
+const targetFor = (base: string) => path.join(output, videoName(base, exportId));
+const targets = joining ? [combined.file] : selected.length ? selected.map(n => units[n - 1].file) : [...units.map(unit => unit.file), combined.file];
+const existing = targets.map(targetFor).find(existsSync);
+if (existing) throw new Error(`An export already exists: ${existing}. Use a new GRADE5_EXPORT_ID to render it again.`);
+
+mkdirSync(output, {recursive:true});
+const temp = mkdtempSync(path.join(os.tmpdir(), 'grade5-render-'));
+const staging = mkdtempSync(path.join(output, '.render-'));
+console.log(`Grade 5 export batch: ${exportId}`);
 
 function transcode(args: string[]) {
   return new Promise<void>((resolve, reject) => {
@@ -88,7 +103,7 @@ async function renderUnits(selection: number[]) {
     ]);
     writeFileSync(concat,['ffconcat version 1.0',...manifest,listRow(path.join(dir,images.at(-1)!)),'option framerate 30',''].join('\n'));
     const intermediate=path.join(dir,'encoded.mp4');
-    const target=path.join(output,unit.file+'.mp4');
+    const target=targetFor(unit.file);
     const encode=transcode([
       '-f','concat','-safe','0','-i',concat,'-i',audioFile(number),
       '-map','0:v:0','-map','1:a:0','-frames:v',String(length),'-r','30','-fps_mode','cfr',
@@ -97,9 +112,9 @@ async function renderUnits(selection: number[]) {
     ]).then(()=>{
       verifyLength(intermediate,length);
       // Moving through an output staging file also works if /tmp is on a different filesystem.
-      const staged=target+'.tmp';
-      execFileSync('cp',[intermediate,staged]);
-      renameSync(staged,target);
+      const staged=path.join(staging,videoName(unit.file, exportId));
+      copyFileSync(intermediate,staged);
+      linkSync(staged,target);
       console.log(`Unit ${number}: ${target}`);
     });
     encodes.push(encode);
@@ -111,12 +126,12 @@ async function joinUnits() {
   const videoList=path.join(temp,'units.ffconcat');
   const wavList=path.join(temp,'narration.ffconcat');
   const audioTrack=process.env.GRADE5_COMBINED_AUDIO;
-  const paths=units.map(u=>path.join(output,u.file+'.mp4'));
+  const paths=units.map(u=>targetFor(u.file));
   paths.forEach((file,i)=>{accessSync(file);verifyLength(file,total(timelines[i]));});
   writeFileSync(videoList,paths.map((file,i)=>`${listRow(file)}\nduration ${(total(timelines[i])/FPS).toFixed(9)}`).join('\n')+'\n');
   writeFileSync(wavList,[1,2,3].map(n=>listRow(audioFile(n))).join('\n')+'\n');
-  const target=path.join(output,combined.file+'.mp4');
-  const staged=target+'.tmp';
+  const target=targetFor(combined.file);
+  const staged=path.join(staging,videoName(combined.file, exportId));
   const audioInput=audioTrack?['-i',audioTrack]:['-f','concat','-safe','0','-i',wavList];
   const audioEncoding=audioTrack?['-c:a','copy']:['-af','volume=0.78','-c:a','aac','-b:a','96k','-ar','48000'];
   await transcode([
@@ -125,13 +140,14 @@ async function joinUnits() {
     '-movflags','+faststart','-f','mp4',staged,
   ]);
   verifyLength(staged,timelines.reduce((sum,t)=>sum+total(t),0));
-  renameSync(staged,target);
+  linkSync(staged,target);
   console.log(`Combined: ${target}`);
 }
 try {
-  if (process.argv[2]!=='--join') await renderUnits(selected.length?selected:[1,2,3]);
-  if (process.argv[2]==='--join'||!selected.length) await joinUnits();
+  if (!joining) await renderUnits(selected.length?selected:[1,2,3]);
+  if (joining || !selected.length) await joinUnits();
 } finally {
+  rmSync(staging,{recursive:true,force:true});
   if(process.env.GRADE5_KEEP_RENDER_TEMP) console.log(`Render scratch files: ${temp}`);
   else rmSync(temp,{recursive:true,force:true});
 }

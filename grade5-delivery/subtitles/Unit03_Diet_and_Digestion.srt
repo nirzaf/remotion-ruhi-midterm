@@ -1,728 +1,728 @@
 1
-00:00:00,000 --> 00:00:06,000
+00:00:00,000 --> 00:00:06,367
 Build a varied meal and identify seven important parts of a diet.
 
 2
-00:00:06,167 --> 00:00:12,333
+00:00:06,533 --> 00:00:12,800
 A balanced diet gives the body a suitable
 amount of each kind of nourishment.
 
 3
-00:00:12,500 --> 00:00:21,167
+00:00:12,967 --> 00:00:22,100
 Look for carbohydrates, proteins, fats,
 vitamins, minerals, fibre and water.
 
 4
-00:00:21,333 --> 00:00:28,600
+00:00:22,267 --> 00:00:29,100
 Different foods can provide the same nutrient,
 and most foods give us more than one.
 
 5
-00:00:28,767 --> 00:00:33,467
+00:00:29,267 --> 00:00:34,100
 Beans contain protein, fibre and minerals.
 
 6
-00:00:33,633 --> 00:00:39,567
+00:00:34,267 --> 00:00:40,900
 The body needs a range, so eating
 different foods across the day is useful.
 
 7
-00:00:39,733 --> 00:00:44,667
+00:00:41,067 --> 00:00:46,400
 Start with rice for a source of starchy carbohydrate.
 
 8
-00:00:44,833 --> 00:00:49,900
+00:00:46,567 --> 00:00:51,900
 Add cooked lentils for protein, fibre and minerals.
 
 9
-00:00:50,067 --> 00:00:55,033
+00:00:52,067 --> 00:00:57,333
 Add chopped vegetables for fibre and a range of vitamins.
 
 10
-00:00:55,200 --> 00:00:59,133
+00:00:57,500 --> 00:01:01,833
 Yoghurt can contribute protein and calcium.
 
 11
-00:00:59,300 --> 00:01:07,567
+00:01:02,000 --> 00:01:09,900
 A little vegetable oil used in cooking adds fat,
 and water is a good drink to have with the meal.
 
 12
-00:01:07,733 --> 00:01:13,533
+00:01:10,067 --> 00:01:16,567
 Look at how many different parts of
 the diet appear together on one plate.
 
 13
-00:01:13,700 --> 00:01:19,933
+00:01:16,733 --> 00:01:23,400
 Draw a meal with food cards, then
 swap the lentils for beans or fish.
 
 14
-00:01:20,100 --> 00:01:24,033
+00:01:23,567 --> 00:01:27,667
 Look at what the swap keeps and what it changes.
 
 15
-00:01:24,200 --> 00:01:30,933
+00:01:27,833 --> 00:01:34,467
 Fish and beans both supply protein, while beans also add fibre.
 
 16
-00:01:31,100 --> 00:01:39,467
+00:01:34,633 --> 00:01:41,567
 If your new meal is short of plant foods, you
 can add vegetables, fruit or whole grains.
 
 17
-00:01:39,633 --> 00:01:42,267
+00:01:41,733 --> 00:01:44,400
 The cards show examples.
 
 18
-00:01:42,433 --> 00:01:49,100
+00:01:44,567 --> 00:01:51,133
 They cannot measure exact food amounts
 or tell everyone to eat the same meals.
 
 19
-00:01:49,267 --> 00:01:52,400
+00:01:51,300 --> 00:01:54,433
 One plate can illustrate balance.
 
 20
-00:01:52,567 --> 00:01:58,167
+00:01:54,600 --> 00:01:59,633
 The foods we eat over the whole day and week also matter.
 
 21
-00:01:58,333 --> 00:02:08,733
+00:01:59,800 --> 00:02:09,167
 For example, a meal with rice, chicken and vegetables
 can fit alongside fruit or yoghurt at another time.
 
 22
-00:02:08,900 --> 00:02:15,333
+00:02:09,333 --> 00:02:15,967
 A useful question is whether the pattern gives
 you varied foods and water through the day.
 
 23
-00:02:15,500 --> 00:02:23,167
+00:02:16,133 --> 00:02:23,200
 When a food supplies a nutrient, that is a reason
 you might include it as one part of the pattern.
 
 24
-00:02:23,333 --> 00:02:29,100
+00:02:23,367 --> 00:02:28,767
 How could you add variety to a meal of plain rice and water?
 
 25
-00:02:29,267 --> 00:02:33,133
+00:02:28,933 --> 00:02:33,667
 Pause the video and answer in your own words.
 
 26
-00:02:42,300 --> 00:02:47,367
+00:02:42,833 --> 00:02:47,900
 Explain how three kinds of nutrients support the body.
 
 27
-00:02:47,533 --> 00:02:55,633
+00:02:48,067 --> 00:02:56,100
 Carbohydrates give your body energy for
 activities such as playing, thinking and moving.
 
 28
-00:02:55,800 --> 00:03:00,900
+00:02:56,267 --> 00:03:01,433
 Protein supplies building materials for growth and repair.
 
 29
-00:03:01,067 --> 00:03:07,000
+00:03:01,600 --> 00:03:07,233
 Examples include fish, eggs, beans and lentils.
 
 30
-00:03:07,167 --> 00:03:11,467
+00:03:07,400 --> 00:03:12,333
 Fats supply energy and can be stored by the body.
 
 31
-00:03:11,633 --> 00:03:15,900
+00:03:12,500 --> 00:03:17,400
 Some fat under the skin helps slow heat loss.
 
 32
-00:03:16,067 --> 00:03:24,267
+00:03:17,567 --> 00:03:25,900
 Fat around some organs cushions them, and
 fat in food helps us absorb certain vitamins.
 
 33
-00:03:24,433 --> 00:03:29,633
+00:03:26,067 --> 00:03:31,467
 Bread, rice and potatoes contain a lot of starch.
 
 34
-00:03:29,800 --> 00:03:33,833
+00:03:31,633 --> 00:03:35,900
 Fruit and some other foods contain sugars.
 
 35
-00:03:34,000 --> 00:03:38,833
+00:03:36,067 --> 00:03:41,500
 Starch is made of many sugar units joined into chains.
 
 36
-00:03:39,000 --> 00:03:46,967
+00:03:41,667 --> 00:03:48,967
 Your digestive system has to break starch down
 into small sugars before the body can absorb them.
 
 37
-00:03:47,133 --> 00:03:54,400
+00:03:49,133 --> 00:03:56,767
 How quickly carbohydrates are digested also
 depends on the food and what you eat with it.
 
 38
-00:03:54,567 --> 00:04:01,233
+00:03:56,933 --> 00:04:03,833
 Draw several connected paper circles or link removable paper loops.
 
 39
-00:04:01,400 --> 00:04:04,900
+00:04:04,000 --> 00:04:08,600
 Each circle represents one sugar unit.
 
 40
-00:04:05,067 --> 00:04:10,733
+00:04:08,767 --> 00:04:15,267
 Separate the chain into short pieces, then into single circles.
 
 41
-00:04:10,900 --> 00:04:16,600
+00:04:15,433 --> 00:04:20,700
 The number of circles stays the same as their arrangement changes.
 
 42
-00:04:16,767 --> 00:04:23,100
+00:04:20,867 --> 00:04:27,000
 In real digestion, enzymes carry out the breaking down in steps.
 
 43
-00:04:23,267 --> 00:04:28,067
+00:04:27,167 --> 00:04:31,267
 The paper model shows the change in size and grouping.
 
 44
-00:04:28,233 --> 00:04:32,433
+00:04:31,433 --> 00:04:36,100
 It cannot show what an enzyme actually looks like.
 
 45
-00:04:32,600 --> 00:04:35,700
+00:04:36,267 --> 00:04:39,800
 Imagine playing a match after school.
 
 46
-00:04:35,867 --> 00:04:41,700
+00:04:39,967 --> 00:04:45,567
 Carbohydrates can help supply energy
 to your muscles during the game.
 
 47
-00:04:41,867 --> 00:04:51,100
+00:04:45,733 --> 00:04:54,800
 Over time, protein from different meals supplies
 materials your body uses to build or repair tissues.
 
 48
-00:04:51,267 --> 00:04:55,433
+00:04:54,967 --> 00:04:59,767
 Fats supply energy too and have other jobs.
 
 49
-00:04:55,600 --> 00:05:03,567
+00:04:59,933 --> 00:05:08,500
 The point of comparing the jobs is to see why eating
 only one kind of food would leave some needs unmet.
 
 50
-00:05:03,733 --> 00:05:08,800
+00:05:08,667 --> 00:05:14,200
 Why does the body need both protein and carbohydrates?
 
 51
-00:05:08,967 --> 00:05:12,867
+00:05:14,367 --> 00:05:19,100
 Pause the video and answer in your own words.
 
 52
-00:05:22,033 --> 00:05:28,000
+00:05:28,267 --> 00:05:33,933
 Connect four parts of the diet to food sources and body functions.
 
 53
-00:05:28,167 --> 00:05:32,933
+00:05:34,100 --> 00:05:39,733
 Vitamin A helps you see, especially when light is dim.
 
 54
-00:05:33,100 --> 00:05:38,600
+00:05:39,900 --> 00:05:45,000
 Carrots provide a substance the body can turn into vitamin A.
 
 55
-00:05:38,767 --> 00:05:49,300
+00:05:45,167 --> 00:05:54,400
 Vitamin C helps keep skin and gums healthy, and
 foods such as oranges and peppers can provide it.
 
 56
-00:05:49,467 --> 00:05:53,700
+00:05:54,567 --> 00:05:58,867
 Vitamin D helps the body absorb calcium.
 
 57
-00:05:53,867 --> 00:05:59,567
+00:05:59,033 --> 00:06:04,533
 Oily fish and some fortified foods supply vitamin D.
 
 58
-00:05:59,733 --> 00:06:04,300
+00:06:04,700 --> 00:06:09,000
 Calcium helps build strong bones and teeth.
 
 59
-00:06:04,467 --> 00:06:10,133
+00:06:09,167 --> 00:06:15,200
 Milk, yoghurt and fish eaten with soft bones can provide it.
 
 60
-00:06:10,300 --> 00:06:15,667
+00:06:15,367 --> 00:06:20,700
 Iron helps make the part of red blood cells that carries oxygen.
 
 61
-00:06:15,833 --> 00:06:21,667
+00:06:20,867 --> 00:06:26,367
 Lentils, dark green vegetables and meat can supply iron.
 
 62
-00:06:21,833 --> 00:06:26,433
+00:06:26,533 --> 00:06:31,333
 Imagine sorting food cards using the example table.
 
 63
-00:06:26,600 --> 00:06:30,300
+00:06:31,500 --> 00:06:35,133
 Several foods belong in more than one row.
 
 64
-00:06:30,467 --> 00:06:35,367
+00:06:35,300 --> 00:06:40,133
 Real nutrient amounts depend on the food and the portion.
 
 65
-00:06:35,533 --> 00:06:40,033
+00:06:40,300 --> 00:06:45,367
 Fibre from plants helps waste move through the gut.
 
 66
-00:06:40,200 --> 00:06:46,500
+00:06:45,533 --> 00:06:51,767
 Whole grains, vegetables and fruit
 are examples of foods with fibre.
 
 67
-00:06:46,667 --> 00:06:55,667
+00:06:51,933 --> 00:07:01,533
 Water helps keep stool softer and replaces water
 the body loses in sweat, urine and breathing.
 
 68
-00:06:55,833 --> 00:07:01,167
+00:07:01,700 --> 00:07:06,500
 After exercise, sweat can cool you as it evaporates.
 
 69
-00:07:01,333 --> 00:07:09,733
+00:07:06,667 --> 00:07:14,167
 Keeping a water bottle available makes it easier
 to drink across the day, especially in hot weather.
 
 70
-00:07:09,900 --> 00:07:15,967
+00:07:14,333 --> 00:07:20,200
 Choose two cereal labels that show
 fibre for the same weight of food.
 
 71
-00:07:16,133 --> 00:07:21,833
+00:07:20,367 --> 00:07:26,400
 Copy each figure and its unit into a table, then compare them.
 
 72
-00:07:22,000 --> 00:07:27,467
+00:07:26,567 --> 00:07:31,333
 If the portions differ, use the values per hundred grams.
 
 73
-00:07:27,633 --> 00:07:31,200
+00:07:31,500 --> 00:07:35,800
 You can repeat the comparison with several foods.
 
 74
-00:07:31,367 --> 00:07:36,200
+00:07:35,967 --> 00:07:41,000
 In this classroom activity you observe label values.
 
 75
-00:07:36,367 --> 00:07:43,633
+00:07:41,167 --> 00:07:49,000
 You cannot conclude from those figures alone
 how any one person will feel after a meal.
 
 76
-00:07:43,800 --> 00:07:50,167
+00:07:49,167 --> 00:07:55,967
 How do fibre and water help waste
 move through the digestive system?
 
 77
-00:07:50,333 --> 00:07:54,367
+00:07:56,133 --> 00:08:00,867
 Pause the video and answer in your own words.
 
 78
-00:08:03,533 --> 00:08:08,567
+00:08:10,033 --> 00:08:15,667
 Explain how several habits can support health over a day.
 
 79
-00:08:08,733 --> 00:08:12,233
+00:08:15,833 --> 00:08:19,200
 Imagine getting ready for a school day.
 
 80
-00:08:12,400 --> 00:08:16,633
+00:08:19,367 --> 00:08:23,900
 A varied breakfast and some water can help you get started.
 
 81
-00:08:16,800 --> 00:08:20,933
+00:08:24,067 --> 00:08:29,000
 At school you might walk, play or stretch at break.
 
 82
-00:08:21,100 --> 00:08:26,433
+00:08:29,167 --> 00:08:34,733
 Regular activity can support your heart, muscles and bones.
 
 83
-00:08:26,600 --> 00:08:35,000
+00:08:34,900 --> 00:08:42,767
 In hot weather, choose a cooler time or place
 to be active, take breaks and drink water.
 
 84
-00:08:35,167 --> 00:08:38,567
+00:08:42,933 --> 00:08:47,533
 Quiet time after a busy day can help you relax.
 
 85
-00:08:38,733 --> 00:08:43,667
+00:08:47,700 --> 00:08:54,067
 You might draw, read or spend a few minutes breathing slowly.
 
 86
-00:08:43,833 --> 00:08:48,267
+00:08:54,233 --> 00:08:59,600
 Sleep supports learning, growth and recovery.
 
 87
-00:08:48,433 --> 00:08:53,033
+00:08:59,767 --> 00:09:04,167
 A regular bedtime can make getting enough sleep easier.
 
 88
-00:08:53,200 --> 00:08:58,567
+00:09:04,333 --> 00:09:09,967
 A healthy routine has room for movement, rest and food.
 
 89
-00:08:58,733 --> 00:09:03,467
+00:09:10,133 --> 00:09:14,567
 Families can find different ways to fit these into the day.
 
 90
-00:09:03,633 --> 00:09:08,933
+00:09:14,733 --> 00:09:19,433
 Make a simple timeline of activities in an imaginary day.
 
 91
-00:09:09,100 --> 00:09:15,767
+00:09:19,600 --> 00:09:26,233
 Mark a meal, a drink, some movement and a time to wind down.
 
 92
-00:09:15,933 --> 00:09:24,500
+00:09:26,400 --> 00:09:34,400
 If a character is tired after playing in the heat,
 add a shade break and some water to the timeline.
 
 93
-00:09:24,667 --> 00:09:28,933
+00:09:34,567 --> 00:09:39,567
 That is a reasonable prediction about helpful habits.
 
 94
-00:09:29,100 --> 00:09:39,467
+00:09:39,733 --> 00:09:48,800
 To study a pattern fairly, you would have to make
 observations over several days and consider what else changes.
 
 95
-00:09:39,633 --> 00:09:47,667
+00:09:48,967 --> 00:09:57,633
 On a hot day when you play outside, what two healthy
 habits could help you feel ready to learn later?
 
 96
-00:09:47,833 --> 00:09:51,700
+00:09:57,800 --> 00:10:02,533
 Pause the video and answer in your own words.
 
 97
-00:10:00,867 --> 00:10:06,633
+00:10:11,700 --> 00:10:18,667
 Trace food through six organs and explain the five stages in order.
 
 98
-00:10:06,800 --> 00:10:11,533
+00:10:18,833 --> 00:10:24,167
 Taking food into the body through the mouth is ingestion.
 
 99
-00:10:11,700 --> 00:10:15,000
+00:10:24,333 --> 00:10:28,800
 Teeth cut, crush and grind it.
 
 100
-00:10:15,167 --> 00:10:20,067
+00:10:28,967 --> 00:10:33,733
 This physical digestion changes the size of the pieces.
 
 101
-00:10:20,233 --> 00:10:27,733
+00:10:33,900 --> 00:10:41,867
 Your tongue mixes the food with saliva and
 shapes it into a soft lump called a bolus.
 
 102
-00:10:27,900 --> 00:10:35,567
+00:10:42,033 --> 00:10:49,467
 Saliva wets the food and contains an enzyme
 that begins to break down some starch.
 
 103
-00:10:35,733 --> 00:10:40,033
+00:10:49,633 --> 00:10:54,600
 Digestion has already started before you swallow.
 
 104
-00:10:40,200 --> 00:10:44,700
+00:10:54,767 --> 00:10:59,533
 The tongue pushes the bolus towards the throat when you swallow.
 
 105
-00:10:44,867 --> 00:10:48,800
+00:10:59,700 --> 00:11:04,833
 Food enters a muscular tube called the oesophagus.
 
 106
-00:10:48,967 --> 00:10:52,200
+00:11:05,000 --> 00:11:08,333
 Watch the squeeze move along the tube.
 
 107
-00:10:52,367 --> 00:10:57,767
+00:11:08,500 --> 00:11:14,267
 The muscles behind the food contract and those ahead relax.
 
 108
-00:10:57,933 --> 00:11:01,567
+00:11:14,433 --> 00:11:18,133
 This wave is called peristalsis.
 
 109
-00:11:01,733 --> 00:11:08,333
+00:11:18,300 --> 00:11:24,367
 It can push food towards the stomach even
 when gravity is doing little to help.
 
 110
-00:11:08,500 --> 00:11:15,700
+00:11:24,533 --> 00:11:31,733
 In the stomach, muscles churn food
 and mix it with digestive juices.
 
 111
-00:11:15,867 --> 00:11:22,833
+00:11:31,900 --> 00:11:38,100
 Stomach acid and enzymes help break down food, including proteins.
 
 112
-00:11:23,000 --> 00:11:27,967
+00:11:38,267 --> 00:11:42,967
 The mixture moves into the small intestine in small amounts.
 
 113
-00:11:28,133 --> 00:11:39,567
+00:11:43,133 --> 00:11:53,967
 There, more digestive juices help finish breaking down
 carbohydrates, proteins and fats into parts the body can take in.
 
 114
-00:11:39,733 --> 00:11:45,067
+00:11:54,133 --> 00:11:59,667
 The food travels inside the gut tube while these changes happen.
 
 115
-00:11:45,233 --> 00:11:51,900
+00:11:59,833 --> 00:12:06,367
 The small intestine takes in most of
 the useful nutrients from digested food.
 
 116
-00:11:52,067 --> 00:11:55,833
+00:12:06,533 --> 00:12:10,700
 Many of them pass through the wall into the blood.
 
 117
-00:11:56,000 --> 00:11:59,200
+00:12:10,867 --> 00:12:13,967
 Blood carries them around the body.
 
 118
-00:11:59,367 --> 00:12:07,633
+00:12:14,133 --> 00:12:22,800
 Tiny finger shaped folds called villi give
 the wall a large surface to absorb nutrients.
 
 119
-00:12:07,800 --> 00:12:11,333
+00:12:22,967 --> 00:12:27,033
 The model uses dots to show the movement.
 
 120
-00:12:11,500 --> 00:12:16,067
+00:12:27,200 --> 00:12:31,633
 Different nutrients cross the wall in different ways.
 
 121
-00:12:16,233 --> 00:12:23,633
+00:12:31,800 --> 00:12:38,267
 Leftover material moves into the large
 intestine, where more water is absorbed.
 
 122
-00:12:23,800 --> 00:12:33,333
+00:12:38,433 --> 00:12:46,400
 The remaining material becomes stool, which is
 stored in the rectum and leaves through the anus.
 
 123
-00:12:33,500 --> 00:12:38,700
+00:12:46,567 --> 00:12:51,833
 This removal of undigested waste is called egestion.
 
 124
-00:12:38,867 --> 00:12:50,000
+00:12:52,000 --> 00:13:03,233
 Follow the five stages in teaching order: ingestion,
 swallowing, digestion, absorption and egestion.
 
 125
-00:12:50,167 --> 00:12:52,300
+00:13:03,400 --> 00:13:05,833
 Some stages overlap.
 
 126
-00:12:52,467 --> 00:12:57,967
+00:13:06,000 --> 00:13:11,267
 For example, digestion already begins in the mouth.
 
 127
-00:12:58,133 --> 00:13:04,033
+00:13:11,433 --> 00:13:17,367
 What happens to useful digested nutrients in the small intestine?
 
 128
-00:13:04,200 --> 00:13:08,233
+00:13:17,533 --> 00:13:22,267
 Pause the video and answer in your own words.
 
 129
-00:13:17,400 --> 00:13:23,333
+00:13:31,433 --> 00:13:38,033
 Use three models and explain what each can and cannot represent.
 
 130
-00:13:23,500 --> 00:13:30,533
+00:13:38,200 --> 00:13:45,833
 Put a biscuit in a sealed bag and crush it
 on a stable surface with the back of a spoon.
 
 131
-00:13:30,700 --> 00:13:35,267
+00:13:46,000 --> 00:13:50,933
 Observe the size of the pieces before and after crushing.
 
 132
-00:13:35,433 --> 00:13:40,033
+00:13:51,100 --> 00:13:56,067
 The spoon represents some of the grinding action of teeth.
 
 133
-00:13:40,200 --> 00:13:43,633
+00:13:56,233 --> 00:14:01,067
 Many small pieces expose more surface.
 
 134
-00:13:43,800 --> 00:13:45,867
+00:14:01,233 --> 00:14:04,367
 The crumbs are still biscuit.
 
 135
-00:13:46,033 --> 00:13:56,267
+00:14:04,533 --> 00:14:13,400
 Physical digestion helps prepare food for chemical
 digestion, which changes large molecules into smaller ones.
 
 136
-00:13:56,433 --> 00:14:02,867
+00:14:13,567 --> 00:14:19,833
 Place a model bolus, such as a soft ball, in a flexible tube.
 
 137
-00:14:03,033 --> 00:14:08,033
+00:14:20,000 --> 00:14:25,467
 Hold the tube sideways and squeeze just behind the ball.
 
 138
-00:14:08,200 --> 00:14:13,367
+00:14:25,633 --> 00:14:31,333
 Move the squeeze along the tube while leaving space ahead.
 
 139
-00:14:13,533 --> 00:14:17,067
+00:14:31,500 --> 00:14:35,600
 The ball moves even when the tube is horizontal.
 
 140
-00:14:17,233 --> 00:14:22,533
+00:14:35,767 --> 00:14:40,600
 This helps explain how swallowing uses muscular movement.
 
 141
-00:14:22,700 --> 00:14:31,700
+00:14:40,767 --> 00:14:49,400
 Our fingers stand in for muscle, and the tube does not
 reproduce the way nerves control a real oesophagus.
 
 142
-00:14:31,867 --> 00:14:40,933
+00:14:49,567 --> 00:14:58,500
 With adult help, put banana, crushed biscuits and
 a little water into a sturdy bag set in a tray.
 
 143
-00:14:41,100 --> 00:14:45,900
+00:14:58,667 --> 00:15:03,333
 The water stands in for moisture added by saliva.
 
 144
-00:14:46,067 --> 00:14:52,500
+00:15:03,500 --> 00:15:10,133
 Add a little orange juice to represent
 adding stomach liquid, then seal the bag.
 
 145
-00:14:52,667 --> 00:14:56,500
+00:15:10,300 --> 00:15:14,467
 Gently squeeze and mix it over the tray.
 
 146
-00:14:56,667 --> 00:15:00,567
+00:15:14,633 --> 00:15:18,800
 The soft mixture shows churning and mixing.
 
 147
-00:15:00,733 --> 00:15:06,867
+00:15:18,967 --> 00:15:25,167
 Orange juice cannot reproduce stomach acid or digestive enzymes.
 
 148
-00:15:07,033 --> 00:15:11,633
+00:15:25,333 --> 00:15:30,600
 Pour the model mixture into a clean stocking over a tray.
 
 149
-00:15:11,800 --> 00:15:15,467
+00:15:30,767 --> 00:15:35,033
 Squeeze gently so liquid collects below.
 
 150
-00:15:15,633 --> 00:15:19,833
+00:15:35,200 --> 00:15:39,167
 Notice that thicker material stays inside.
 
 151
-00:15:20,000 --> 00:15:26,033
+00:15:39,333 --> 00:15:45,367
 The stocking represents a boundary,
 with some material moving across.
 
 152
-00:15:26,200 --> 00:15:35,567
+00:15:45,533 --> 00:15:53,800
 The real intestinal wall uses living cells and
 takes up particular nutrients, many into blood.
 
 153
-00:15:35,733 --> 00:15:42,367
+00:15:53,967 --> 00:16:00,900
 The holes in a stocking simply let material
 through according to size and pressure.
 
 154
-00:15:42,533 --> 00:15:51,500
+00:16:01,067 --> 00:16:09,567
 Move the thick material into a cup, representing what
 stays in the gut after further water is absorbed.
 
 155
-00:15:51,667 --> 00:15:59,900
+00:16:09,733 --> 00:16:17,467
 Push it out through an opening to model egestion,
 then discard all model materials safely.
 
 156
-00:16:00,067 --> 00:16:01,333
+00:16:17,633 --> 00:16:19,967
 Do not eat them.
 
 157
-00:16:01,500 --> 00:16:04,533
+00:16:20,133 --> 00:16:22,800
 The cup is just a representation.
 
 158
-00:16:04,700 --> 00:16:08,867
+00:16:22,967 --> 00:16:27,233
 It does not remove water through a living wall.
 
 159
-00:16:09,033 --> 00:16:18,233
+00:16:27,400 --> 00:16:36,233
 Compare the result with the real organs and name
 one useful feature and one limit of each model.
 
 160
-00:16:18,400 --> 00:16:19,967
+00:16:36,400 --> 00:16:38,833
 Start at the mouth.
 
 161
-00:16:20,133 --> 00:16:26,333
+00:16:39,000 --> 00:16:44,267
 Food goes in, and chewing and saliva begin to change it.
 
 162
-00:16:26,500 --> 00:16:29,867
+00:16:44,433 --> 00:16:47,733
 The oesophagus moves it to the stomach.
 
 163
-00:16:30,033 --> 00:16:34,933
+00:16:47,900 --> 00:16:52,733
 The stomach and small intestine continue digestion.
 
 164
-00:16:35,100 --> 00:16:39,500
+00:16:52,900 --> 00:16:57,367
 Useful nutrients cross the small intestine wall.
 
 165
-00:16:39,667 --> 00:16:43,733
+00:16:57,533 --> 00:17:02,267
 More water is absorbed in the large intestine.
 
 166
-00:16:43,900 --> 00:16:48,400
+00:17:02,433 --> 00:17:07,100
 The remaining material is egested through the anus.
 
 167
-00:16:48,567 --> 00:16:54,833
+00:17:07,267 --> 00:17:14,133
 Try pointing to each organ in order
 and giving its job in your own words.
 
 168
-00:16:55,000 --> 00:17:06,833
+00:17:14,300 --> 00:17:24,133
 Which part of the bag and stocking model represents absorption,
 and how is it different from absorption in a real intestine?
 
 169
-00:17:07,000 --> 00:17:10,800
+00:17:24,300 --> 00:17:29,033
 Pause the video and answer in your own words.
