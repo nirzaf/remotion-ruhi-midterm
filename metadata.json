@@ -1,0 +1,6 @@
+{
+  "name": "Science Explorer — The Wonderful World of Living Things",
+  "description": "Animated Grade 1 Science revision video, Remotion studio, and interactive 35-question practice programme for Unit 1: Living Things.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
