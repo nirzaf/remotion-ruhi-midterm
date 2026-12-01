@@ -13,6 +13,10 @@ The 14 chapters and 156 activities live in `src/teacher-joy/content.json`. The c
 
 Generated output is in `teacher-joy-delivery`. The `parent` folder contains the answer key and observation sheet. The `work` folder contains intermediary PNG frames, mix WAVs and render metadata. Render intermediates and local narration WAVs are ignored by Git.
 
+## GitHub Actions
+
+Each push to main starts the Render Teacher Joy workflow and renders from that commit. The workflow regenerates Kokoro narration and Whisper captions, verifies all 14 chapter videos and the master, and uploads the videos, captions, thumbnails, and verification files as a workflow artifact. It also supports manual runs from the Actions tab.
+
 ## Production sources
 
 - Curriculum text and ordering come from the user-provided Teacher Joy production specification. Source codes distinguish exact transcript items, reconstructions, new exercises, and worksheet adaptations.

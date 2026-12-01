@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync, statSync, writeFileSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {chapters, fps, masterFrames} from '../../src/teacher-joy/timeline';
+import audioCatalog from '../../src/teacher-joy/audio.json';
 
 assert.equal(chapters.length,14);
 const dir='teacher-joy-delivery';
@@ -11,7 +12,7 @@ const load = (name:string) => JSON.parse(readFileSync(dir+'/'+name,'utf8'));
 const index = load('chapters.json') as {id:string;title:string;from:number;frames:number}[];
 const captionCheck = load('caption-verification.json');
 assert.equal(captionCheck.clipUsesWithoutCurrentAlignment,0);
-assert.equal(load('narration-verification.json').verifiedClips,667);
+assert.equal(load('narration-verification.json').verifiedClips,Object.keys(audioCatalog).length);
 assert.equal(index.length,14);
 const clips=[...chapters.map(({id,frames})=>({id,frames})),{id:'EnglishAdventureMaster',frames:masterFrames}];
 const checks = [];

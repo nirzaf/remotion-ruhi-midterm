@@ -1,0 +1,114 @@
+name: Render Teacher Joy
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      TEACHER_JOY_MODELS_DIR: ${{ github.workspace }}/.teacher-joy-models
+      TEACHER_JOY_FFMPEG: ffmpeg
+      TEACHER_JOY_FFPROBE: ffprobe
+      TEACHER_JOY_X264_PRESET: veryfast
+
+    steps:
+      - name: Checkout the pushed commit
+        uses: actions/checkout@v4
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.5'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install render dependencies
+        run: |
+          bun install --frozen-lockfile
+          python -m pip install kokoro-onnx==0.6.1 onnxruntime==1.23.2 faster-whisper==1.2.1 av==19.0.2 scipy==1.18.1 soundfile==0.14.0
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          bun run lint
+          bunx remotion browser ensure
+
+      - name: Cache the Kokoro model and voice data
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.TEACHER_JOY_MODELS_DIR }}
+          key: teacher-joy-kokoro-v1.0-7d5df8ec-bca610b8
+
+      - name: Fetch and verify narration models
+        run: |
+          mkdir -p "$TEACHER_JOY_MODELS_DIR"
+          cd "$TEACHER_JOY_MODELS_DIR"
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          if [ ! -f kokoro.onnx ]; then
+            curl --fail --location --retry 3 "$base/kokoro-v1.0.onnx" -o kokoro.onnx
+          fi
+          if [ ! -f voices.bin ]; then
+            curl --fail --location --retry 3 "$base/voices-v1.0.bin" -o voices.bin
+          fi
+          sha256sum --check <<'EOF'
+          7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro.onnx
+          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices.bin
+          EOF
+
+      - name: Generate narration and caption timing
+        run: |
+          python scripts/teacher-joy/narrate.py
+          bun scripts/teacher-joy/check.ts --all
+          bun run teacher-joy:documents
+          python scripts/teacher-joy/probe-audio.py
+          python scripts/teacher-joy/align.py
+          TEACHER_JOY_WHISPER_MODEL=base.en python scripts/teacher-joy/align.py
+          bun scripts/teacher-joy/word-captions.ts
+
+      - name: Render all chapters and the continuous master
+        run: |
+          mkdir -p teacher-joy-delivery/work
+          bun build scripts/teacher-joy/render.ts --target=node --packages=external --format=esm \
+            --outfile=teacher-joy-delivery/work/render.mjs
+          node teacher-joy-delivery/work/render.mjs
+
+      - name: Verify the media and the complete delivery
+        run: |
+          bun scripts/teacher-joy/verify-media.ts
+          bun scripts/teacher-joy/check-delivery.ts
+
+      - name: Upload the video package
+        uses: actions/upload-artifact@v4
+        with:
+          name: teacher-joy-video-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+          path: |
+            teacher-joy-delivery/*.mp4
+            teacher-joy-delivery/*.srt
+            teacher-joy-delivery/*.vtt
+            teacher-joy-delivery/*.png
+            teacher-joy-delivery/chapters.csv
+            teacher-joy-delivery/chapters.json
+            teacher-joy-delivery/asset-licenses.md
+            teacher-joy-delivery/qa-report.md
+            teacher-joy-delivery/delivery-check.json
+            teacher-joy-delivery/caption-verification.json
+            teacher-joy-delivery/qa/*-gate-*.png

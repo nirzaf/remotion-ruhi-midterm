@@ -21,7 +21,13 @@ AUDIO = ROOT / "public/teacher-joy/audio"
 AUDIO.mkdir(parents=True, exist_ok=True)
 PACED = AUDIO / "paced"
 PACED.mkdir(exist_ok=True)
-models = Path(os.environ["LOCALAPPDATA"]) / "TeacherJoyModels"
+model_directory = os.environ.get("TEACHER_JOY_MODELS_DIR")
+if model_directory:
+    models = Path(model_directory)
+elif os.name == "nt":
+    models = Path(os.environ["LOCALAPPDATA"]) / "TeacherJoyModels"
+else:
+    models = Path.home() / ".cache" / "TeacherJoyModels"
 session_options = ort.SessionOptions()
 session_options.intra_op_num_threads = 2
 session_options.inter_op_num_threads = 1
