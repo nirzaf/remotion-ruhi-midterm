@@ -18,6 +18,7 @@
     "verify:render": "bun scripts/verify-and-render.ts",
     "teacher-joy:studio": "bunx remotion studio src/teacher-joy/index.ts",
     "teacher-joy:preview": "bunx remotion render src/teacher-joy/index.ts TeacherJoy-E01 teacher-joy-delivery/preview/TeacherJoy_E01_smoke.mp4 --frames=0-299 --scale=0.5 --codec=h264 --crf=23 --x264-preset=veryfast",
+    "teacher-joy:preview:openai": "bunx remotion render teacher-joy-delivery/preview/source/index.ts TeacherJoy-E01 teacher-joy-delivery/preview/TeacherJoy_E01_OpenAI_1.1x.mp4 --public-dir=public --frames=0-299 --scale=0.5 --codec=h264 --crf=23 --x264-preset=veryfast",
     "teacher-joy:documents": "bun scripts/teacher-joy/documents.ts",
     "teacher-joy:render": "bun scripts/teacher-joy/render.ts",
     "grade5:documents": "bun scripts/grade5/documents.ts",

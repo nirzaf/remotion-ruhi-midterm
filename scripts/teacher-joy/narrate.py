@@ -13,14 +13,14 @@ import soundfile as sf
 from kokoro_onnx import Kokoro
 import onnxruntime as ort
 from scipy.signal import resample_poly
-from speech import chapter_phrases, pace
+from speech import PLAYBACK_RATE, chapter_phrases, pace
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "src/teacher-joy"
 AUDIO = ROOT / "public/teacher-joy/audio"
 AUDIO.mkdir(parents=True, exist_ok=True)
-PACED = AUDIO / "paced"
-PACED.mkdir(exist_ok=True)
+PACED = AUDIO / f"{PLAYBACK_RATE}x" / "paced"
+PACED.mkdir(parents=True, exist_ok=True)
 model_directory = os.environ.get("TEACHER_JOY_MODELS_DIR")
 if model_directory:
     models = Path(model_directory)
@@ -75,7 +75,7 @@ def add(clip, phrase, phonics):
     if not paced.exists() or paced.stat().st_mtime_ns < path.stat().st_mtime_ns:
         pace(path,paced,phrase)
     info = sf.info(paced)
-    clips[clip] = dict(path=f"teacher-joy/audio/paced/{clip}.wav",seconds=info.frames/info.samplerate,
+    clips[clip] = dict(path=paced.relative_to(ROOT / "public").as_posix(),seconds=info.frames/info.samplerate,
                        sha256=hashlib.sha256(paced.read_bytes()).hexdigest(),text=phrase)
 
 def publish_catalog():

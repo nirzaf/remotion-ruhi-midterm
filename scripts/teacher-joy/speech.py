@@ -1,16 +1,20 @@
 """Shared narration sequencing and pitch-preserving pace adjustment."""
+import json
 import re
+from pathlib import Path
 
 import av
 import numpy as np
 import soundfile as sf
 
+PLAYBACK_RATE = json.loads((Path(__file__).resolve().parents[2] / "src/teacher-joy/presentation.json").read_text(encoding="utf-8"))["playbackRate"]
+
 def pace(path, target, phrase):
     # Resolve phrase speed without changing the speaker's pitch.
     samples, rate = sf.read(path, dtype="float32")
     words = len(phrase.split())
-    ratio = min(1, len(samples)/rate/(words*60/112))
-    if ratio >= 0.98:
+    ratio = min(1, len(samples)/rate/(words*60/112)) * PLAYBACK_RATE
+    if abs(ratio - 1) < 0.02:
         target.write_bytes(path.read_bytes())
         return
     graph = av.filter.Graph()

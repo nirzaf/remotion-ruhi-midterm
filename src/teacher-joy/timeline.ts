@@ -1,6 +1,7 @@
 import {z} from 'zod';
 import content from './content.json';
 import audio from './audio.json';
+import presentation from './presentation.json';
 
 export const fps = 30;
 const itemSchema = z.object({
@@ -21,6 +22,7 @@ export type Cue = typeof clips[string] & {from: number; frames: number; line?: n
 export type Phase = {kind: string; from: number; frames: number; cues: Cue[]};
 export type Scene = {id: string; from: number; frames: number; phases: Phase[]; item?: Item; story?: string};
 export const frame = (seconds: number) => Math.ceil(seconds * fps);
+export const pacedFrames = (seconds: number) => frame(seconds / presentation.playbackRate);
 const promptMin = {V:3,C:4,J:4,W:4,P:3};
 const answerMin = {V:4,C:5,J:5,W:6,P:3};
 const hold = {V:1.5,C:2,J:2,W:2,P:1};
@@ -32,12 +34,12 @@ const narrated = (key: string, min: number, gap = 0.25) => {
     const clip = clips[key + '-' + i];
     const frames = frame(clip.seconds);
     cues.push({...clip, from, frames});
-    from += frames + frame(gap);
+    from += frames + pacedFrames(gap);
   }
   if (!cues.length) throw new Error('Missing narration for ' + key);
-  return {frames: Math.max(frame(min), from - frame(gap) + frame(0.4)), cues};
+  return {frames: Math.max(pacedFrames(min), from - pacedFrames(gap) + pacedFrames(0.4)), cues};
 };
-const silence = (seconds: number) => ({frames:frame(seconds),cues:[]});
+const silence = (seconds: number) => ({frames:pacedFrames(seconds),cues:[]});
 const duration = (phases: Phase[]) => phases.reduce((sum, phase) => sum + phase.frames, 0);
 
 export const chapters = content.episodes.filter(episode=>clips[episode.order[episode.order.length-1]+'-reveal-1']?.path.includes('/paced/')).map(episode => {
@@ -70,10 +72,10 @@ export const chapters = content.episodes.filter(episode=>clips[episode.order[epi
           const cues = stories[id].flatMap((_,i)=>{
             const speech = narrated(id+'-line-'+(i+1),0,0.5);
             const line = speech.cues.map(cue=>({...cue,from:from+cue.from,line:i}));
-            from += speech.frames + frame(0.1);
+            from += speech.frames + pacedFrames(0.1);
             return line;
           });
-          add('guided-read',{frames:Math.max(frame(25),from),cues});
+          add('guided-read',{frames:Math.max(pacedFrames(25),from),cues});
           add('silent-read',silence(8));
         }
       }, undefined, id);
@@ -96,7 +98,7 @@ export const chapters = content.episodes.filter(episode=>clips[episode.order[epi
       append(episode.id+'-BREAK-'+tasks,add=>add('break',narrated('break',8)));
       nextBreak += frame(300);
     } else if (tasks % 4 === 0) {
-      append(episode.id+'-RESET-'+tasks,add=>add('reset',{...narrated('reset',8),frames:frame(8)}));
+      append(episode.id+'-RESET-'+tasks,add=>add('reset',narrated('reset',8)));
     }
   });
   append(episode.id+'-CLOSE',add=>{

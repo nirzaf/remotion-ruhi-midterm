@@ -21,7 +21,7 @@ function Header({title, progress, pause}: {title: string; progress: string; paus
       <path d="M35 35l14 14" stroke={teal} strokeWidth="6" strokeLinecap="round"/>
     </svg>
     <strong style={{fontSize:36}}>{title}</strong>
-    <span style={{marginLeft:'auto',fontSize:32}}>{pause ? 'â…¡  Pause now if you need more time.' : progress}</span>
+    <span style={{marginLeft:'auto',fontSize:32}}>{pause ? 'Ⅱ  Pause now if you need more time.' : progress}</span>
   </header>;
 }
 
@@ -95,7 +95,7 @@ function Question({scene, reveal, response, revealTime}: {scene:Scene;reveal:boo
       {!reveal && item.options && <Options options={item.options}/>}
       {response && item.template==='W' && !item.options && !item.story && item.id!=='WB-27' &&
         <div style={{width:710,height:65,borderBottom:'3px solid #A1AFBB'}} aria-hidden="true"/>}
-      {response && <div style={{fontSize:36,color:'#486077'}}>{item.template==='W'?'Think â€¢ Write â€¢ Pause to finish':'Think â€¢ Say â€¢ Point'}</div>}
+      {response && <div style={{fontSize:36,color:'#486077'}}>{item.template==='W'?'Think • Write • Pause to finish':'Think • Say • Point'}</div>}
       {reveal && revealedRow && <Options options={revealedRow}/>}
       {reveal && item.template==='W' && item.skill==='Phonics' && item.pictures?.length===1 &&
         <div style={{fontSize:68,fontWeight:700}}><span style={{color:green,textDecoration:'underline'}}>{item.pictures[0][0]}</span>{item.pictures[0].slice(1)} · {item.accepted}</div>}
@@ -135,10 +135,11 @@ function Stage({scene, chapter, silent, sourceFrame}: {scene:Scene;chapter:Chapt
       {scene.item ? <Question scene={scene} reveal={reveal} response={response} revealTime={frame-revealStart}/> : scene.story ?
         <Passage lines={stories[scene.story]} active={cue?.line}/> :
         <div style={{...box,padding:'48px 80px',width:1450,textAlign:'center'}}>
-          <div style={{fontSize:34,color:teal,fontWeight:700}}>TEACHER JOY Â· CLASS 1 ENGLISH</div>
+          <div style={{fontSize:34,color:teal,fontWeight:700}}>TEACHER JOY · CLASS 1 ENGLISH</div>
           <h1 style={{fontSize:84,lineHeight:1.06,margin:'25px 0'}}>{title}</h1>
           {demonstration ? <Demo episode={chapter.id} index={demoIndex} narration={lastCue?.text || chapter.goal}/> :
             <div style={{fontSize:54,lineHeight:1.2}}>{lastCue?.text || chapter.goal}</div>}
+          {phase.kind==='intro' && <p style={{fontSize:30,color:'#486077',margin:'24px 0 0'}}>AI-generated narration</p>}
         </div>}
     </main>
     {cue && <div style={{position:'absolute',top:866,left:96,right:96,height:150,display:'grid',placeItems:'center',textAlign:'center'}}>

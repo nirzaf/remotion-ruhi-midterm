@@ -72,8 +72,14 @@ jobs:
           EOF
 
       - name: Generate narration and caption timing
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
-          python scripts/teacher-joy/narrate.py
+          if [ -n "$OPENAI_API_KEY" ]; then
+            python scripts/teacher-joy/narrate-openai.py
+          else
+            python scripts/teacher-joy/narrate.py
+          fi
           bun scripts/teacher-joy/check.ts --all
           bun run teacher-joy:documents
           python scripts/teacher-joy/probe-audio.py

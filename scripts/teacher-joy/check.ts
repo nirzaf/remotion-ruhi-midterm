@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import {chapters, fps, items, masterFrames, stories} from '../../src/teacher-joy/timeline';
+import {chapters, pacedFrames, items, masterFrames, stories} from '../../src/teacher-joy/timeline';
 import {visualRuns} from '../../src/teacher-joy/Course';
 
 const all = process.argv.includes('--all');
@@ -47,12 +47,12 @@ for (const chapter of chapters) {
       seen.add(scene.id);
       assert.deepEqual(phases.map(p=>p.kind),['setup','prompt','response','bridge','reveal','hold','transition']);
       const response = phases[2];
-      assert(response.frames>=fps*({V:7,C:12,J:14,W:20,P:7}[scene.item.template]));
+      assert(response.frames>=pacedFrames({V:7,C:12,J:14,W:20,P:7}[scene.item.template]));
       if (scene.item.story && scene.item.evidence) {
         assert(scene.item.evidence.every(line=>stories[scene.item!.story!].includes(line)),scene.id);
       }
     }
-    if (scene.id==='S4-READ') assert.equal(phases.find(p=>p.kind==='silent-read')?.frames,35*fps);
+    if (scene.id==='S4-READ') assert.equal(phases.find(p=>p.kind==='silent-read')?.frames,pacedFrames(35));
     from+=scene.frames;
   }
   assert.equal(from,chapter.frames);
