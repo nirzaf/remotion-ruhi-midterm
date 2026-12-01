@@ -13,6 +13,7 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
+import numpy as np
 import soundfile as sf
 from scipy.signal import resample_poly
 from speech import PLAYBACK_RATE, chapter_phrases, pace
@@ -53,14 +54,28 @@ def synthesize(key, phrase):
                 raise RuntimeError("Could not reach OpenAI Speech") from None
         time.sleep(2**attempt)
 
+def trim_leading_silence(samples, rate):
+    # Keep the soft consonants and breath immediately before the first voiced sound.
+    block = rate // 100
+    complete = len(samples) // block * block
+    if not complete:
+        return samples
+    energy = np.sqrt(np.mean(samples[:complete].reshape(-1, block)**2, axis=1))
+    audible = np.flatnonzero(energy >= max(0.0004, float(energy.max()) * 0.02))
+    if not audible.size:
+        raise RuntimeError("OpenAI Speech returned a silent clip")
+    preroll = round(rate * 0.075)
+    return samples[max(0, int(audible[0]) * block - preroll):]
+
 def create_clip(key, clip, phrase):
-    digest = sha256(json.dumps([MODEL,VOICE,STYLE,phrase,PLAYBACK_RATE]).encode()).hexdigest()[:16]
+    digest = sha256(json.dumps([MODEL,VOICE,STYLE,phrase,PLAYBACK_RATE,"trim-leading-v1"]).encode()).hexdigest()[:16]
     path = AUDIO / digest / f"{clip}.wav"
     path.parent.mkdir(parents=True,exist_ok=True)
     if not path.exists():
         with TemporaryDirectory(dir=AUDIO) as scratch:
             raw = Path(scratch) / "speech.wav"
-            sf.write(raw,synthesize(key,phrase),48000,subtype="PCM_16")
+            samples = trim_leading_silence(synthesize(key,phrase),48000)
+            sf.write(raw,samples,48000,subtype="PCM_16")
             pace(raw,path,phrase)
     speech = sf.info(path)
     return dict(path=path.relative_to(ROOT/"public").as_posix(),seconds=speech.frames/speech.samplerate,
