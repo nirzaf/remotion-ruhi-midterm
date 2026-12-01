@@ -13,7 +13,7 @@ An animated Grade 1 Science educational revision video built with **Remotion**, 
 Start the interactive **Science Explorer Studio** (embedded `@remotion/player` + real-time config controls + 35-question bank + deliverables hub):
 
 ```bash
-npm run dev
+bun run dev
 ```
 
 Open `http://localhost:3000`.
@@ -21,7 +21,7 @@ Open `http://localhost:3000`.
 To launch the native **Remotion Studio** timeline editor:
 
 ```bash
-npm run remotion:studio
+bun run remotion:studio
 ```
 
 ## Audio & Subtitles Generation
@@ -29,7 +29,7 @@ npm run remotion:studio
 Generate the soft instrumental background music WAV, non-startling reveal chime, natural female teacher narration clips via Gemini TTS (`gemini-3.8-flash-lite-tts`, voice `Kore`), measured WAV durations, narration script, and synchronized SRT subtitle file:
 
 ```bash
-npm run audio:generate
+bun run audio:generate
 ```
 
 Outputs:
@@ -52,20 +52,20 @@ All Remotion compositions accept typed Zod-validated input props (`src/data/conf
 Example CLI render with custom props:
 
 ```bash
-npx remotion render src/remotion/index.ts ScienceExplorerVideo public/deliverables/science-explorer-living-things.mp4 --props='{"countdownSeconds":12,"musicVolume":0.10,"showSubtitles":true}'
+bunx remotion render src/remotion/index.ts ScienceExplorerVideo public/deliverables/science-explorer-living-things.mp4 --props='{"countdownSeconds":12,"musicVolume":0.10,"showSubtitles":true}'
 ```
 
 ## Rendering Deliverables
 
 ```bash
 # 1. Render branded thumbnail and representative verification stills across chapters
-npx tsx scripts/verify-and-render.ts stills
+bun scripts/verify-and-render.ts stills
 
 # 2. Render all 8 individual chapter MP4s
-npx tsx scripts/verify-and-render.ts chapters
+bun scripts/verify-and-render.ts chapters
 
 # 3. Render the complete full-length MP4 video
-npm run render:full
+bun run render:full
 ```
 
 Available Composition IDs in `src/remotion/Root.tsx`:

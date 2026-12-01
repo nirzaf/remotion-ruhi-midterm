@@ -83,7 +83,7 @@ jobs:
         run: bunx remotion browser ensure
 
       - name: Audit timeline and refresh SRT subtitles
-        run: bunx tsx scripts/verify-and-render.ts audit
+        run: bun scripts/verify-and-render.ts audit
 
       - name: Pre-mix full timeline audio track
         run: bun run audio:mix

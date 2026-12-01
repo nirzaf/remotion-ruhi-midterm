@@ -222,7 +222,7 @@ export const DeliverablesView: React.FC = () => {
             </a>
           ) : (
             <div className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-2.5 font-mono-tabular">
-              npm run render:full
+              bun run render:full
             </div>
           )}
         </div>
@@ -273,7 +273,7 @@ export const DeliverablesView: React.FC = () => {
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-lg font-bold text-slate-900">Individual Chapter MP4 Videos</h2>
           <span className="text-xs text-slate-500 font-mono-tabular">
-            npx tsx scripts/verify-and-render.ts chapters
+            bun scripts/verify-and-render.ts chapters
           </span>
         </div>
 

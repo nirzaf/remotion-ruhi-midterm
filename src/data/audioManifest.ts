@@ -20,7 +20,7 @@ export interface AudioClipEntry {
 /**
  * Estimates clear Grade 1 teacher speaking duration (~2.8 words/sec + natural pauses),
  * targeting ~16–17 minutes across all 8 chapters, 35 questions, revision, and memory map.
- * Replaced with exact measured WAV RIFF durations when `npm run audio:generate` completes.
+ * Replaced with exact measured WAV RIFF durations when `bun run audio:generate` completes.
  */
 export function estimateSpeechDurationSec(text: string): number {
   const words = text.trim().split(/\s+/).filter(Boolean).length;

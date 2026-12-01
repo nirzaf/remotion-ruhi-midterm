@@ -198,7 +198,7 @@ async function main() {
     '## Rendered Verification Stills',
     ...(renderedStills.length > 0
       ? renderedStills.map((s) => `- \`public/deliverables/${s}\``)
-      : ['- Run `npx tsx scripts/verify-and-render.ts stills` to render verification stills.']),
+      : ['- Run `bun scripts/verify-and-render.ts stills` to render verification stills.']),
     '',
     '## Rendered MP4 Deliverables',
     ...(renderedVideos.length > 0
@@ -206,7 +206,7 @@ async function main() {
           (v) =>
             `- \`public/deliverables/${v.file}\` (${(v.sizeBytes / 1024 / 1024).toFixed(2)} MB)`
         )
-      : ['- Run `npx tsx scripts/verify-and-render.ts all` or `npm run render:full` to export MP4s.']),
+      : ['- Run `bun scripts/verify-and-render.ts all` or `bun run render:full` to export MP4s.']),
   ].join('\n');
 
   fs.writeFileSync(path.join(ROOT, 'VERIFICATION_REPORT.md'), md, 'utf8');
