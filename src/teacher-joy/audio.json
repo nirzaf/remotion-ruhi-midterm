@@ -1,0 +1,4004 @@
+{
+  "check-1": {
+    "path": "teacher-joy/audio/paced/check-1.wav",
+    "seconds": 1.0588541666666667,
+    "sha256": "c76c563e1da3a5619524ecd52666b90611eb709b24a048c028841ad7e45f0bf6",
+    "text": "Let’s check."
+  },
+  "example-1": {
+    "path": "teacher-joy/audio/paced/example-1.wav",
+    "seconds": 2.108791666666667,
+    "sha256": "b4208c54bab694a826a50f404a6ffbdb9ae8b6ef904e7c84aea7da6b1e580183",
+    "text": "Here is one example."
+  },
+  "reset-1": {
+    "path": "teacher-joy/audio/paced/reset-1.wav",
+    "seconds": 1.5867291666666667,
+    "sha256": "93442049b5f8323e0557df5549aa2d5b21e412db34c0d9183e9a56a6b4eb9e5f",
+    "text": "Rest your eyes."
+  },
+  "reset-2": {
+    "path": "teacher-joy/audio/paced/reset-2.wav",
+    "seconds": 3.176875,
+    "sha256": "00838de203b00f98d2eecca8fa6d21c1b80368e257314c3184e95a5729c77eae",
+    "text": "Wiggle your fingers if you like."
+  },
+  "break-1": {
+    "path": "teacher-joy/audio/paced/break-1.wav",
+    "seconds": 3.1530625,
+    "sha256": "42b5b21675d8e7878ab7683afd36de1c8e80221930ee7c5bd2e93f24a2382a48",
+    "text": "You can take a break here."
+  },
+  "break-2": {
+    "path": "teacher-joy/audio/paced/break-2.wav",
+    "seconds": 3.155875,
+    "sha256": "fda22d4d1db6e6742787a391f5d9ecbf527584b1dfb95a9192da3e1be538c7ad",
+    "text": "Come back when you are ready."
+  },
+  "E01-open-1": {
+    "path": "teacher-joy/audio/paced/E01-open-1.wav",
+    "seconds": 2.124645833333333,
+    "sha256": "4bbd1c9208df8c5ff76ab89add9570b2a0fe8b2f18f44809f8714063b7c20355",
+    "text": "We are word detectives."
+  },
+  "E01-open-2": {
+    "path": "teacher-joy/audio/paced/E01-open-2.wav",
+    "seconds": 3.1961875,
+    "sha256": "4be30312bce80c6a415e0e16187e77c4ef26f22e61cab5a1bf195e7ea07be4bb",
+    "text": "Let’s discover what things can do."
+  },
+  "E01-demo-1": {
+    "path": "teacher-joy/audio/paced/E01-demo-1.wav",
+    "seconds": 2.1296875,
+    "sha256": "70314aef60ac04690457476223325056bc95a2c73f3aceff961d4b1a5b9fe3a7",
+    "text": "This child can walk."
+  },
+  "E01-demo-2": {
+    "path": "teacher-joy/audio/paced/E01-demo-2.wav",
+    "seconds": 2.1090625,
+    "sha256": "a243ab49b18b9628b5b6670b77cb263863a4d7feab40cd129e0b58cdc54927f5",
+    "text": "Walk tells an action."
+  },
+  "E01-demo-3": {
+    "path": "teacher-joy/audio/paced/E01-demo-3.wav",
+    "seconds": 1.5783541666666667,
+    "sha256": "3127e4c24182e1b08e8f317e0fcd7711930138ac58810e99cad2dc3178fba0e8",
+    "text": "I can walk."
+  },
+  "E01-demo-4": {
+    "path": "teacher-joy/audio/paced/E01-demo-4.wav",
+    "seconds": 2.123104166666667,
+    "sha256": "37f52002f1f6a2669c0107366bd8bbc80e3ea8e1bae1f4203f6e6f86b934cd04",
+    "text": "This child can sleep."
+  },
+  "E01-demo-5": {
+    "path": "teacher-joy/audio/paced/E01-demo-5.wav",
+    "seconds": 2.6529583333333333,
+    "sha256": "5c82aecf3d7f42d45c04de866e0b19e3bff62b45c698658bc5dc6cfc799d1da1",
+    "text": "Sleep is an action too."
+  },
+  "E01-close-1": {
+    "path": "teacher-joy/audio/paced/E01-close-1.wav",
+    "seconds": 4.258604166666666,
+    "sha256": "59cdf2beb81f1c5cd62a4b6c4ca595c5c925f3648496aba9345acaf2a17e6fc5",
+    "text": "You practised action words and I can sentences."
+  },
+  "E01-close-2": {
+    "path": "teacher-joy/audio/paced/E01-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "Q01-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q01-prompt-1.wav",
+    "seconds": 6.404583333333333,
+    "sha256": "ba026ba993d69dc04e2eb04bd432160e84f14761b4dd88b8e10e3230e61f65a3",
+    "text": "Which action word matches the cat in the picture? running, sleeping, eating."
+  },
+  "Q01-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q01-reveal-1.wav",
+    "seconds": 0.9386666666666666,
+    "sha256": "9ec8166eea46cdf7a57bc82bdbf58018504ac29bd202dd11684886293adf1fc8",
+    "text": "Sleeping."
+  },
+  "Q01-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q01-reveal-2.wav",
+    "seconds": 2.129125,
+    "sha256": "f3fcf2df312b553062e4844fdee3682a2df9dc2a7ee828d8879ec3b4c86901fc",
+    "text": "The cat is sleeping."
+  },
+  "Q02-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q02-prompt-1.wav",
+    "seconds": 5.338604166666666,
+    "sha256": "39bde996cc35401565d57b5eecdff1ce9b5b21c98b82e6debbb21a6cad37ceb6",
+    "text": "Match the boy to the correct word. eating, sleeping, jumping."
+  },
+  "Q02-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q02-reveal-1.wav",
+    "seconds": 0.8533333333333334,
+    "sha256": "b0594897ffeabc24c19865c609977bf8bd91abf2e7f712ed3af8308a688b274c",
+    "text": "Eating."
+  },
+  "Q02-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q02-reveal-2.wav",
+    "seconds": 2.1109791666666666,
+    "sha256": "c5086d32452c34bbba8a0b0191c07d22b843be303ccac105d74c92b029efab82",
+    "text": "The boy is eating."
+  },
+  "Q03-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q03-prompt-1.wav",
+    "seconds": 5.338479166666667,
+    "sha256": "bec479532be576e9d8315f9b0dccb1f58c729615c9484e5c75f42d82c1bf0993",
+    "text": "Match the children to the correct word. reading, playing, sleeping."
+  },
+  "Q03-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q03-reveal-1.wav",
+    "seconds": 0.7893333333333333,
+    "sha256": "a8423da3116d5f99c3142d9d4c1aea70f1b42fb3953dd37291e3be46b4d12425",
+    "text": "Playing."
+  },
+  "Q03-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q03-reveal-2.wav",
+    "seconds": 2.1243333333333334,
+    "sha256": "002bb3a1bcd3d00437336f7daebac29b09d0dc8c3c01d810742dbdec9660c001",
+    "text": "The children are playing."
+  },
+  "Q05-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q05-prompt-1.wav",
+    "seconds": 3.1945,
+    "sha256": "d4eac2b08b71d7885fad46b980a30d4e9f75080d6b87c16d600aa5ba014b4aa0",
+    "text": "Draw an animal that can hop."
+  },
+  "Q05-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q05-reveal-1.wav",
+    "seconds": 2.1117291666666667,
+    "sha256": "51ffd106dcfd3a16a4af6d3640ac1c4b0912bae169d15ce1aa14e66de5fcda4a",
+    "text": "A rabbit can hop."
+  },
+  "Q05-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q05-reveal-2.wav",
+    "seconds": 2.6408125,
+    "sha256": "c347a1f4f8dedb6e20753c5561acbd2f0fd6160ad177dda80d22de0b56b738b3",
+    "text": "A frog can hop, too."
+  },
+  "Q05-reveal-3": {
+    "path": "teacher-joy/audio/paced/Q05-reveal-3.wav",
+    "seconds": 2.6580208333333335,
+    "sha256": "f0039f753d009b216cf0a0d608a1b365adaf1dcd8c3ea3501cfb5b4517bf0e9c",
+    "text": "Your picture can be different."
+  },
+  "Q06-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q06-prompt-1.wav",
+    "seconds": 2.11925,
+    "sha256": "77e8ee3d90387d35f0c5ddd4061c5a26c24a58d75603f592870b010c2b849d53",
+    "text": "Which animal can swim?"
+  },
+  "Q06-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q06-reveal-1.wav",
+    "seconds": 2.1224791666666665,
+    "sha256": "f5332153846f3cbcc7bf2fe792ad8cbda7a4d2269fbc4ca7ce2067a8e988db19",
+    "text": "A fish can swim."
+  },
+  "Q06-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q06-reveal-2.wav",
+    "seconds": 3.7296458333333335,
+    "sha256": "9911f5caa8d8a93fbcfa019161e0ed170f4d29b858a5fd9f296a5a86f7e2d840",
+    "text": "Look at it moving through the water."
+  },
+  "Q07-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q07-prompt-1.wav",
+    "seconds": 3.7415625,
+    "sha256": "4c65ee5cb11f525b3d4a791e79d868799449d9180b587f0a0103a5d4d17e448c",
+    "text": "A cheetah can blank. run, write, sing."
+  },
+  "Q07-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q07-reveal-1.wav",
+    "seconds": 0.6826666666666666,
+    "sha256": "8d565e058d411e01431a80174630c1fd1ccc076fffc563b0dbdd393c45786d39",
+    "text": "Run."
+  },
+  "Q07-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q07-reveal-2.wav",
+    "seconds": 2.1277916666666665,
+    "sha256": "6cd493434fcf9fe6591f76c790f837a5e5576730565db6b99238997d782eb1db",
+    "text": "A cheetah can run."
+  },
+  "Q08-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q08-prompt-1.wav",
+    "seconds": 3.7281666666666666,
+    "sha256": "ed637fd5a385b582e477e9a7d59bf59b6f6188405b02b87fac8583d71df86616",
+    "text": "A frog can blank. read, jump, draw."
+  },
+  "Q08-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q08-reveal-1.wav",
+    "seconds": 0.7253333333333334,
+    "sha256": "6b4b05b2846ee8ea9c5813d60b86b4352b090dd4fe0962600f2f090d0f950e7f",
+    "text": "Jump."
+  },
+  "Q08-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q08-reveal-2.wav",
+    "seconds": 2.120645833333333,
+    "sha256": "1ed73af72fefdc67efcd67829c2f33bed64cbfb43df91be1500aa907e7256fb6",
+    "text": "A frog can jump."
+  },
+  "Q09-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q09-prompt-1.wav",
+    "seconds": 1.5984166666666666,
+    "sha256": "25924f9f9897767e0ec4f87789984c37d4c6eb445c137ef7f89c21febb99fe3c",
+    "text": "I can blank."
+  },
+  "Q09-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q09-prompt-2.wav",
+    "seconds": 4.2856875,
+    "sha256": "0ff4ca52fcb6b7860783dc4327dd185d42ce1ae73f2d7583e85e50043b60d1dd",
+    "text": "Which word matches the action? sleep, skip, swim."
+  },
+  "Q09-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q09-reveal-1.wav",
+    "seconds": 0.7466666666666667,
+    "sha256": "22e3062934a1a080080a2ae53b4a14404391508541c1da43448eb5d0cada9f38",
+    "text": "Skip."
+  },
+  "Q09-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q09-reveal-2.wav",
+    "seconds": 1.58225,
+    "sha256": "e05fe0c634661a4095e30631049d7a5ac63e3109ab90506ea7a74163e83119f5",
+    "text": "I can skip."
+  },
+  "Q10-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q10-prompt-1.wav",
+    "seconds": 4.811166666666667,
+    "sha256": "d37ca2c0f7bacd7cbf0043937b2a618b7c44a9b5bd2debae66f0b51ab71659e2",
+    "text": "Which action is the child doing? walk, sleep, jump."
+  },
+  "Q10-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q10-reveal-1.wav",
+    "seconds": 0.7253333333333334,
+    "sha256": "7854f5c06e64e13bbec62cf59699bc0c5e7a1813978482411d6bd8af18668f5b",
+    "text": "Walk."
+  },
+  "Q10-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q10-reveal-2.wav",
+    "seconds": 2.110145833333333,
+    "sha256": "e1fdb7d704c42a6cea15dec80a88a35293815998c61bee0c293abf025f8e80db",
+    "text": "The child can walk."
+  },
+  "Q11-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q11-prompt-1.wav",
+    "seconds": 4.791354166666666,
+    "sha256": "31e945d801f8e1aacb34265937325b95f890f2db43d117f4e11318d0fc06808c",
+    "text": "Which action is the child doing? run, sleep, skip."
+  },
+  "Q11-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q11-reveal-1.wav",
+    "seconds": 0.7893333333333333,
+    "sha256": "5fbaf2c5a526b36e0df9128b10945ee3e1c551c8a874e4a61dc802bc00cbc545",
+    "text": "Sleep."
+  },
+  "Q11-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q11-reveal-2.wav",
+    "seconds": 2.1197083333333335,
+    "sha256": "37465bd3501c475a85aee4f93c776cb2f28b7831fe6a746d1446f12f5cce8c14",
+    "text": "The child is sleeping."
+  },
+  "Q12-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q12-prompt-1.wav",
+    "seconds": 1.6172291666666667,
+    "sha256": "c86496b96faacbaac3f3ffa020878ca24266e03da0225be5500c5f438e74b8f5",
+    "text": "I can run."
+  },
+  "Q12-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q12-prompt-2.wav",
+    "seconds": 3.1870416666666666,
+    "sha256": "7056b622818cff20af84ce033d82298f4cca5559ce31b6ea44e136bb1049489c",
+    "text": "Write the sentence: I can run."
+  },
+  "Q12-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q12-reveal-1.wav",
+    "seconds": 1.6172291666666667,
+    "sha256": "c86496b96faacbaac3f3ffa020878ca24266e03da0225be5500c5f438e74b8f5",
+    "text": "I can run."
+  },
+  "Q12-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q12-reveal-2.wav",
+    "seconds": 4.2753125,
+    "sha256": "20f437496781fd2149b12a044ebaf96d38b3ab685ad70d000051f6096e73c2a2",
+    "text": "A capital I, spaces, and a full stop."
+  },
+  "Q13-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q13-prompt-1.wav",
+    "seconds": 3.198375,
+    "sha256": "58695735b6a631fac622881e4aa0d8b90ec447aae4e20d6160933d739c49accb",
+    "text": "Which picture matches I can jump?"
+  },
+  "Q13-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q13-reveal-1.wav",
+    "seconds": 2.1174375,
+    "sha256": "b975a4c409718839a94f6b0abd4020c4238fb998fa2879d393b98f94faad0462",
+    "text": "This child is jumping."
+  },
+  "Q13-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q13-reveal-2.wav",
+    "seconds": 1.5865208333333334,
+    "sha256": "1b3edb983bf5ec141ab275aeda75aa6b9e83cf4ee09140639f934bbde623a89e",
+    "text": "I can jump."
+  },
+  "Q14-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q14-prompt-1.wav",
+    "seconds": 5.330166666666667,
+    "sha256": "8f8e7fdc7a519409321e0a92d9209c40bd2899040a325008aa3d3311c3a3f96f",
+    "text": "Draw one action you like to do. jump, run, hop."
+  },
+  "Q14-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q14-reveal-1.wav",
+    "seconds": 3.1764375,
+    "sha256": "d07d35360b16f0d843062f3164aca663dedc259289b317ad20d0b13279ee5cd9",
+    "text": "Each of these is an action."
+  },
+  "Q14-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q14-reveal-2.wav",
+    "seconds": 2.132270833333333,
+    "sha256": "b7eb24e111a4eff9fb2bd7efd669b3cf535e26359e2cea5b9a2c3eab523a4375",
+    "text": "Your choice is welcome."
+  },
+  "Q15-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q15-prompt-1.wav",
+    "seconds": 3.1786041666666667,
+    "sha256": "99cb4aecde2509f7f5e4fc8bb9d3103b552a5316ab9c73c87a9f98a003f6c994",
+    "text": "jump skip sleep walk hop run."
+  },
+  "Q15-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q15-prompt-2.wav",
+    "seconds": 2.6625208333333332,
+    "sha256": "504120f625dcbbe208376e1914255a319166647bb3c0b4c66c1dfcf5023f23a8",
+    "text": "Write any two action words."
+  },
+  "Q15-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q15-reveal-1.wav",
+    "seconds": 3.7435416666666668,
+    "sha256": "e29a857791766d8af38b5568880dbae6c17776b2af90a3eab4aafb09bdb573fd",
+    "text": "Here are two examples: jump and walk."
+  },
+  "Q15-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q15-reveal-2.wav",
+    "seconds": 3.7330625,
+    "sha256": "32b8b22f822bd0d1eede362878618d314ecae2cf70b4e249df9692bf5870c406",
+    "text": "Other choices from the list are fine."
+  },
+  "WA-01-prompt-1": {
+    "path": "teacher-joy/audio/paced/WA-01-prompt-1.wav",
+    "seconds": 3.1992083333333334,
+    "sha256": "8fe2cb5fb93962c7b50edc772b01ce2838d25b5b7bef3f69b03734c913b37f7f",
+    "text": "Draw an animal that can jump."
+  },
+  "WA-01-reveal-1": {
+    "path": "teacher-joy/audio/paced/WA-01-reveal-1.wav",
+    "seconds": 2.120645833333333,
+    "sha256": "1ed73af72fefdc67efcd67829c2f33bed64cbfb43df91be1500aa907e7256fb6",
+    "text": "A frog can jump."
+  },
+  "WA-01-reveal-2": {
+    "path": "teacher-joy/audio/paced/WA-01-reveal-2.wav",
+    "seconds": 2.6421875,
+    "sha256": "1fa587f5f8a2fff94255c5346fb374346ea1e4bb087a2264e8e4c1199399640b",
+    "text": "A rabbit can jump too."
+  },
+  "WA-01-reveal-3": {
+    "path": "teacher-joy/audio/paced/WA-01-reveal-3.wav",
+    "seconds": 2.644,
+    "sha256": "63163d000161204f7778b2d0a62605bf704180dd4ef154908ae525f89048ea75",
+    "text": "Your drawing may be different."
+  },
+  "WA-02-prompt-1": {
+    "path": "teacher-joy/audio/paced/WA-02-prompt-1.wav",
+    "seconds": 5.329083333333333,
+    "sha256": "baeafc4cead75192a93855c35c23a39172d88b036193b5a0427d4e55360b69b8",
+    "text": "Choose one action and show it safely. jump, run, hop."
+  },
+  "WA-02-reveal-1": {
+    "path": "teacher-joy/audio/paced/WA-02-reveal-1.wav",
+    "seconds": 2.65475,
+    "sha256": "97336e9752d37481500e201336cffca9ec14a2850d98ca78bf30294311255dc9",
+    "text": "You chose an action word."
+  },
+  "WA-02-reveal-2": {
+    "path": "teacher-joy/audio/paced/WA-02-reveal-2.wav",
+    "seconds": 3.718,
+    "sha256": "04ce2f1dea517926c36ce70b9a9110dbfafd0ca792f82c6a45c278a0704e197d",
+    "text": "Each word tells something we can do."
+  },
+  "WA-03-prompt-1": {
+    "path": "teacher-joy/audio/paced/WA-03-prompt-1.wav",
+    "seconds": 2.12925,
+    "sha256": "b0cc5a04c2e64deed2e921cbbe5db9e717cf90e625ce49c6993e6a7126b3aa45",
+    "text": "Which animal matches walk?"
+  },
+  "WA-03-reveal-1": {
+    "path": "teacher-joy/audio/paced/WA-03-reveal-1.wav",
+    "seconds": 2.1105625,
+    "sha256": "15eeee46bc0f756be0cd27eab5e48692d5b242d98e9e46e7d1d16749da5dcd9c",
+    "text": "A cat can walk."
+  },
+  "WA-03-reveal-2": {
+    "path": "teacher-joy/audio/paced/WA-03-reveal-2.wav",
+    "seconds": 2.6542708333333334,
+    "sha256": "ee7b3225dbca81ff423c8b2212c832b197b85643ee8acce0a4d8a77b73dc30ce",
+    "text": "Other animals can walk too."
+  },
+  "WA-04-prompt-1": {
+    "path": "teacher-joy/audio/paced/WA-04-prompt-1.wav",
+    "seconds": 2.6273541666666667,
+    "sha256": "01eb1cabb96099dd898fa78cf271a7a52080af29da18ed43dd4ad9539020b516",
+    "text": "Do you like to skip?"
+  },
+  "WA-04-prompt-2": {
+    "path": "teacher-joy/audio/paced/WA-04-prompt-2.wav",
+    "seconds": 1.0528125,
+    "sha256": "a8419799213be99a35718de74d64ed3d04ea41f23a11a7df2ecd27bf659144cb",
+    "text": "Yes, No."
+  },
+  "WA-04-reveal-1": {
+    "path": "teacher-joy/audio/paced/WA-04-reveal-1.wav",
+    "seconds": 2.6550208333333334,
+    "sha256": "199c1f342ba5b05a85558623c899de10c7427b976f7e7d0f0e7dfaa7838bfe97",
+    "text": "You can like different activities."
+  },
+  "WA-04-reveal-2": {
+    "path": "teacher-joy/audio/paced/WA-04-reveal-2.wav",
+    "seconds": 2.124375,
+    "sha256": "729df512416084e7766e26a8b000127bcfb8d78c151bd478c36faa62098b20b5",
+    "text": "Both answers are okay."
+  },
+  "WA-05-prompt-1": {
+    "path": "teacher-joy/audio/paced/WA-05-prompt-1.wav",
+    "seconds": 2.6415208333333333,
+    "sha256": "8977a7854d880d734599bc386ba53dc5ee0c87da7d79d96fc271288c5f9e5e64",
+    "text": "Do you like to sleep?"
+  },
+  "WA-05-prompt-2": {
+    "path": "teacher-joy/audio/paced/WA-05-prompt-2.wav",
+    "seconds": 1.0528125,
+    "sha256": "a8419799213be99a35718de74d64ed3d04ea41f23a11a7df2ecd27bf659144cb",
+    "text": "Yes, No."
+  },
+  "WA-05-reveal-1": {
+    "path": "teacher-joy/audio/paced/WA-05-reveal-1.wav",
+    "seconds": 5.878895833333333,
+    "sha256": "b4d66a8d8c6f67186a44017ef00072a67a011641d2611d099b55c84f9eb6281a",
+    "text": "Yes and no are both fine answers about what you like."
+  },
+  "WA-06-prompt-1": {
+    "path": "teacher-joy/audio/paced/WA-06-prompt-1.wav",
+    "seconds": 1.5886458333333333,
+    "sha256": "8e2125108dde39f3056f5a2d56ab271aec0d5ecb85ce0efe1de7296f5a213d82",
+    "text": "I can hop."
+  },
+  "WA-06-prompt-2": {
+    "path": "teacher-joy/audio/paced/WA-06-prompt-2.wav",
+    "seconds": 3.7163958333333333,
+    "sha256": "b1e67f2ddea73acadca90d794586f445744a1d9aba3768a8ab53d467734c6d44",
+    "text": "Say or act out: I can hop."
+  },
+  "WA-06-reveal-1": {
+    "path": "teacher-joy/audio/paced/WA-06-reveal-1.wav",
+    "seconds": 1.5886458333333333,
+    "sha256": "8e2125108dde39f3056f5a2d56ab271aec0d5ecb85ce0efe1de7296f5a213d82",
+    "text": "I can hop."
+  },
+  "WA-06-reveal-2": {
+    "path": "teacher-joy/audio/paced/WA-06-reveal-2.wav",
+    "seconds": 2.65425,
+    "sha256": "32f8d17268510090ec4b3c4cd510563d20af7439f1a0cb9893415002b5ecb509",
+    "text": "Hop is the action word."
+  },
+  "E02-open-1": {
+    "path": "teacher-joy/audio/paced/E02-open-1.wav",
+    "seconds": 1.5939375,
+    "sha256": "d904d709c0e721ba958c595b1be72ba986b1d66ab59ccd60531d818aebdd976d",
+    "text": "Letters have names."
+  },
+  "E02-open-2": {
+    "path": "teacher-joy/audio/paced/E02-open-2.wav",
+    "seconds": 5.337375,
+    "sha256": "3bc3629ec9f942c4ef39397c49d8ed9c937d3c317d8ef17deb3a7081061b5f2a",
+    "text": "A capital letter and a small letter can be partners."
+  },
+  "E02-demo-1": {
+    "path": "teacher-joy/audio/paced/E02-demo-1.wav",
+    "seconds": 3.753604166666667,
+    "sha256": "0893f0c14fa0757f0261559ecbc263da7feb63563fa7c616c876fc19f5c17e40",
+    "text": "Capital letters and small letters belong together."
+  },
+  "E02-demo-2": {
+    "path": "teacher-joy/audio/paced/E02-demo-2.wav",
+    "seconds": 2.6487708333333333,
+    "sha256": "8ae5dbbec813adbaea22f04078b9ffbfb36269491035888fe08582ef564ec346",
+    "text": "A, B, C, D, E."
+  },
+  "E02-demo-3": {
+    "path": "teacher-joy/audio/paced/E02-demo-3.wav",
+    "seconds": 2.660125,
+    "sha256": "ac4a66aabe91f9650ac4fc4ccc8acd5e1ce5491f2e49bce90b440be49c9c8853",
+    "text": "F, G, H, I, J."
+  },
+  "E02-demo-4": {
+    "path": "teacher-joy/audio/paced/E02-demo-4.wav",
+    "seconds": 2.6626666666666665,
+    "sha256": "24450f8b03c7e10a8df9aba880a798e80262c0b4041b5fc1d52f05b9cfd9e08e",
+    "text": "K, L, M, N, O."
+  },
+  "E02-demo-5": {
+    "path": "teacher-joy/audio/paced/E02-demo-5.wav",
+    "seconds": 2.6595833333333334,
+    "sha256": "ce8a8835ab388a41d73346b8fdb904dbeb8611896c082dc930be8474da19381f",
+    "text": "P, Q, R, S, T."
+  },
+  "E02-demo-6": {
+    "path": "teacher-joy/audio/paced/E02-demo-6.wav",
+    "seconds": 3.1871875,
+    "sha256": "c28a6e8a645c5cf0800b6a0f7512d532631b8eaa6b0b404c8d39ee3abc7b6805",
+    "text": "U, V, W, X, Y, Z."
+  },
+  "E02-demo-7": {
+    "path": "teacher-joy/audio/paced/E02-demo-7.wav",
+    "seconds": 3.7097708333333332,
+    "sha256": "216c32504ef8995922f0d4496f23807faa7383ebd7851e6e7626c864eac8bb1a",
+    "text": "Here is capital C and small c."
+  },
+  "E02-demo-8": {
+    "path": "teacher-joy/audio/paced/E02-demo-8.wav",
+    "seconds": 2.1083333333333334,
+    "sha256": "5d4f9e3bf7066a238a14ae006edc0fd1e4d7b16b76098c68ce56c275a2d8c28a",
+    "text": "Letters go in order."
+  },
+  "E02-demo-9": {
+    "path": "teacher-joy/audio/paced/E02-demo-9.wav",
+    "seconds": 1.5919166666666666,
+    "sha256": "054f6bc8d79c9dc10ea12b272d7427421c9708d2f13d66b357c517461a494441",
+    "text": "F, G, H."
+  },
+  "E02-close-1": {
+    "path": "teacher-joy/audio/paced/E02-close-1.wav",
+    "seconds": 4.8120416666666666,
+    "sha256": "3f1a96af5c5962300ae32aac7ef26d5f95d163f263b9edf9897e65eb58f5ca20",
+    "text": "You practised capital letters, small letters and alphabet order."
+  },
+  "E02-close-2": {
+    "path": "teacher-joy/audio/paced/E02-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "Q16-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q16-prompt-1.wav",
+    "seconds": 0.64,
+    "sha256": "53a35fadc7778e9c4655b619e8acd7624a649e471db813be0afbc59ff00ee738",
+    "text": "A."
+  },
+  "Q16-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q16-prompt-2.wav",
+    "seconds": 4.262333333333333,
+    "sha256": "0787f40cecef10fed99acdb3b51099e7fe167417c7741b55780f25a5764994c2",
+    "text": "Which small letter matches A? b, a, c."
+  },
+  "Q16-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q16-reveal-1.wav",
+    "seconds": 3.7245208333333335,
+    "sha256": "7c2c4984397a28a09d971c529bba74b612347d8e78e4c32f4d097bdc6faee808",
+    "text": "Capital A and small a belong together."
+  },
+  "Q17-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q17-prompt-1.wav",
+    "seconds": 0.704,
+    "sha256": "d52a1219b8ad8070d62bd93b72a440bfb25b7bbdfa2c1f913069ee2921db02aa",
+    "text": "m."
+  },
+  "Q17-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q17-prompt-2.wav",
+    "seconds": 2.6582083333333335,
+    "sha256": "f4fb4e7dc83ef0baed92e5eb4dab21ba1e00b0efb84bfb6822a86f34d7e3bdfb",
+    "text": "Which capital letter matches m?"
+  },
+  "Q17-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q17-prompt-3.wav",
+    "seconds": 1.5871041666666668,
+    "sha256": "4582a697dbbd1547d0050e535d02161954c6ecdc4d58f651fe1a473324414e42",
+    "text": "M, N, W."
+  },
+  "Q17-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q17-reveal-1.wav",
+    "seconds": 3.7420833333333334,
+    "sha256": "e820b3b2bde3177c89be3ff928e0dff904f09c1cef58bc4ebc34b4cebc900d81",
+    "text": "Capital M and small m belong together."
+  },
+  "Q18-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q18-prompt-1.wav",
+    "seconds": 2.6530625,
+    "sha256": "e4a71d79a195ad46dcf19dcc8f894e74e485c67497d98570e6397269e214b35f",
+    "text": "A a blank C c."
+  },
+  "Q18-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q18-prompt-2.wav",
+    "seconds": 2.6434166666666665,
+    "sha256": "cf3805bb5ae843ca5207e9997cdcbbd08ae0415f579765438960ab54c31d6829",
+    "text": "Which letter pair is missing?"
+  },
+  "Q18-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q18-prompt-3.wav",
+    "seconds": 3.1754166666666666,
+    "sha256": "f40f3301f12495f1f0de323c774a683dad3d03099933af0226b2ff1fe658fbd3",
+    "text": "D d, B b, E e."
+  },
+  "Q18-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q18-reveal-1.wav",
+    "seconds": 1.5752291666666667,
+    "sha256": "6340b2e7a7208c5e7b41b6c601b1e9d934652628522bdc5729f444ab8e0cc7d1",
+    "text": "A, B, C."
+  },
+  "Q18-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q18-reveal-2.wav",
+    "seconds": 2.113729166666667,
+    "sha256": "34601d32a9658afabecf695fa454054f0391e51e61044ea56ecd6dd8740453b5",
+    "text": "B b is missing."
+  },
+  "Q19-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q19-prompt-1.wav",
+    "seconds": 1.5916458333333334,
+    "sha256": "2b5786d9957d50a6eccaed85830085693b5500d0eaa2fe6b75ac4ff1b46083f1",
+    "text": "G g blank."
+  },
+  "Q19-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q19-prompt-2.wav",
+    "seconds": 3.7230833333333333,
+    "sha256": "6ad833fc07e74f8b734b86d412e86012f0370e0c8923d7f662e9738c138ce934",
+    "text": "Which letter pair comes after G g?"
+  },
+  "Q19-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q19-prompt-3.wav",
+    "seconds": 3.1737083333333334,
+    "sha256": "ba17d29521f62b29581c54c8cb6fb01380113830e9dcdbed0723990be8378514",
+    "text": "H h, F f, I i."
+  },
+  "Q19-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q19-reveal-1.wav",
+    "seconds": 1.0637083333333333,
+    "sha256": "1d06efaa3f8b72de4ea42ba052290426a5f38e6f2d11c7735916e76a52bf3b63",
+    "text": "G, H."
+  },
+  "Q19-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q19-reveal-2.wav",
+    "seconds": 2.116375,
+    "sha256": "b1d7342bc7b753818549cb3481fcbe3eb3a0b81d73edaf4c4c3490cbe350d95e",
+    "text": "H h comes next."
+  },
+  "Q20-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q20-prompt-1.wav",
+    "seconds": 0.704,
+    "sha256": "29b0c15ea1627d8512d0490c083d9b09deb3ae59fbeb2c13013491d0943dbdf9",
+    "text": "S."
+  },
+  "Q20-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q20-prompt-2.wav",
+    "seconds": 5.325104166666667,
+    "sha256": "e08ad652fddee456c69e3c6eab23102093b488a0b487f37b213701b7a4a168bd",
+    "text": "Write the capital and small letter for the letter S."
+  },
+  "Q20-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q20-reveal-1.wav",
+    "seconds": 1.0666666666666667,
+    "sha256": "5b5b46c5b8048870f29ece6a18569b8bd809e1b55371bdaa76254e13aa924b6b",
+    "text": "Capital S."
+  },
+  "Q20-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q20-reveal-2.wav",
+    "seconds": 1.0568125,
+    "sha256": "3c1f2b9da9dec6ab733777a18e132a783d29588f5bd3fea64926173750d6c978",
+    "text": "Small s."
+  },
+  "Q20-reveal-3": {
+    "path": "teacher-joy/audio/paced/Q20-reveal-3.wav",
+    "seconds": 2.6407708333333333,
+    "sha256": "d36f85a2bf2b35c6f82b9cb64775c782e74ce14cf66f3d50d720740bb730e994",
+    "text": "Both are the letter S."
+  },
+  "Q58-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q58-prompt-1.wav",
+    "seconds": 0.7466666666666667,
+    "sha256": "0badfc10f640a7bcd862d5bff047ffb6f064fe31d31021bd05aef9e97e16808b",
+    "text": "B."
+  },
+  "Q58-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q58-prompt-2.wav",
+    "seconds": 2.6594375,
+    "sha256": "c7e3a79c26174b759d9180121e506e26fe4dad50f7fd8831248ee8a34517f8bb",
+    "text": "Which small letter matches B?"
+  },
+  "Q58-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q58-prompt-3.wav",
+    "seconds": 3.1943125,
+    "sha256": "28f725339eedd6a916b7901ad104eb20fd4db068e68a4cce286c0b88676f1398",
+    "text": "A, d, B, b, C, p."
+  },
+  "Q58-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q58-reveal-1.wav",
+    "seconds": 1.0514583333333334,
+    "sha256": "7d722a77bb488af2f59b590fd8cf3d8a36d71ae1453f68d729c1cc38b6cbce7f",
+    "text": "B b."
+  },
+  "Q58-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q58-reveal-2.wav",
+    "seconds": 3.7233125,
+    "sha256": "d36558435a42a387e07406620496f38bc4b51c90760b805608c095375802c276",
+    "text": "Capital B and small b belong together."
+  },
+  "Q59-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q59-prompt-1.wav",
+    "seconds": 2.655875,
+    "sha256": "9abdb975f2028800b2faaef511d43c699cec1b492fd6e0edd20e0b46f1db1c1b",
+    "text": "D d blank F f."
+  },
+  "Q59-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q59-prompt-2.wav",
+    "seconds": 2.6434166666666665,
+    "sha256": "cf3805bb5ae843ca5207e9997cdcbbd08ae0415f579765438960ab54c31d6829",
+    "text": "Which letter pair is missing?"
+  },
+  "Q59-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q59-prompt-3.wav",
+    "seconds": 4.766791666666666,
+    "sha256": "6296450060cc859ba415364bef3a4d8153ee7c80c4af98f768efc26f42e898ec",
+    "text": "A, C c, B, E e, C, G g."
+  },
+  "Q59-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q59-reveal-1.wav",
+    "seconds": 1.5894583333333334,
+    "sha256": "5ae77fb0550953fb34e3eb0dca119d67f869ddeaee36876b8df95744cadb31dc",
+    "text": "D, E, F."
+  },
+  "Q59-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q59-reveal-2.wav",
+    "seconds": 2.1140208333333335,
+    "sha256": "1500689d9132c775e27f720d3127b96b5a4c6320654ae91a791d0d94b486197a",
+    "text": "E e is missing."
+  },
+  "Q60-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q60-prompt-1.wav",
+    "seconds": 2.6398125,
+    "sha256": "ac2a402c53cc04b6f96194cd5aade0f8451379c5164f7cb10f431b2131d116e8",
+    "text": "M m blank O o."
+  },
+  "Q60-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q60-prompt-2.wav",
+    "seconds": 2.6434166666666665,
+    "sha256": "cf3805bb5ae843ca5207e9997cdcbbd08ae0415f579765438960ab54c31d6829",
+    "text": "Which letter pair is missing?"
+  },
+  "Q60-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q60-prompt-3.wav",
+    "seconds": 4.7869375,
+    "sha256": "c3a7472c2fda056b692e7f01aeef34352fb4ccab0e2289f29903e37339cc2a77",
+    "text": "A, P p, B, L l, C, N n."
+  },
+  "Q60-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q60-reveal-1.wav",
+    "seconds": 1.5931875,
+    "sha256": "400fb945cfa07601a9899b39206309111f65e34f6e7a24011d3b3e21c5e17fca",
+    "text": "M, N, O."
+  },
+  "Q60-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q60-reveal-2.wav",
+    "seconds": 2.109729166666667,
+    "sha256": "db964a2e5c5ef89252fcdb14c9977521c870055aa7f58044ba187b871c633d3f",
+    "text": "N n is missing."
+  },
+  "Q61-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q61-prompt-1.wav",
+    "seconds": 0.7466666666666667,
+    "sha256": "186f173f7acbdb883ef40a81203acd2a1fe13acde05f346d3114a7edf3e47ab2",
+    "text": "R."
+  },
+  "Q61-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q61-prompt-2.wav",
+    "seconds": 2.650916666666667,
+    "sha256": "0a73c21d71910548644ae315a56b08febe09bfafa9d8398f36ab5f33e30abf69",
+    "text": "Which small letter matches R?"
+  },
+  "Q61-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q61-prompt-3.wav",
+    "seconds": 3.1910625,
+    "sha256": "c0075014ad5d3c7929300c73530e157fde78ab33f95f6c5eec2115480a94fb2d",
+    "text": "A, n, B, r, C, p."
+  },
+  "Q61-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q61-reveal-1.wav",
+    "seconds": 1.0531041666666667,
+    "sha256": "fc9a6a77d51318358175d49c20d441811524b6bb5c23fbda7856cca11319153a",
+    "text": "R r."
+  },
+  "Q61-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q61-reveal-2.wav",
+    "seconds": 3.742375,
+    "sha256": "11aa5be1f7a5800499f65859bd82e5ae3ec994b641f02dfc09b6be4b988c5bab",
+    "text": "Capital R and small r belong together."
+  },
+  "Q62-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q62-prompt-1.wav",
+    "seconds": 2.678,
+    "sha256": "6b840a1d0c8d21067fb7e1771a66e45b8e1d5d7b0321f842ee715b84d8e438e3",
+    "text": "W w blank Y y."
+  },
+  "Q62-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q62-prompt-2.wav",
+    "seconds": 2.6434166666666665,
+    "sha256": "cf3805bb5ae843ca5207e9997cdcbbd08ae0415f579765438960ab54c31d6829",
+    "text": "Which letter pair is missing?"
+  },
+  "Q62-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q62-prompt-3.wav",
+    "seconds": 4.754895833333333,
+    "sha256": "264441a963188f26da383e077018eec47640f0fe6d2822945ba039d81dba1637",
+    "text": "A, Z z, B, V v, C, X x."
+  },
+  "Q62-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q62-reveal-1.wav",
+    "seconds": 1.594375,
+    "sha256": "f994966dc4b83181aaf96960bf76a8f5efbdd6bffe505477c10ea6c90f7e7cdb",
+    "text": "W, X, Y."
+  },
+  "Q62-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q62-reveal-2.wav",
+    "seconds": 2.111083333333333,
+    "sha256": "05c2f612d3af5be9f3b7d12ef49de16aa58995497c0a99962c2b456f7539fa5c",
+    "text": "X x is missing."
+  },
+  "WB-01-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-01-prompt-1.wav",
+    "seconds": 1.0510416666666667,
+    "sha256": "b9cad63f25491756ee0cecfada4734c3c3fa20dada0e1c5e53c0239ace4d58c8",
+    "text": "A a."
+  },
+  "WB-01-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-01-prompt-2.wav",
+    "seconds": 4.7803125,
+    "sha256": "142e391e9ee7383819eac96d5ab7f9693a6e3bd31125f50db873e3e95a8399a4",
+    "text": "Write A a through Z z in your notebook."
+  },
+  "WB-01-prompt-3": {
+    "path": "teacher-joy/audio/paced/WB-01-prompt-3.wav",
+    "seconds": 2.6444375,
+    "sha256": "ecdf60f3f70b9a328014478b66af0a2dccfca549b15cb9b1fcd256f13a449f71",
+    "text": "Pause and finish each part."
+  },
+  "WB-01-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-01-reveal-1.wav",
+    "seconds": 3.198354166666667,
+    "sha256": "fef86a1a86334670669f50a20c475d810cfd5154992645fb7d531b4d352a2148",
+    "text": "Compare your pairs with the alphabet."
+  },
+  "WB-01-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-01-reveal-2.wav",
+    "seconds": 3.182625,
+    "sha256": "4193ee36ace24e0cc00d831a6c1b549d911b88c7b5aea491715fcc8703b3a96d",
+    "text": "Check one group at a time."
+  },
+  "WB-02-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-02-prompt-1.wav",
+    "seconds": 4.8101666666666665,
+    "sha256": "d6f73c4a6674cf4d7922db63dc9780aac99212a41b368cb686cda67a93ef8a33",
+    "text": "Fill the missing alphabet pairs in the first row."
+  },
+  "WB-02-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-02-prompt-2.wav",
+    "seconds": 4.263895833333334,
+    "sha256": "068c446b788acce04da63d48a9436375c8bf373c277bc665a953ad6d5606c979",
+    "text": "A a, blank, C c, D d, blank."
+  },
+  "WB-02-prompt-3": {
+    "path": "teacher-joy/audio/paced/WB-02-prompt-3.wav",
+    "seconds": 2.6444375,
+    "sha256": "ecdf60f3f70b9a328014478b66af0a2dccfca549b15cb9b1fcd256f13a449f71",
+    "text": "Pause and finish each part."
+  },
+  "WB-02-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-02-reveal-1.wav",
+    "seconds": 2.653770833333333,
+    "sha256": "01c6697cea2ec70994916c6330ab6759e41ad628863c4cbc3f40c92157110600",
+    "text": "B b and E e."
+  },
+  "WB-02-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-02-reveal-2.wav",
+    "seconds": 2.6487708333333333,
+    "sha256": "8ae5dbbec813adbaea22f04078b9ffbfb36269491035888fe08582ef564ec346",
+    "text": "A, B, C, D, E."
+  },
+  "WB-03-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-03-prompt-1.wav",
+    "seconds": 4.795083333333333,
+    "sha256": "13b8d88a2e1b43f11c9922f8ac09485f44e709d1a347968d2b88ffcd50820919",
+    "text": "Fill the missing alphabet pairs in the second row."
+  },
+  "WB-03-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-03-prompt-2.wav",
+    "seconds": 3.7240625,
+    "sha256": "8b65935704db0d70c5a140d618345f84960e66f1282a6b0bfd4af94c3e64c15e",
+    "text": "F f, blank, H h, blank, blank."
+  },
+  "WB-03-prompt-3": {
+    "path": "teacher-joy/audio/paced/WB-03-prompt-3.wav",
+    "seconds": 2.6444375,
+    "sha256": "ecdf60f3f70b9a328014478b66af0a2dccfca549b15cb9b1fcd256f13a449f71",
+    "text": "Pause and finish each part."
+  },
+  "WB-03-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-03-reveal-1.wav",
+    "seconds": 2.660125,
+    "sha256": "ac4a66aabe91f9650ac4fc4ccc8acd5e1ce5491f2e49bce90b440be49c9c8853",
+    "text": "F, G, H, I, J."
+  },
+  "WB-03-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-03-reveal-2.wav",
+    "seconds": 1.584875,
+    "sha256": "b584cdc1cad0bc9a806ba10cc808a463f86d50773fa4f62722ba13fafd09dad1",
+    "text": "Check each pair."
+  },
+  "WB-04-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-04-prompt-1.wav",
+    "seconds": 8.554020833333333,
+    "sha256": "e9f5e7077ad1df747506ec23e6172aabebc0764df745f5b003a68dd8708886e8",
+    "text": "Fill the missing alphabet pairs in the third row. blank, L l, blank, blank, O o."
+  },
+  "WB-04-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-04-prompt-2.wav",
+    "seconds": 2.6444375,
+    "sha256": "ecdf60f3f70b9a328014478b66af0a2dccfca549b15cb9b1fcd256f13a449f71",
+    "text": "Pause and finish each part."
+  },
+  "WB-04-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-04-reveal-1.wav",
+    "seconds": 2.6626666666666665,
+    "sha256": "24450f8b03c7e10a8df9aba880a798e80262c0b4041b5fc1d52f05b9cfd9e08e",
+    "text": "K, L, M, N, O."
+  },
+  "WB-04-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-04-reveal-2.wav",
+    "seconds": 1.584875,
+    "sha256": "b584cdc1cad0bc9a806ba10cc808a463f86d50773fa4f62722ba13fafd09dad1",
+    "text": "Check each pair."
+  },
+  "WB-05-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-05-prompt-1.wav",
+    "seconds": 8.551833333333333,
+    "sha256": "8610fd8077847e392a094edc495bbf1779ee3209a5592496fcc303f4be71337e",
+    "text": "Fill the missing alphabet pairs in the fourth row. blank, Q q, blank, blank, T t."
+  },
+  "WB-05-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-05-prompt-2.wav",
+    "seconds": 2.6444375,
+    "sha256": "ecdf60f3f70b9a328014478b66af0a2dccfca549b15cb9b1fcd256f13a449f71",
+    "text": "Pause and finish each part."
+  },
+  "WB-05-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-05-reveal-1.wav",
+    "seconds": 2.6595833333333334,
+    "sha256": "ce8a8835ab388a41d73346b8fdb904dbeb8611896c082dc930be8474da19381f",
+    "text": "P, Q, R, S, T."
+  },
+  "WB-05-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-05-reveal-2.wav",
+    "seconds": 1.584875,
+    "sha256": "b584cdc1cad0bc9a806ba10cc808a463f86d50773fa4f62722ba13fafd09dad1",
+    "text": "Check each pair."
+  },
+  "WB-06-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-06-prompt-1.wav",
+    "seconds": 8.545666666666667,
+    "sha256": "9d7c5085583196f69be85bdf4d59eb3cef4a1bdedebe7d37b642ec5064ed01e6",
+    "text": "Fill the missing alphabet pairs in the fifth row. blank, V v, blank, blank, Y y."
+  },
+  "WB-06-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-06-prompt-2.wav",
+    "seconds": 2.6444375,
+    "sha256": "ecdf60f3f70b9a328014478b66af0a2dccfca549b15cb9b1fcd256f13a449f71",
+    "text": "Pause and finish each part."
+  },
+  "WB-06-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-06-reveal-1.wav",
+    "seconds": 2.662625,
+    "sha256": "745427a51d57a8ab69a8def79fdec38af8cb4fd614d9032f47194035a9585c03",
+    "text": "U, V, W, X, Y."
+  },
+  "WB-06-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-06-reveal-2.wav",
+    "seconds": 1.584875,
+    "sha256": "b584cdc1cad0bc9a806ba10cc808a463f86d50773fa4f62722ba13fafd09dad1",
+    "text": "Check each pair."
+  },
+  "WB-07-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-07-prompt-1.wav",
+    "seconds": 3.7098125,
+    "sha256": "d892da26ca889ff734c24c8c954cfcaea13be19693580266c414262a372fb8f3",
+    "text": "Which letter pair comes after Y y?"
+  },
+  "WB-07-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-07-prompt-2.wav",
+    "seconds": 1.5946875,
+    "sha256": "c545f10321119bece447733373b164c1b878dc28434b1bfed448be9bc8741448",
+    "text": "Y y, blank."
+  },
+  "WB-07-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-07-reveal-1.wav",
+    "seconds": 1.0537916666666667,
+    "sha256": "9c4f8949e2531cb028b4302435fbc463fbb17c56951dd7df56e3d28581e54035",
+    "text": "Y, Z."
+  },
+  "WB-07-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-07-reveal-2.wav",
+    "seconds": 3.1725625,
+    "sha256": "24381009981f53d3bc6a92264faf1a6d67266e63a93b43c3b6260f258ff0fe5e",
+    "text": "Z z is the last pair."
+  },
+  "E03-open-1": {
+    "path": "teacher-joy/audio/paced/E03-open-1.wav",
+    "seconds": 3.1950833333333333,
+    "sha256": "3a6e987f147b4c9aa47bd59523dc19c20888d916f1cea9129c052f00442bbf0c",
+    "text": "Listen for the very first sound."
+  },
+  "E03-open-2": {
+    "path": "teacher-joy/audio/paced/E03-open-2.wav",
+    "seconds": 2.1200833333333335,
+    "sha256": "2b19ec40dabfa26cdbdec3fc79e14a535e57ea0ca1727d0bd57a163c6780bd1c",
+    "text": "Then find its letter."
+  },
+  "E03-demo-1": {
+    "path": "teacher-joy/audio/paced/E03-demo-1.wav",
+    "seconds": 1.5868958333333334,
+    "sha256": "6f79f4db4a4248726238dcda39d5046d47e3fa8b0c9bb85ca1f4ae63deceeeee",
+    "text": "Listen to leaf."
+  },
+  "E03-demo-2": {
+    "path": "teacher-joy/audio/paced/E03-demo-2.wav",
+    "seconds": 2.6569375,
+    "sha256": "25d1de16582d9e6cf88f68bfce532270ef47ea013deb2a144cee345157ec6b2d",
+    "text": "The first sound is /l/."
+  },
+  "E03-demo-3": {
+    "path": "teacher-joy/audio/paced/E03-demo-3.wav",
+    "seconds": 2.666729166666667,
+    "sha256": "7f4ac964599353beeaf2d4f99334ba48ac2ba68bcd56916bbf83d0c76cc6a753",
+    "text": "The letter name is L."
+  },
+  "E03-demo-4": {
+    "path": "teacher-joy/audio/paced/E03-demo-4.wav",
+    "seconds": 2.6576458333333335,
+    "sha256": "cd609f2dcad8968f9918128b46f97dc3b63f06d35371812765c1e65a7c2a7765",
+    "text": "Capital L and small l."
+  },
+  "E03-demo-5": {
+    "path": "teacher-joy/audio/paced/E03-demo-5.wav",
+    "seconds": 1.589375,
+    "sha256": "f05cc8e25d8f86e8aa0e8dbcf8d6e7b27afc87df3521fb5f89a3b57b6b06d95b",
+    "text": "Listen to top."
+  },
+  "E03-demo-6": {
+    "path": "teacher-joy/audio/paced/E03-demo-6.wav",
+    "seconds": 2.6500625,
+    "sha256": "bc882d59d5702deb8ef04d0731f7419ad4e451967bf01edf0d1b6da4bb902b75",
+    "text": "The first sound is /t/."
+  },
+  "E03-close-1": {
+    "path": "teacher-joy/audio/paced/E03-close-1.wav",
+    "seconds": 3.7285,
+    "sha256": "bf02d68ac97e5acabe22c4526678440fe02b82e92dd7f6b687f19b2f3d63f463",
+    "text": "You practised first sounds and their letters."
+  },
+  "E03-close-2": {
+    "path": "teacher-joy/audio/paced/E03-close-2.wav",
+    "seconds": 3.1776666666666666,
+    "sha256": "6ac0afb9f8adb195217e8adc7a18b597c26f4b7f87922f69fc0778c92feb92bf",
+    "text": "Take a break if you like."
+  },
+  "Q21-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q21-prompt-1.wav",
+    "seconds": 2.6586458333333334,
+    "sha256": "33d98dfa9be9da620999ad6f205ea9bb6160ff3db8b9b99c5302d53889dadd13",
+    "text": "Which letter pair begins monkey?"
+  },
+  "Q21-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q21-prompt-2.wav",
+    "seconds": 3.186166666666667,
+    "sha256": "44a3b2bb79317c9b746209fbe47e51cab113f1638a47f3c6d18ff17dd02d98c3",
+    "text": "T t, M m, F f."
+  },
+  "Q21-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q21-reveal-1.wav",
+    "seconds": 2.1259375,
+    "sha256": "0049b19c345a2262d595ce0e4285e1f38b7d2233e325a6387a0d4a99e7ab56cb",
+    "text": "Monkey begins with /m/."
+  },
+  "Q21-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q21-reveal-2.wav",
+    "seconds": 1.0612291666666667,
+    "sha256": "8e22c1a941fd8bae1dd3051ee30e78e3c021ff1711c756312f13f845fad4072c",
+    "text": "M m."
+  },
+  "Q22-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q22-prompt-1.wav",
+    "seconds": 2.6641041666666667,
+    "sha256": "8437f6829f76346c583d24427eabe6bb3792c87a192740b69e5ac83b26af9536",
+    "text": "Which letter pair begins hat?"
+  },
+  "Q22-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q22-prompt-2.wav",
+    "seconds": 3.190541666666667,
+    "sha256": "15ae44c976ee9f1ef691904b6134cfd3b36cedd54d04480b811ba50a82b16835",
+    "text": "H h, B b, D d."
+  },
+  "Q22-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q22-reveal-1.wav",
+    "seconds": 2.1263125,
+    "sha256": "fca0da93a6cfcacf7192117c2ffb63a53af339740b84db3404d6310570cdb7ec",
+    "text": "Hat begins with /h/."
+  },
+  "Q22-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q22-reveal-2.wav",
+    "seconds": 1.0604583333333333,
+    "sha256": "4ee4fe0e9b383146f0d69d75b3b3e964bd77a9119b7f0b417dc8a30d3eabbb0d",
+    "text": "H h."
+  },
+  "Q23-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q23-prompt-1.wav",
+    "seconds": 2.664041666666667,
+    "sha256": "dbb245f15a9434bbffd8811f9c9816daf8aa6322fb160811ee1e54eb9da7a770",
+    "text": "Which letter pair begins igloo?"
+  },
+  "Q23-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q23-prompt-2.wav",
+    "seconds": 3.170625,
+    "sha256": "25582b5d110ca510db9445f042b4ea08ab80d5c9af2f66c40d5bad791da4e6ed",
+    "text": "E e, A a, I i."
+  },
+  "Q23-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q23-reveal-1.wav",
+    "seconds": 3.7324166666666665,
+    "sha256": "a79266b7d9e55ffeaf73e73c47be20cb83611d249a84f8fc9e3d3fba70015bec",
+    "text": "Igloo begins with the short i sound."
+  },
+  "Q23-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q23-reveal-2.wav",
+    "seconds": 1.0615416666666666,
+    "sha256": "aba7a132b28815d201d78fe86de104ed63f2dc096f6d1a696b6bc96a75fdf355",
+    "text": "I i."
+  },
+  "Q24-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q24-prompt-1.wav",
+    "seconds": 3.1844791666666667,
+    "sha256": "66c9782d09526205789bbcacaa3c2a06fd8552ebaa87b601c04a79beae45c602",
+    "text": "Which letter does Apple begin with?"
+  },
+  "Q24-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q24-prompt-2.wav",
+    "seconds": 1.5752291666666667,
+    "sha256": "6340b2e7a7208c5e7b41b6c601b1e9d934652628522bdc5729f444ab8e0cc7d1",
+    "text": "A, B, C."
+  },
+  "Q24-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q24-reveal-1.wav",
+    "seconds": 2.1159583333333334,
+    "sha256": "5cae0c4386b0dd98951c24e282e51fcc87fa2a84538d60f0399fcd5a4f6f9064",
+    "text": "Apple begins with A."
+  },
+  "Q24-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q24-reveal-2.wav",
+    "seconds": 3.1904583333333334,
+    "sha256": "9938630b40c60915a18d157926a7c2c696c8d11bbf96ad24d454284614f04833",
+    "text": "Its first sound is short a."
+  },
+  "Q25-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q25-prompt-1.wav",
+    "seconds": 3.1908333333333334,
+    "sha256": "acad57aa7bc47baf2cee3c60ceb5d3106f73b30d8411fe8224bf5be61cb25924",
+    "text": "Which letter does Elephant begin with?"
+  },
+  "Q25-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q25-prompt-2.wav",
+    "seconds": 1.5839375,
+    "sha256": "9ec137af21f24dc99de60a44621bbbf4fd7c77eab8715903675632c3b7c16842",
+    "text": "A, E, O."
+  },
+  "Q25-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q25-reveal-1.wav",
+    "seconds": 2.12325,
+    "sha256": "a5b4f7886158328ac044fe24b73585bd0cb17b988065a7474767bbb46a82f1b8",
+    "text": "Elephant begins with E."
+  },
+  "Q25-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q25-reveal-2.wav",
+    "seconds": 3.189375,
+    "sha256": "6ec7d13cbcaa278c9c658192d9b1bc25b795d98a8ea465e96360a9f3f3416c7c",
+    "text": "Its first sound is short e."
+  },
+  "Q63-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q63-prompt-1.wav",
+    "seconds": 3.7306666666666666,
+    "sha256": "42e960ab10436e63a5b7bfb7179340eb3343cc9b34a40f3d7d98b910f9aea912",
+    "text": "Which letter pair does DOG begin with?"
+  },
+  "Q63-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q63-prompt-2.wav",
+    "seconds": 4.796104166666667,
+    "sha256": "d14bf1f085166503133e24bb06a7cc907aaf7a8f6541a15a73099087b4562a53",
+    "text": "A, B b, B, D d, C, M m."
+  },
+  "Q63-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q63-reveal-1.wav",
+    "seconds": 2.1276041666666665,
+    "sha256": "195926decf7936b56f438ee4e2673400739073531fe0d7bcfaa9d24a1cd6298e",
+    "text": "Dog begins with /d/."
+  },
+  "Q63-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q63-reveal-2.wav",
+    "seconds": 1.058625,
+    "sha256": "0e66177b8077e340122c9f66ef7aa39340894c8ec876f48e1517ecf297132e49",
+    "text": "D d."
+  },
+  "Q64-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q64-prompt-1.wav",
+    "seconds": 3.7319583333333335,
+    "sha256": "cdeba8e3a0c14446b5015ec0273e7062b57f4ad004a594990df7123ec8f35deb",
+    "text": "Which letter pair does SUN begin with?"
+  },
+  "Q64-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q64-prompt-2.wav",
+    "seconds": 4.813375,
+    "sha256": "60ed9c6f65189249c0ff6006c6208fc27248c1d06432192cde5ff06856201115",
+    "text": "A, H h, B, M m, C, S s."
+  },
+  "Q64-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q64-reveal-1.wav",
+    "seconds": 2.12875,
+    "sha256": "02dd5d2e8f158b2e8ae06bf4dc0ccd3f78fdf788406e50c1f6d19af282a8dcf7",
+    "text": "Sun begins with /s/."
+  },
+  "Q64-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q64-reveal-2.wav",
+    "seconds": 1.0666666666666667,
+    "sha256": "6413a3234232e557c0231d36a8f2e3e653cf494e3d9726efb660f50e43c48fb9",
+    "text": "S s."
+  },
+  "Q65-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q65-prompt-1.wav",
+    "seconds": 3.74175,
+    "sha256": "28b10c0c9b06678bd81f9f4a3279582c88c8db6c28906557c6be9b011a648cda",
+    "text": "Which letter pair does ELEPHANT begin with?"
+  },
+  "Q65-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q65-prompt-2.wav",
+    "seconds": 4.798875,
+    "sha256": "25a7825616329989d552058b7cb9b002f9d606921cb97420bb8ef639ff54580d",
+    "text": "A, I i, B, E e, C, H h."
+  },
+  "Q65-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q65-reveal-1.wav",
+    "seconds": 2.675104166666667,
+    "sha256": "01edf9b1fa7655564d7e7fa548c2b1c6b3221868deef874e1b04c4f5762de73b",
+    "text": "Elephant begins with short e."
+  },
+  "Q65-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q65-reveal-2.wav",
+    "seconds": 1.0645833333333334,
+    "sha256": "53fb767cbd5cf865db03d71d356ee4ee6cd81e78530f6e31f047156fbf2e9c9a",
+    "text": "E e."
+  },
+  "Q66-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q66-prompt-1.wav",
+    "seconds": 3.7210833333333335,
+    "sha256": "d1d048a328aa561ce84ffe6e42971f16400f70cc015877ff3af3bdaf6b851e23",
+    "text": "Which letter pair does BOAT begin with?"
+  },
+  "Q66-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q66-prompt-2.wav",
+    "seconds": 4.778645833333333,
+    "sha256": "4786c0484908bf88ed4ba19e2c08a6494679ff4ad3c831a31e75ef2f92fd92ee",
+    "text": "A, D d, B, B b, C, M m."
+  },
+  "Q66-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q66-reveal-1.wav",
+    "seconds": 2.127375,
+    "sha256": "5825bce235d914019aaf7dcc4a740eceddf9f21adf5bf7532442569af9e0e269",
+    "text": "Boat begins with /b/."
+  },
+  "Q66-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q66-reveal-2.wav",
+    "seconds": 1.0622083333333334,
+    "sha256": "402321e5d05c677773b8aa70248dde0a4eeb797427ec37bf736f41fda23bf138",
+    "text": "B b."
+  },
+  "Q67-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q67-prompt-1.wav",
+    "seconds": 3.7118125,
+    "sha256": "54bdb12162d7e237ee405538efb88568735630c79b8ea3880bb66011bcc2df4d",
+    "text": "Which letter pair does FISH begin with?"
+  },
+  "Q67-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q67-prompt-2.wav",
+    "seconds": 4.792833333333333,
+    "sha256": "7750cb86b54c8a89ea34560cfcf4267f29daf6292594557bdeb779afdaa2dcd2",
+    "text": "A, S s, B, H h, C, F f."
+  },
+  "Q67-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q67-reveal-1.wav",
+    "seconds": 2.1262708333333333,
+    "sha256": "875ec25a8dd61e841ecf89e1c8bea948a0622ff2bf2f59185c51bc25bec46dcb",
+    "text": "Fish begins with /f/."
+  },
+  "Q67-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q67-reveal-2.wav",
+    "seconds": 1.06425,
+    "sha256": "80741aa4afc5fe368ab0bf03f8a49fde1a2a13849a13f4efb5f81c8c466737fd",
+    "text": "F f."
+  },
+  "WB-08-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-08-prompt-1.wav",
+    "seconds": 5.857895833333333,
+    "sha256": "14024eddac8ea7f253edcfdeb9678b8257836e1ade8ba2bb3b77559484356bfb",
+    "text": "Write the capital and small letter at the start of monkey."
+  },
+  "WB-08-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-08-reveal-1.wav",
+    "seconds": 2.1198958333333335,
+    "sha256": "0e08c921a345826e8d9bb69c096692767294523433324f3a96da6c409cd2d743",
+    "text": "Monkey starts with /m/."
+  },
+  "WB-08-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-08-reveal-2.wav",
+    "seconds": 1.0612291666666667,
+    "sha256": "8e22c1a941fd8bae1dd3051ee30e78e3c021ff1711c756312f13f845fad4072c",
+    "text": "M m."
+  },
+  "WB-09-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-09-prompt-1.wav",
+    "seconds": 5.8625625,
+    "sha256": "495fa37f7fea4940360c8682214496bb456f969831c71007e78a98da74dfc79f",
+    "text": "Write the capital and small letter at the start of boat."
+  },
+  "WB-09-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-09-reveal-1.wav",
+    "seconds": 2.11725,
+    "sha256": "c011f81934e40870369ba31572fc5f260e482b1593277fb8bc0c7ccd7250b37c",
+    "text": "Boat starts with /b/."
+  },
+  "WB-09-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-09-reveal-2.wav",
+    "seconds": 1.0622083333333334,
+    "sha256": "402321e5d05c677773b8aa70248dde0a4eeb797427ec37bf736f41fda23bf138",
+    "text": "B b."
+  },
+  "WB-10-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-10-prompt-1.wav",
+    "seconds": 5.8660625,
+    "sha256": "f892e7901db72edbf3f267aaffb71a5eaf399498da20333c5ffd010c004f2b66",
+    "text": "Write the capital and small letter at the start of sun."
+  },
+  "WB-10-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-10-reveal-1.wav",
+    "seconds": 2.111458333333333,
+    "sha256": "6e1d6a0324e3d6a285b1de25346dd8a2ad1dbf3b9c8f704ede8e3a95a9e66b13",
+    "text": "Sun starts with /s/."
+  },
+  "WB-10-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-10-reveal-2.wav",
+    "seconds": 1.0666666666666667,
+    "sha256": "6413a3234232e557c0231d36a8f2e3e653cf494e3d9726efb660f50e43c48fb9",
+    "text": "S s."
+  },
+  "WB-11-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-11-prompt-1.wav",
+    "seconds": 5.875770833333333,
+    "sha256": "5d9cf87ea291c86df1d3e3aad6b690b2785437e63efc5c97f289726abcebe586",
+    "text": "Write the capital and small letter at the start of snail."
+  },
+  "WB-11-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-11-reveal-1.wav",
+    "seconds": 3.7233541666666667,
+    "sha256": "1aee313677e9b2af109b091a2fc4d1d2a68924b2265da75ff5d11dfb69b5596a",
+    "text": "Snail starts with /s/, just like sun."
+  },
+  "WB-11-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-11-reveal-2.wav",
+    "seconds": 1.0666666666666667,
+    "sha256": "6413a3234232e557c0231d36a8f2e3e653cf494e3d9726efb660f50e43c48fb9",
+    "text": "S s."
+  },
+  "WB-12-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-12-prompt-1.wav",
+    "seconds": 5.878229166666666,
+    "sha256": "eb3dc84885ee495230ee1dae7130144799d929f9b09d6e9f5bbf0b20fdae67f4",
+    "text": "Write the capital and small letter at the start of dog."
+  },
+  "WB-12-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-12-reveal-1.wav",
+    "seconds": 2.128604166666667,
+    "sha256": "b025759916e0763c9751972f4482351053c7d33095673263d87e781d7cc59760",
+    "text": "Dog starts with /d/."
+  },
+  "WB-12-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-12-reveal-2.wav",
+    "seconds": 1.058625,
+    "sha256": "0e66177b8077e340122c9f66ef7aa39340894c8ec876f48e1517ecf297132e49",
+    "text": "D d."
+  },
+  "WB-13-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-13-prompt-1.wav",
+    "seconds": 5.857104166666667,
+    "sha256": "6d99f8e480c09aec484e3442d778ec460f9ca8059a8f9dc89b0dc9094ab1316a",
+    "text": "Write the capital and small letter at the start of hat."
+  },
+  "WB-13-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-13-reveal-1.wav",
+    "seconds": 2.127125,
+    "sha256": "40566e32336b8089019e5b2ef63501e8c1c2c65e5d6b1cb0c883273302d324a0",
+    "text": "Hat starts with /h/."
+  },
+  "WB-13-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-13-reveal-2.wav",
+    "seconds": 1.0604583333333333,
+    "sha256": "4ee4fe0e9b383146f0d69d75b3b3e964bd77a9119b7f0b417dc8a30d3eabbb0d",
+    "text": "H h."
+  },
+  "WB-14-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-14-prompt-1.wav",
+    "seconds": 5.869104166666666,
+    "sha256": "22efae835759e29c67563c875133d10f7fa305cd8eb5d470eb565c9e17e80140",
+    "text": "Write the capital and small letter at the start of grapes."
+  },
+  "WB-14-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-14-reveal-1.wav",
+    "seconds": 2.1214583333333334,
+    "sha256": "77f6a1424a3fea94c61d744794686f600115c6e720931dcdc44e752ab6cf6933",
+    "text": "Grapes starts with /g/."
+  },
+  "WB-14-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-14-reveal-2.wav",
+    "seconds": 1.0666666666666667,
+    "sha256": "130ae7a8eb0c181ae9602d75d2a6bc673ae45dfc8d2fe339f95714bb6ee393c0",
+    "text": "G g."
+  },
+  "WB-15-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-15-prompt-1.wav",
+    "seconds": 5.8833125,
+    "sha256": "88fd63144b635924c06d0d54838d4cbe125eb986cc04a28380349dabbb593415",
+    "text": "Write the capital and small letter at the start of elephant."
+  },
+  "WB-15-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-15-reveal-1.wav",
+    "seconds": 2.664041666666667,
+    "sha256": "e7394ce21a001e4513f1e1b5fd5796b0b65847212909bf38d60ab2966c10bac0",
+    "text": "Elephant starts with short e."
+  },
+  "WB-15-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-15-reveal-2.wav",
+    "seconds": 1.0645833333333334,
+    "sha256": "53fb767cbd5cf865db03d71d356ee4ee6cd81e78530f6e31f047156fbf2e9c9a",
+    "text": "E e."
+  },
+  "WB-16-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-16-prompt-1.wav",
+    "seconds": 5.872916666666667,
+    "sha256": "d5d00d75100e05213d35a9c6ea2971d93a88979c3bce4b993994b1a2ba36a044",
+    "text": "Write the capital and small letter at the start of igloo."
+  },
+  "WB-16-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-16-reveal-1.wav",
+    "seconds": 2.662145833333333,
+    "sha256": "3b8d3927229167b3e38a5aa05eabf0e96392fb989076eb0f6ac67ff9008d8c91",
+    "text": "Igloo starts with short i."
+  },
+  "WB-16-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-16-reveal-2.wav",
+    "seconds": 1.0615416666666666,
+    "sha256": "aba7a132b28815d201d78fe86de104ed63f2dc096f6d1a696b6bc96a75fdf355",
+    "text": "I i."
+  },
+  "WB-17-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-17-prompt-1.wav",
+    "seconds": 5.858604166666667,
+    "sha256": "43beb3c4e512b5c404a5cf539796edfd0c83156ea48a94d0ed6320a5a25ecf92",
+    "text": "Write the capital and small letter at the start of fish."
+  },
+  "WB-17-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-17-reveal-1.wav",
+    "seconds": 2.114520833333333,
+    "sha256": "08adddad742565b471913666b5fe371cda2d2ae6628591fda65fa70d05a2edef",
+    "text": "Fish starts with /f/."
+  },
+  "WB-17-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-17-reveal-2.wav",
+    "seconds": 1.06425,
+    "sha256": "80741aa4afc5fe368ab0bf03f8a49fde1a2a13849a13f4efb5f81c8c466737fd",
+    "text": "F f."
+  },
+  "E04-open-1": {
+    "path": "teacher-joy/audio/paced/E04-open-1.wav",
+    "seconds": 6.943708333333333,
+    "sha256": "b3ecb91bafdb35e99928c897d6e8937c5390c93e4da1f007509405b4ca91e9dc",
+    "text": "We are looking for five special vowel letters: a, e, i, o, u."
+  },
+  "E04-demo-1": {
+    "path": "teacher-joy/audio/paced/E04-demo-1.wav",
+    "seconds": 5.348458333333333,
+    "sha256": "3c982324c6d3f6d29b16ae422a83126b25f41fcb5cbb9cc7cf7afda5890d6b18",
+    "text": "These five vowel letters are A, E, I, O, U."
+  },
+  "E04-demo-2": {
+    "path": "teacher-joy/audio/paced/E04-demo-2.wav",
+    "seconds": 6.3968541666666665,
+    "sha256": "383cc49963418083234b46480a9bc1a5f509cfee49c7e3a1566e2f214bf07fe9",
+    "text": "Listen to the first sounds in apple, egg, igloo, pot and umbrella."
+  },
+  "E04-demo-3": {
+    "path": "teacher-joy/audio/paced/E04-demo-3.wav",
+    "seconds": 3.7230416666666666,
+    "sha256": "565d50f723ea3016912365d1cbbcc71847b515227f6570bb47a8ee012aa240be",
+    "text": "In bed, E is the vowel letter."
+  },
+  "E04-demo-4": {
+    "path": "teacher-joy/audio/paced/E04-demo-4.wav",
+    "seconds": 4.7997708333333335,
+    "sha256": "883e0bd6439af68fe8833e3361c70e82b7f032ddab4a8e4b12bc8553d6b5e291",
+    "text": "Some vowel letters have different sounds in other words."
+  },
+  "E04-close-1": {
+    "path": "teacher-joy/audio/paced/E04-close-1.wav",
+    "seconds": 3.1963541666666666,
+    "sha256": "f69cf0da63dfc8035719c825616780ffe63797edd7e088188fbbd93f7e4074e4",
+    "text": "You practised the five vowel letters."
+  },
+  "E04-close-2": {
+    "path": "teacher-joy/audio/paced/E04-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "Q68-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q68-prompt-1.wav",
+    "seconds": 0.7466666666666667,
+    "sha256": "05666abba02301ed77767e3fce7653ba7758be0c03e21dda1e07c8d421cfcbaf",
+    "text": "PEN."
+  },
+  "Q68-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q68-prompt-2.wav",
+    "seconds": 3.7310625,
+    "sha256": "f42049cf509c78d2e9a8d4222ff424030a0015e2614b5ce527d9ceabfb45b2e4",
+    "text": "Which letter is the vowel in PEN?"
+  },
+  "Q68-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q68-prompt-3.wav",
+    "seconds": 3.1738541666666666,
+    "sha256": "3870dc7109c2e2a5991d6679fe2e41c8f127679479fbbd0c173a4d0d8bc860f4",
+    "text": "A, p, B, e, C, n."
+  },
+  "Q68-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q68-reveal-1.wav",
+    "seconds": 1.5759166666666666,
+    "sha256": "f158fc93ea08a2976eb01a61d1f9cfcb8568ca5483b3d50d7280440679c30518",
+    "text": "P, e, n."
+  },
+  "Q68-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q68-reveal-2.wav",
+    "seconds": 3.176041666666667,
+    "sha256": "5c0872d894ece08e954c36079b040df82f89e24ae9d1ab3e7610df935143a1b1",
+    "text": "E is the vowel in pen."
+  },
+  "Q69-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q69-prompt-1.wav",
+    "seconds": 0.7253333333333334,
+    "sha256": "61259e5efceac2602a5abec81ce744771c8d9d20a3339bb0834f7bf8bb60ca4f",
+    "text": "SUN."
+  },
+  "Q69-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q69-prompt-2.wav",
+    "seconds": 3.7251041666666667,
+    "sha256": "21af1291ad50abc4bc83a7ae0dca136d07a5fdff3284525df77c0fe5f877cd25",
+    "text": "Which letter is the vowel in SUN?"
+  },
+  "Q69-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q69-prompt-3.wav",
+    "seconds": 3.175895833333333,
+    "sha256": "268e0d575a3adaeed0c55675221f04790084fc7a2d51827a18d7b04361f3bf90",
+    "text": "A, s, B, n, C, u."
+  },
+  "Q69-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q69-reveal-1.wav",
+    "seconds": 1.5746666666666667,
+    "sha256": "375a14f7115e327e2070af346885ce03312e05d3b418df952816cf262928ab28",
+    "text": "S, u, n."
+  },
+  "Q69-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q69-reveal-2.wav",
+    "seconds": 3.1689166666666666,
+    "sha256": "102ce98590ec7d4ecb2db95ea16196431cb4c1b400e0e16b854943c9f88903c2",
+    "text": "U is the vowel in sun."
+  },
+  "Q70-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q70-prompt-1.wav",
+    "seconds": 0.832,
+    "sha256": "721db8380ccd29ecc303dcb66e29619b97ad69fb207bc7b3b4a24bd3304387b1",
+    "text": "DOG."
+  },
+  "Q70-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q70-prompt-2.wav",
+    "seconds": 3.7226458333333334,
+    "sha256": "2b537b1747bbb4d4e1108cec1be3e9dc861527fab718a46d08240b92e20f12e4",
+    "text": "Which letter is the vowel in DOG?"
+  },
+  "Q70-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q70-prompt-3.wav",
+    "seconds": 3.1738958333333334,
+    "sha256": "96fbbd669c0648a0fdff0b9f52f4d1fa69d7962262c395822a0e2a8ea5cc5b93",
+    "text": "A, d, B, o, C, g."
+  },
+  "Q70-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q70-reveal-1.wav",
+    "seconds": 1.6098541666666666,
+    "sha256": "a68c021bdcc85233a311e7c8089ef0de325756444799c4f7949a8bae1f091cbf",
+    "text": "D, o, g."
+  },
+  "Q70-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q70-reveal-2.wav",
+    "seconds": 3.1720208333333333,
+    "sha256": "9fc3d3544b744e3a3924976b3a3a9b78efd91c33ebf8c761a662270b52c15267",
+    "text": "O is the vowel in dog."
+  },
+  "Q71-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q71-prompt-1.wav",
+    "seconds": 0.7253333333333334,
+    "sha256": "5b10b049d6709475efd5690149143e0554e8be4d4e01f7301ccbd3df979378eb",
+    "text": "RING."
+  },
+  "Q71-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q71-prompt-2.wav",
+    "seconds": 3.7272916666666664,
+    "sha256": "4cf0f73aa74a117512c8435b8693f8501de1d675bf3416d3d84550b6092cd179",
+    "text": "Which letter is the vowel in RING?"
+  },
+  "Q71-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q71-prompt-3.wav",
+    "seconds": 3.1908958333333333,
+    "sha256": "fb4ed69f79ba63ec8a3b932a29d506bb4a6e6496057b25864f6a31d377b22ab6",
+    "text": "A, r, B, i, C, g."
+  },
+  "Q71-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q71-reveal-1.wav",
+    "seconds": 2.1167708333333333,
+    "sha256": "935a9074fde7ff87002efc04e4fa3f41cbdd2b10581ee0ae834315ea5624bea6",
+    "text": "R, i, n, g."
+  },
+  "Q71-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q71-reveal-2.wav",
+    "seconds": 3.180458333333333,
+    "sha256": "0ea0746f18d01aa8543c00bbbe3694e95bc4d4fe5fd592377f7db883767c0436",
+    "text": "I is the vowel in ring."
+  },
+  "Q72-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q72-prompt-1.wav",
+    "seconds": 0.8106666666666666,
+    "sha256": "f69cc5fb3f922074ec4a3e8db9d0aab5817de1a472eef8a26f1a5ec26d886fc8",
+    "text": "STAR."
+  },
+  "Q72-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q72-prompt-2.wav",
+    "seconds": 3.721041666666667,
+    "sha256": "1a7e61aa5995ee7aebaaaa561db57d6aaeb8b96b7c5887b15291bf2db666df48",
+    "text": "Which letter is the vowel in STAR?"
+  },
+  "Q72-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q72-prompt-3.wav",
+    "seconds": 3.183666666666667,
+    "sha256": "61f29b63001943175a8eaf88875ab6348bd08ce62e900af2447ec23511dd57df",
+    "text": "A, s, B, r, C, a."
+  },
+  "Q72-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q72-reveal-1.wav",
+    "seconds": 2.1112083333333334,
+    "sha256": "7fb130c2425d3874d4d8aad2e723c4d9fca48046d825786ed1e9f726133f944c",
+    "text": "S, t, a, r."
+  },
+  "Q72-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q72-reveal-2.wav",
+    "seconds": 3.1587916666666667,
+    "sha256": "b60abf9444b70217337c223296c8481323dfef43fe0ab846e989bfcfda7a815c",
+    "text": "A is the vowel in star."
+  },
+  "WB-18-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-18-prompt-1.wav",
+    "seconds": 2.6532291666666667,
+    "sha256": "ea5566c34fe800ca126db564294abd887d68f7b18e2a1f6c1725ad2b940ac4bd",
+    "text": "Write the five vowel letters."
+  },
+  "WB-18-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-18-reveal-1.wav",
+    "seconds": 2.6578333333333335,
+    "sha256": "4198764f28eefe765e9f52297910952c826eea7a6404bc50d7767314bdbdfa66",
+    "text": "A, E, I, O, U."
+  },
+  "WB-18-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-18-reveal-2.wav",
+    "seconds": 4.793229166666666,
+    "sha256": "3c1e931c82bfc35d3b5c32b64b1473ec4f285a4d3caa2908a58299bc4a56e7a7",
+    "text": "These are the five vowel letters we are learning."
+  },
+  "WB-19-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-19-prompt-1.wav",
+    "seconds": 0.6826666666666666,
+    "sha256": "f9b131a7c64551816d76cae208ab1bc600bb836a13b876623c651a36b08a18c8",
+    "text": "cap."
+  },
+  "WB-19-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-19-prompt-2.wav",
+    "seconds": 3.7233125,
+    "sha256": "ad1eda6879550238eb7fd357ae207c7235e256b86d3a4b15be3b81b5e0cbdcb5",
+    "text": "Which letter is the vowel in CAP?"
+  },
+  "WB-19-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-19-reveal-1.wav",
+    "seconds": 3.704458333333333,
+    "sha256": "82a7a9190631867813ad1476ea3826a8fd0bd4606066d3167da562b33ea17c41",
+    "text": "A is the vowel letter in cap."
+  },
+  "WB-20-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-20-prompt-1.wav",
+    "seconds": 0.832,
+    "sha256": "721db8380ccd29ecc303dcb66e29619b97ad69fb207bc7b3b4a24bd3304387b1",
+    "text": "dog."
+  },
+  "WB-20-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-20-prompt-2.wav",
+    "seconds": 3.7226458333333334,
+    "sha256": "2b537b1747bbb4d4e1108cec1be3e9dc861527fab718a46d08240b92e20f12e4",
+    "text": "Which letter is the vowel in DOG?"
+  },
+  "WB-20-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-20-reveal-1.wav",
+    "seconds": 3.698875,
+    "sha256": "0353bea2657ba309fa3f8b8bb2d9871f94c23f3687d55d14581b94af1f53349a",
+    "text": "O is the vowel letter in dog."
+  },
+  "WB-21-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-21-prompt-1.wav",
+    "seconds": 0.7253333333333334,
+    "sha256": "61259e5efceac2602a5abec81ce744771c8d9d20a3339bb0834f7bf8bb60ca4f",
+    "text": "sun."
+  },
+  "WB-21-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-21-prompt-2.wav",
+    "seconds": 3.7251041666666667,
+    "sha256": "21af1291ad50abc4bc83a7ae0dca136d07a5fdff3284525df77c0fe5f877cd25",
+    "text": "Which letter is the vowel in SUN?"
+  },
+  "WB-21-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-21-reveal-1.wav",
+    "seconds": 3.7092708333333335,
+    "sha256": "3bfc15d0f2d9dca3f8f94bc969108a09817320f0286f3db2a6199f4b658fc761",
+    "text": "U is the vowel letter in sun."
+  },
+  "WB-22-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-22-prompt-1.wav",
+    "seconds": 0.7466666666666667,
+    "sha256": "05666abba02301ed77767e3fce7653ba7758be0c03e21dda1e07c8d421cfcbaf",
+    "text": "pen."
+  },
+  "WB-22-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-22-prompt-2.wav",
+    "seconds": 3.7310625,
+    "sha256": "f42049cf509c78d2e9a8d4222ff424030a0015e2614b5ce527d9ceabfb45b2e4",
+    "text": "Which letter is the vowel in PEN?"
+  },
+  "WB-22-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-22-reveal-1.wav",
+    "seconds": 3.7078541666666665,
+    "sha256": "048c12b009b5088bf5663840312e10a54323132987a38474613f3d57ec632778",
+    "text": "E is the vowel letter in pen."
+  },
+  "WB-23-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-23-prompt-1.wav",
+    "seconds": 0.768,
+    "sha256": "d058039c268d7891fbda1db8388b1c0a5b23ea724dbb156bcb0df70622b475f2",
+    "text": "pot."
+  },
+  "WB-23-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-23-prompt-2.wav",
+    "seconds": 3.7214583333333335,
+    "sha256": "1515723bb2b2fae75a53f2eef8b7f7e5f5d4ffe770e426945b4711409e529200",
+    "text": "Which letter is the vowel in POT?"
+  },
+  "WB-23-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-23-reveal-1.wav",
+    "seconds": 3.7073541666666667,
+    "sha256": "e17aa45ac2d4e09d45292dc19df3d2ba74dd2c73c35f2b27f795ea5d5813aca8",
+    "text": "O is the vowel letter in pot."
+  },
+  "WB-24-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-24-prompt-1.wav",
+    "seconds": 0.8106666666666666,
+    "sha256": "f69cc5fb3f922074ec4a3e8db9d0aab5817de1a472eef8a26f1a5ec26d886fc8",
+    "text": "star."
+  },
+  "WB-24-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-24-prompt-2.wav",
+    "seconds": 3.721041666666667,
+    "sha256": "1a7e61aa5995ee7aebaaaa561db57d6aaeb8b96b7c5887b15291bf2db666df48",
+    "text": "Which letter is the vowel in STAR?"
+  },
+  "WB-24-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-24-reveal-1.wav",
+    "seconds": 3.698770833333333,
+    "sha256": "ec47296f4a20acdb74482ef0ae6822365e3a3e4df630ba53ce0a1d6c4921fe5a",
+    "text": "A is the vowel letter in star."
+  },
+  "WB-25-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-25-prompt-1.wav",
+    "seconds": 0.7253333333333334,
+    "sha256": "5b10b049d6709475efd5690149143e0554e8be4d4e01f7301ccbd3df979378eb",
+    "text": "ring."
+  },
+  "WB-25-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-25-prompt-2.wav",
+    "seconds": 3.7272916666666664,
+    "sha256": "4cf0f73aa74a117512c8435b8693f8501de1d675bf3416d3d84550b6092cd179",
+    "text": "Which letter is the vowel in RING?"
+  },
+  "WB-25-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-25-reveal-1.wav",
+    "seconds": 3.7057291666666665,
+    "sha256": "c5c6d1fa13eacf887e5309ac525c00be03feca29985186702d26211ae3fd3bf5",
+    "text": "I is the vowel letter in ring."
+  },
+  "WB-26-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-26-prompt-1.wav",
+    "seconds": 0.768,
+    "sha256": "6b4b6a90c12dfd8e96ae4713c352c457f9b7d7a94cc83c1d5b2cce9c8234ba3d",
+    "text": "ball."
+  },
+  "WB-26-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-26-prompt-2.wav",
+    "seconds": 3.7250208333333332,
+    "sha256": "3a2c51e285993d787c0d46bdb5432e7962b9980c4f2dfe92192e0a6aa72d63a3",
+    "text": "Which letter is the vowel in BALL?"
+  },
+  "WB-26-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-26-reveal-1.wav",
+    "seconds": 3.715,
+    "sha256": "99818eb2131ee74f2a4c970c052cad48235906e3b7455c39734731593204de63",
+    "text": "A is the vowel letter in ball."
+  },
+  "WB-27-prompt-1": {
+    "path": "teacher-joy/audio/paced/WB-27-prompt-1.wav",
+    "seconds": 4.242416666666666,
+    "sha256": "920ad622bacedd89d7706b31e1caef157aaca44df49b11f325479afa8e5c149d",
+    "text": "Find the five vowel letters in the grid."
+  },
+  "WB-27-prompt-2": {
+    "path": "teacher-joy/audio/paced/WB-27-prompt-2.wav",
+    "seconds": 2.6444375,
+    "sha256": "ecdf60f3f70b9a328014478b66af0a2dccfca549b15cb9b1fcd256f13a449f71",
+    "text": "Pause and finish each part."
+  },
+  "WB-27-reveal-1": {
+    "path": "teacher-joy/audio/paced/WB-27-reveal-1.wav",
+    "seconds": 2.6578333333333335,
+    "sha256": "4198764f28eefe765e9f52297910952c826eea7a6404bc50d7767314bdbdfa66",
+    "text": "A, E, I, O, U."
+  },
+  "WB-27-reveal-2": {
+    "path": "teacher-joy/audio/paced/WB-27-reveal-2.wav",
+    "seconds": 2.1271666666666667,
+    "sha256": "2d1f34fe443260b127b7ace769d0e29b2c824c5078de2b6061f88cfd75840133",
+    "text": "Check your five choices."
+  },
+  "E05-open-1": {
+    "path": "teacher-joy/audio/paced/E05-open-1.wav",
+    "seconds": 6.391916666666667,
+    "sha256": "9544c493b43b51e18c65603d7dd981df2160d38e3f5f41345fcb8ef6d0c56683",
+    "text": "A noun names a person, an animal, a place or a thing."
+  },
+  "E05-demo-1": {
+    "path": "teacher-joy/audio/paced/E05-demo-1.wav",
+    "seconds": 3.193625,
+    "sha256": "4eb5b57904c6a31f4db61a6b877edcb5e76596bce4c38aa6309ddf09e9980f4c",
+    "text": "A noun is a naming word."
+  },
+  "E05-demo-2": {
+    "path": "teacher-joy/audio/paced/E05-demo-2.wav",
+    "seconds": 2.1277708333333334,
+    "sha256": "e6b015c04959d6d44d96fda36fe45f7f8f32724ba93b554488dbb1a53c5f29d5",
+    "text": "Doctor names a person."
+  },
+  "E05-demo-3": {
+    "path": "teacher-joy/audio/paced/E05-demo-3.wav",
+    "seconds": 2.1198958333333335,
+    "sha256": "541f84284d57d049206d86761194fedff95ede5c84601b5689da36ce1d9c16c5",
+    "text": "Horse names an animal."
+  },
+  "E05-demo-4": {
+    "path": "teacher-joy/audio/paced/E05-demo-4.wav",
+    "seconds": 2.1260833333333333,
+    "sha256": "b29843d599dd810078515a293c200ed4ac7b96994f31c231d19a36af74508312",
+    "text": "Library names a place."
+  },
+  "E05-demo-5": {
+    "path": "teacher-joy/audio/paced/E05-demo-5.wav",
+    "seconds": 2.1303541666666668,
+    "sha256": "977bb0bc798254bac3a016e19629dcccda77129e6aeb3012f740fd05ed067974",
+    "text": "Cup names a thing."
+  },
+  "E05-demo-6": {
+    "path": "teacher-joy/audio/paced/E05-demo-6.wav",
+    "seconds": 3.730583333333333,
+    "sha256": "dc0d344302f10539cc714fc1a1ae8c94be776704a04d82784584e27ad9324f63",
+    "text": "Horse and bell are both naming words."
+  },
+  "E05-close-1": {
+    "path": "teacher-joy/audio/paced/E05-close-1.wav",
+    "seconds": 5.344520833333333,
+    "sha256": "03d7dde24a289f68252116e6050d643a2968bc0b990ac027fa950a555350ffa7",
+    "text": "You practised nouns that name people, animals, places and things."
+  },
+  "E05-close-2": {
+    "path": "teacher-joy/audio/paced/E05-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "Q04-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q04-prompt-1.wav",
+    "seconds": 2.6266666666666665,
+    "sha256": "b870a36f3067261d165a8d5f9d32c4ad2f5cc2da5de886896b7bdd8c566fb275",
+    "text": "Which word is a noun?"
+  },
+  "Q04-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q04-prompt-2.wav",
+    "seconds": 3.1778333333333335,
+    "sha256": "5f710a44cb45631f5b0a60331ada503476d0da0163ac3b3e4b6d85e2c8631826",
+    "text": "A, run, B, tree, C, sleep."
+  },
+  "Q04-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q04-reveal-1.wav",
+    "seconds": 2.6647083333333335,
+    "sha256": "684d6db1b69c53ef21cb945ddea4bfea9b82f60564771defe813ad93b972a242",
+    "text": "Tree is a naming word."
+  },
+  "Q04-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q04-reveal-2.wav",
+    "seconds": 2.6213125,
+    "sha256": "b4eba632023439e134e13847c71a796379bd453dd044271ab2af243abcda1209",
+    "text": "A tree is a thing."
+  },
+  "Q33-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q33-prompt-1.wav",
+    "seconds": 4.259,
+    "sha256": "6ff13491b4655a9f8703839464a3d50f554e6de8d8ff255cc4149d808532121a",
+    "text": "Which word names a person? run, teacher, jump."
+  },
+  "Q33-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q33-reveal-1.wav",
+    "seconds": 2.1263541666666668,
+    "sha256": "2edb9e6bba2c1c271fbc94ef2bd30418fbbcb9fc97d3df4949bf1333daa650bb",
+    "text": "Teacher names a person."
+  },
+  "Q34-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q34-prompt-1.wav",
+    "seconds": 4.2588125,
+    "sha256": "ed39b2666d1a9d9df0cba1691a293a445f1e766697dd659d7e66a81d5ce994ad",
+    "text": "Which word names a thing? swim, bag, dance."
+  },
+  "Q34-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q34-reveal-1.wav",
+    "seconds": 2.1103125,
+    "sha256": "89e71862bf821bc3bc27c5abd08de7ddfbf46ff0d162be547ad8e48352cef454",
+    "text": "Bag names a thing."
+  },
+  "Q35-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q35-prompt-1.wav",
+    "seconds": 4.265541666666667,
+    "sha256": "89dd62505e16d43ca96d3c75ed80f3f6dd1fdf9ac5af3d99895886b25aef2d91",
+    "text": "Which word names a place? eat, jump, park."
+  },
+  "Q35-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q35-reveal-1.wav",
+    "seconds": 2.1095208333333333,
+    "sha256": "e786cd3995fe632788fef9f38b715d0ab39d07cddab0aec13951f0b80f13a3be",
+    "text": "Park names a place."
+  },
+  "Q36-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q36-prompt-1.wav",
+    "seconds": 4.258791666666666,
+    "sha256": "2ed59f5219438a387afba755010120f20163438ceeedc1f4aa0744f8b117027e",
+    "text": "Which word names an animal? write, dog, sleep."
+  },
+  "Q36-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q36-reveal-1.wav",
+    "seconds": 2.127854166666667,
+    "sha256": "e49a7656b842fafca7604456b322aef3d7a1c6082fbc624ed1a2454ed2b364a5",
+    "text": "Dog names an animal."
+  },
+  "Q37-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q37-prompt-1.wav",
+    "seconds": 4.778479166666667,
+    "sha256": "d8f508df4bea26dfeca83840b9a98639dab820bd47cef1244e5ca24949351901",
+    "text": "A girl plays with a dog and a ball."
+  },
+  "Q37-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q37-prompt-2.wav",
+    "seconds": 3.7262291666666667,
+    "sha256": "b6b35ecec301f5992880f82bf141a5cd53faf3784745b0584130dfd30f0dd8b7",
+    "text": "Find three naming words in the sentence."
+  },
+  "Q37-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q37-reveal-1.wav",
+    "seconds": 2.1098958333333333,
+    "sha256": "9e60dce0902054badb3c17faeca3c50af171b199484287fee9b7e319ffd90ed9",
+    "text": "Girl names a person."
+  },
+  "Q37-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q37-reveal-2.wav",
+    "seconds": 2.127854166666667,
+    "sha256": "e49a7656b842fafca7604456b322aef3d7a1c6082fbc624ed1a2454ed2b364a5",
+    "text": "Dog names an animal."
+  },
+  "Q37-reveal-3": {
+    "path": "teacher-joy/audio/paced/Q37-reveal-3.wav",
+    "seconds": 2.1241666666666665,
+    "sha256": "04cfefc84e1905af6006f202f6d0c719fa852a16c0af181eea552238879471b4",
+    "text": "Ball names a thing."
+  },
+  "Q38-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q38-prompt-1.wav",
+    "seconds": 4.2621875,
+    "sha256": "9624960c108d76a98aa13a27a4fd9286f618a22481510e387257c37b37358e67",
+    "text": "Which word names a person? mum, run, jump."
+  },
+  "Q38-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q38-reveal-1.wav",
+    "seconds": 2.111645833333333,
+    "sha256": "77048020a084909e757ac3e569d6ec2cda776b5f75acbd1c47a4e0899966bb49",
+    "text": "Mum names a person."
+  },
+  "Q39-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q39-prompt-1.wav",
+    "seconds": 4.25725,
+    "sha256": "1807768a85094fee6a0ddd3bf8b4a0860d4e5ea6d9e518fe1e7f976a16dc3434",
+    "text": "Which word names a place? sleep, school, sing."
+  },
+  "Q39-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q39-reveal-1.wav",
+    "seconds": 2.1285625,
+    "sha256": "cc40093141e81a4f6c502fd7b298d7a914eb11646d15bd684d5ade4806dca7f0",
+    "text": "School names a place."
+  },
+  "Q40-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q40-prompt-1.wav",
+    "seconds": 4.285125,
+    "sha256": "5680384337704220bf41ed678221581716b500eff5413b9629dc685985fd861f",
+    "text": "Which word names a thing? hop, pencil, swim."
+  },
+  "Q40-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q40-reveal-1.wav",
+    "seconds": 2.120041666666667,
+    "sha256": "3a9ec0cd8616bfc9a0b04bcc794f01f9aceab1b15b4fe422fac2baafbc739a70",
+    "text": "Pencil names a thing."
+  },
+  "Q78-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q78-prompt-1.wav",
+    "seconds": 3.1982083333333335,
+    "sha256": "65cfead036ba0fe2186e47ba470b1a523e77945aabea3786a7e3152f3798f29e",
+    "text": "Which word is a naming word?"
+  },
+  "Q78-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q78-prompt-2.wav",
+    "seconds": 3.1918125,
+    "sha256": "aa7c69b0e3afb05c4bb65af862ed48e5b5e010398555c495de302cac8b5fd577",
+    "text": "A, run, B, cat, C, jump."
+  },
+  "Q78-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q78-reveal-1.wav",
+    "seconds": 2.1291458333333333,
+    "sha256": "a8e637e66762ad07a7ab4c6fdf1be9ac81e191c3be398350a70b87db4e629f0e",
+    "text": "Cat names an animal."
+  },
+  "Q79-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q79-prompt-1.wav",
+    "seconds": 3.1982083333333335,
+    "sha256": "65cfead036ba0fe2186e47ba470b1a523e77945aabea3786a7e3152f3798f29e",
+    "text": "Which word is a naming word?"
+  },
+  "Q79-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q79-prompt-2.wav",
+    "seconds": 3.1942708333333334,
+    "sha256": "dcd78e8578ae6e20a3d884b5d12030f058cbce453f80dda373a918a20f4b9285",
+    "text": "A, play, B, girl, C, sleep."
+  },
+  "Q79-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q79-reveal-1.wav",
+    "seconds": 2.1098958333333333,
+    "sha256": "9e60dce0902054badb3c17faeca3c50af171b199484287fee9b7e319ffd90ed9",
+    "text": "Girl names a person."
+  },
+  "Q80-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q80-prompt-1.wav",
+    "seconds": 3.1982083333333335,
+    "sha256": "65cfead036ba0fe2186e47ba470b1a523e77945aabea3786a7e3152f3798f29e",
+    "text": "Which word is a naming word?"
+  },
+  "Q80-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q80-prompt-2.wav",
+    "seconds": 3.1891458333333333,
+    "sha256": "d2acd8d78a9a1e5e39de871b08b025b1f32ac544bfa50e04246bddda583471bb",
+    "text": "A, hop, B, rabbit, C, skip."
+  },
+  "Q80-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q80-reveal-1.wav",
+    "seconds": 2.1102291666666666,
+    "sha256": "a90fd305f884c3822a46d12955f25a671bd3ad68cd39a339dc69ac843edad61b",
+    "text": "Rabbit names an animal."
+  },
+  "Q81-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q81-prompt-1.wav",
+    "seconds": 3.1982083333333335,
+    "sha256": "65cfead036ba0fe2186e47ba470b1a523e77945aabea3786a7e3152f3798f29e",
+    "text": "Which word is a naming word?"
+  },
+  "Q81-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q81-prompt-2.wav",
+    "seconds": 3.1945833333333336,
+    "sha256": "0de078068348b9e37b68b409b8acaca108c26441e27ec2d2c1991951622639ac",
+    "text": "A, sing, B, book, C, run."
+  },
+  "Q81-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q81-reveal-1.wav",
+    "seconds": 2.1085208333333334,
+    "sha256": "ecb8e2f38db1d232e590bf1ae919a603b996fe34bdace4aee86433f3a1b7d473",
+    "text": "Book names a thing."
+  },
+  "Q82-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q82-prompt-1.wav",
+    "seconds": 3.1982083333333335,
+    "sha256": "65cfead036ba0fe2186e47ba470b1a523e77945aabea3786a7e3152f3798f29e",
+    "text": "Which word is a naming word?"
+  },
+  "Q82-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q82-prompt-2.wav",
+    "seconds": 3.1984791666666665,
+    "sha256": "d32e52d67943409d8a66a4302c8d662b3fa5767ea960c5d1511d972783edaaf0",
+    "text": "A, walk, B, write, C, park."
+  },
+  "Q82-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q82-reveal-1.wav",
+    "seconds": 2.1095208333333333,
+    "sha256": "e786cd3995fe632788fef9f38b715d0ab39d07cddab0aec13951f0b80f13a3be",
+    "text": "Park names a place."
+  },
+  "E06-open-1": {
+    "path": "teacher-joy/audio/paced/E06-open-1.wav",
+    "seconds": 4.791291666666667,
+    "sha256": "7a17a9a8e58cd1a84516a8cd2ddad4e60e4b42c51fd93af4b0e41355b46efa8e",
+    "text": "An action word tells what someone or something does."
+  },
+  "E06-demo-1": {
+    "path": "teacher-joy/audio/paced/E06-demo-1.wav",
+    "seconds": 2.654625,
+    "sha256": "ba6f818ff6c9c4a77ab530ede85838b037a18e6115afda2703ed58a5b739a19e",
+    "text": "Clap is an action word."
+  },
+  "E06-demo-2": {
+    "path": "teacher-joy/audio/paced/E06-demo-2.wav",
+    "seconds": 1.5962916666666667,
+    "sha256": "6366002aa030b6653f82025e0219d36602b84eb6eb81881ad4ddd7c0d7cbf946",
+    "text": "The child claps."
+  },
+  "E06-demo-3": {
+    "path": "teacher-joy/audio/paced/E06-demo-3.wav",
+    "seconds": 3.1761458333333334,
+    "sha256": "6310e904cdebb1afda6588cce160d7f4f66cfbdb2e7c9b5e43fe3f755ac336f8",
+    "text": "Claps tells what the child does."
+  },
+  "E06-demo-4": {
+    "path": "teacher-joy/audio/paced/E06-demo-4.wav",
+    "seconds": 2.1296666666666666,
+    "sha256": "6058e70969e2ced5f6303c156a6b3908224a9e0f7c75a7b30ed8cc878c7e7c91",
+    "text": "The child is clapping."
+  },
+  "E06-demo-5": {
+    "path": "teacher-joy/audio/paced/E06-demo-5.wav",
+    "seconds": 3.7108541666666666,
+    "sha256": "025bac3c83bbb912fd121cc9fd35af97022c82828614ee50eecf61551cbc52ce",
+    "text": "The words can tell about an action."
+  },
+  "E06-close-1": {
+    "path": "teacher-joy/audio/paced/E06-close-1.wav",
+    "seconds": 3.1922083333333333,
+    "sha256": "fe844024e22853235d28d36f7dc0c05993a959cda8de29932608b1df65a3da7a",
+    "text": "You practised verbs and action words."
+  },
+  "E06-close-2": {
+    "path": "teacher-joy/audio/paced/E06-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "Q27-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q27-prompt-1.wav",
+    "seconds": 2.1222291666666666,
+    "sha256": "1b8eacbb8a04eb09f89346b608784be2951d95ff5b7dae1a10ab474670b0f159",
+    "text": "The boy can run."
+  },
+  "Q27-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q27-prompt-2.wav",
+    "seconds": 4.226229166666666,
+    "sha256": "df6a35068cdcd455d5515e55f83e65336a230a2e781b5e228db5d497f76b4e5e",
+    "text": "What is the action word in this sentence?"
+  },
+  "Q27-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q27-reveal-1.wav",
+    "seconds": 2.640791666666667,
+    "sha256": "29a58ed2d8cbb9b44c24589646afa0bfeaefb862a5c1d465a00afb408af04dd8",
+    "text": "Run is the action word."
+  },
+  "Q28-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q28-prompt-1.wav",
+    "seconds": 2.1115833333333334,
+    "sha256": "37ef4e3d0d56e48af54decb0ee1284dc9ada19e421406e6bf94621500935c758",
+    "text": "The frog can jump."
+  },
+  "Q28-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q28-prompt-2.wav",
+    "seconds": 4.226229166666666,
+    "sha256": "df6a35068cdcd455d5515e55f83e65336a230a2e781b5e228db5d497f76b4e5e",
+    "text": "What is the action word in this sentence?"
+  },
+  "Q28-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q28-reveal-1.wav",
+    "seconds": 2.658875,
+    "sha256": "e5ef0f32bf4101245ed60c358c29ee1fe7276133647048137163dca9a74a9cd6",
+    "text": "Jump is the action word."
+  },
+  "Q29-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q29-prompt-1.wav",
+    "seconds": 2.1059375,
+    "sha256": "c55bbc0a394d78ae51cc1b0a54984550ab457b699a2243826a8e4370df08a7d3",
+    "text": "The fish can swim."
+  },
+  "Q29-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q29-prompt-2.wav",
+    "seconds": 4.226229166666666,
+    "sha256": "df6a35068cdcd455d5515e55f83e65336a230a2e781b5e228db5d497f76b4e5e",
+    "text": "What is the action word in this sentence?"
+  },
+  "Q29-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q29-reveal-1.wav",
+    "seconds": 2.6540625,
+    "sha256": "7d06cc85a2f70fd870862763e16cfb0cbf747c3aa397b20bb4a057cf21b9ffe1",
+    "text": "Swim is the action word."
+  },
+  "Q30-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q30-prompt-1.wav",
+    "seconds": 2.1050416666666667,
+    "sha256": "126d76fda3bfef83c651e1f5b1b8f79a8365f9177066c5b608a1ad31706e5b0b",
+    "text": "The girl can dance."
+  },
+  "Q30-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q30-prompt-2.wav",
+    "seconds": 4.226229166666666,
+    "sha256": "df6a35068cdcd455d5515e55f83e65336a230a2e781b5e228db5d497f76b4e5e",
+    "text": "What is the action word in this sentence?"
+  },
+  "Q30-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q30-reveal-1.wav",
+    "seconds": 2.655875,
+    "sha256": "359f9b30f411ecd470321c386d84a61b2adb8beb8490fc162c1192c438d2627d",
+    "text": "Dance is the action word."
+  },
+  "Q31-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q31-prompt-1.wav",
+    "seconds": 1.5931875,
+    "sha256": "2ce36e4112bcc2ee84b5931150f86ed7ee40138772f36dcb8ac25ce413f7e88c",
+    "text": "I can write."
+  },
+  "Q31-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q31-prompt-2.wav",
+    "seconds": 4.226229166666666,
+    "sha256": "df6a35068cdcd455d5515e55f83e65336a230a2e781b5e228db5d497f76b4e5e",
+    "text": "What is the action word in this sentence?"
+  },
+  "Q31-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q31-reveal-1.wav",
+    "seconds": 2.6403125,
+    "sha256": "f09519d99e4bba8b138eb572d51537ae703d8c27a63b1b306a7e749c3e307399",
+    "text": "Write is the action word."
+  },
+  "Q32-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q32-prompt-1.wav",
+    "seconds": 1.593625,
+    "sha256": "6ad1c54d0b4f035eede27144b27be53ba281e81685ee300c219dac256cecfce9",
+    "text": "We can sing."
+  },
+  "Q32-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q32-prompt-2.wav",
+    "seconds": 4.226229166666666,
+    "sha256": "df6a35068cdcd455d5515e55f83e65336a230a2e781b5e228db5d497f76b4e5e",
+    "text": "What is the action word in this sentence?"
+  },
+  "Q32-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q32-reveal-1.wav",
+    "seconds": 2.6397916666666665,
+    "sha256": "0cdce974c5e519b44a105960a6bd74583e994d660135fc576cd2ce1acdd350c4",
+    "text": "Sing is the action word."
+  },
+  "Q73-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q73-prompt-1.wav",
+    "seconds": 2.1237291666666667,
+    "sha256": "696c5fb7d92cb4f92ad4a46b6554f7a92f30388901387bba5a8fbd3d637a528d",
+    "text": "A frog can blank."
+  },
+  "Q73-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q73-prompt-2.wav",
+    "seconds": 3.1781041666666665,
+    "sha256": "023f8116237b0b918b8beb817a97cc1f1e3c445690d1325a64648428a67a27d5",
+    "text": "A, run, B, jump, C, write."
+  },
+  "Q73-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q73-reveal-1.wav",
+    "seconds": 2.120645833333333,
+    "sha256": "1ed73af72fefdc67efcd67829c2f33bed64cbfb43df91be1500aa907e7256fb6",
+    "text": "A frog can jump."
+  },
+  "Q74-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q74-prompt-1.wav",
+    "seconds": 2.125875,
+    "sha256": "5d48a85c5012eeb0ff6453d8d12045c89110700ead546a9f0a21e765bbc78772",
+    "text": "A cheetah can blank."
+  },
+  "Q74-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q74-prompt-2.wav",
+    "seconds": 3.1763958333333333,
+    "sha256": "946cfc04b6b221f7d7c57a2173386beda3a0f5682eb9faacdc8710a70439f149",
+    "text": "A, read, B, fly, C, run."
+  },
+  "Q74-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q74-reveal-1.wav",
+    "seconds": 2.1277916666666665,
+    "sha256": "6cd493434fcf9fe6591f76c790f837a5e5576730565db6b99238997d782eb1db",
+    "text": "A cheetah can run."
+  },
+  "Q75-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q75-prompt-1.wav",
+    "seconds": 2.120625,
+    "sha256": "7945c502b63ed68b2d7cb9aa26ec564948ade944ac772f9a52ead6651ed4e663",
+    "text": "A rabbit can blank."
+  },
+  "Q75-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q75-prompt-2.wav",
+    "seconds": 3.1886666666666668,
+    "sha256": "daa4f6280820ecfb31b83f79750bd37094a00f82a21a3c2928d79483a10d889e",
+    "text": "A, hop, B, sing, C, write."
+  },
+  "Q75-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q75-reveal-1.wav",
+    "seconds": 2.1117291666666667,
+    "sha256": "51ffd106dcfd3a16a4af6d3640ac1c4b0912bae169d15ce1aa14e66de5fcda4a",
+    "text": "A rabbit can hop."
+  },
+  "Q76-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q76-prompt-1.wav",
+    "seconds": 2.643875,
+    "sha256": "7284889878f0705cb412c225ae864331651898be14cde8b6faf365f138e8c03d",
+    "text": "The girl walks to school."
+  },
+  "Q76-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q76-prompt-2.wav",
+    "seconds": 3.173625,
+    "sha256": "1c7a8b75cc68b07a182992b909127bee33c787975a7734e13606f8d78598d56d",
+    "text": "Which word is the action word?"
+  },
+  "Q76-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q76-prompt-3.wav",
+    "seconds": 3.190125,
+    "sha256": "39774ee89a3c180e25e601ca2a3cfcefac52d755a55d08058a4775bf4d394238",
+    "text": "A, girl, B, walks, C, school."
+  },
+  "Q76-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q76-reveal-1.wav",
+    "seconds": 2.656270833333333,
+    "sha256": "82ecc7f15248e31b6e09f4c4cd0a98479400369f5a7975bb0d100376bbcf25b3",
+    "text": "Walks is the action word."
+  },
+  "Q77-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q77-prompt-1.wav",
+    "seconds": 1.5867083333333334,
+    "sha256": "5eefb070200cccc1068dfc0269b5df323613d696d9fbefd88ce3d6b379932f36",
+    "text": "The fish swims."
+  },
+  "Q77-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q77-prompt-2.wav",
+    "seconds": 3.173625,
+    "sha256": "1c7a8b75cc68b07a182992b909127bee33c787975a7734e13606f8d78598d56d",
+    "text": "Which word is the action word?"
+  },
+  "Q77-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q77-prompt-3.wav",
+    "seconds": 3.1907083333333333,
+    "sha256": "2a1d3c26c1b4e6bdedfe9af1a77bfc3941cbde5bf015e205654f1557edb45f9f",
+    "text": "A, the, B, fish, C, swims."
+  },
+  "Q77-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q77-reveal-1.wav",
+    "seconds": 2.665583333333333,
+    "sha256": "8ce0d2a040f851ade29003224b1b61eff00f4d6177a0e684128ac7cabd891ab7",
+    "text": "Swims is the action word."
+  },
+  "E07-open-1": {
+    "path": "teacher-joy/audio/paced/E07-open-1.wav",
+    "seconds": 5.3230208333333335,
+    "sha256": "54dfd711f6fd632d420a7d03e80be7dda896b6b4ea477af1ceb8e52501188be4",
+    "text": "A sentence is a group of words that makes sense."
+  },
+  "E07-demo-1": {
+    "path": "teacher-joy/audio/paced/E07-demo-1.wav",
+    "seconds": 2.6414791666666666,
+    "sha256": "591413fe3df8064dbb1e5799008e49a699b251a9400ac5f1dcb633102a06e1ec",
+    "text": "These words are mixed up."
+  },
+  "E07-demo-2": {
+    "path": "teacher-joy/audio/paced/E07-demo-2.wav",
+    "seconds": 1.5891041666666668,
+    "sha256": "81fe820a51b08c9d9d983997bbb29b50ceafbb2b85a5257828fb2583cd7a9859",
+    "text": "First, A child."
+  },
+  "E07-demo-3": {
+    "path": "teacher-joy/audio/paced/E07-demo-3.wav",
+    "seconds": 1.0666666666666667,
+    "sha256": "15fb0596722e8006ba1800ea134a16ac189597efe88380a0867e4e14fe884c1e",
+    "text": "Next, reads."
+  },
+  "E07-demo-4": {
+    "path": "teacher-joy/audio/paced/E07-demo-4.wav",
+    "seconds": 1.5982083333333332,
+    "sha256": "a4ace3974f4dbbb4136c170affc82ea3cbf473a1b762823775f2ca6d31a22455",
+    "text": "Last, a story."
+  },
+  "E07-demo-5": {
+    "path": "teacher-joy/audio/paced/E07-demo-5.wav",
+    "seconds": 2.6497916666666668,
+    "sha256": "e18bb88002b2a434c01228dd20197ae48963bb63c6e135796b571603d7e1778e",
+    "text": "A child reads a story."
+  },
+  "E07-demo-6": {
+    "path": "teacher-joy/audio/paced/E07-demo-6.wav",
+    "seconds": 5.858,
+    "sha256": "a16bfd4701fa6ada14d6bb260f38e15586c4da8655539967db3c96ed1916cb53",
+    "text": "Start with a capital, leave spaces, end with a full stop."
+  },
+  "E07-demo-7": {
+    "path": "teacher-joy/audio/paced/E07-demo-7.wav",
+    "seconds": 1.04325,
+    "sha256": "73903cf3f7ff07d6f8c24e04b08988ab9ec06a50d3acfb7de9dbcad0b37383eb",
+    "text": "A cup."
+  },
+  "E07-demo-8": {
+    "path": "teacher-joy/audio/paced/E07-demo-8.wav",
+    "seconds": 1.0552291666666667,
+    "sha256": "e923a4c2f48435d2060d0f31e2f0303b2bfa2f3df803419c52998ca93e009e1b",
+    "text": "An egg."
+  },
+  "E07-demo-9": {
+    "path": "teacher-joy/audio/paced/E07-demo-9.wav",
+    "seconds": 3.7098958333333334,
+    "sha256": "1cb34c69eec91fda2fbb0c1808b7aa1ddcf9f8fa2a5ba6664c2bd2a7c4e3b7f2",
+    "text": "Listen to the sound at the beginning."
+  },
+  "E07-close-1": {
+    "path": "teacher-joy/audio/paced/E07-close-1.wav",
+    "seconds": 4.802770833333334,
+    "sha256": "60ac3d41495ccda5261b2daadf0f88192f065d850a970b5e7534c8ef0f605b3e",
+    "text": "You practised word order, capitals, spaces and full stops."
+  },
+  "E07-close-2": {
+    "path": "teacher-joy/audio/paced/E07-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "Q26-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q26-prompt-1.wav",
+    "seconds": 4.778645833333333,
+    "sha256": "725e4b598736c6680b86aae7762ec5d7b21965001f72db86d7fca85b50e2b04e",
+    "text": "Put the words in order. playing, The children, are."
+  },
+  "Q26-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q26-reveal-1.wav",
+    "seconds": 2.1243333333333334,
+    "sha256": "002bb3a1bcd3d00437336f7daebac29b09d0dc8c3c01d810742dbdec9660c001",
+    "text": "The children are playing."
+  },
+  "Q26-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q26-reveal-2.wav",
+    "seconds": 2.1246875,
+    "sha256": "8c19762935e5728eaa3d1f9aa7e04467629ab1b4b12653fe4c2cfeea51b94085",
+    "text": "Start with the children."
+  },
+  "Q26-reveal-3": {
+    "path": "teacher-joy/audio/paced/Q26-reveal-3.wav",
+    "seconds": 2.1294583333333335,
+    "sha256": "135134a175256954258a48db551fd8cb962f8c6de58c036256fa0228fa47c863",
+    "text": "Then are, then playing."
+  },
+  "Q26-reveal-4": {
+    "path": "teacher-joy/audio/paced/Q26-reveal-4.wav",
+    "seconds": 2.1050833333333334,
+    "sha256": "f6af14ef655720e2d958d3886c6fbe6da58528ed171432fad4c1462e8e87d3a4",
+    "text": "Add a full stop."
+  },
+  "Q41-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q41-prompt-1.wav",
+    "seconds": 4.810770833333334,
+    "sha256": "e5249e303bbeeacdedde73989227eb6cbaa49ff10a54503397f94199d267f23e",
+    "text": "Put these words in order. ball, a, has, Sam."
+  },
+  "Q41-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q41-reveal-1.wav",
+    "seconds": 2.150520833333333,
+    "sha256": "21242481760178214cf59a9eea6a1c5346ecbd64fda397131cb393c65e780742",
+    "text": "Sam has a ball."
+  },
+  "Q41-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q41-reveal-2.wav",
+    "seconds": 4.777395833333333,
+    "sha256": "7e3d648f8bbe0670c10485753d296577710a0e527ab3e7fdc7cc2671af909604",
+    "text": "Start with Sam and finish with a full stop."
+  },
+  "Q42-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q42-prompt-1.wav",
+    "seconds": 4.2643125,
+    "sha256": "b343188b79f8c335e659d6daf66eedef3d751363e4baea2a0e3b9937957f7213",
+    "text": "Put these words in order. runs, dog, The."
+  },
+  "Q42-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q42-reveal-1.wav",
+    "seconds": 1.5926875,
+    "sha256": "7e98be5b51fd70d95c17a223c8edd16d394d963a93c708387103e88c157f75eb",
+    "text": "The dog runs."
+  },
+  "Q42-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q42-reveal-2.wav",
+    "seconds": 2.1244375,
+    "sha256": "2cd104508571606b005bf116da4fe1f6f047347f08d383e246e6f07a086cbef8",
+    "text": "The dog tells who."
+  },
+  "Q42-reveal-3": {
+    "path": "teacher-joy/audio/paced/Q42-reveal-3.wav",
+    "seconds": 2.6585625,
+    "sha256": "de7a75ee48e978b7957f9c1476ca3795e4ef70998d23a33aa61dc1ea8d05d94f",
+    "text": "Runs tells what it does."
+  },
+  "Q43-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q43-prompt-1.wav",
+    "seconds": 4.798020833333333,
+    "sha256": "d339742c37ca395d0a1d3ad6925463b1af94307c5d550f34cae1a327e78fc796",
+    "text": "Put these words in order. a book, reads, Lily."
+  },
+  "Q43-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q43-reveal-1.wav",
+    "seconds": 2.123625,
+    "sha256": "5c54bf9b357759da470b387e2b6a139704adcda866bf3c68cd5a407500d3fceb",
+    "text": "Lily reads a book."
+  },
+  "Q43-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q43-reveal-2.wav",
+    "seconds": 2.6448958333333334,
+    "sha256": "a81197f34db5d6f5233da92d3e24969e77ca302dc0021c08c6a94c4a38f2dabf",
+    "text": "The words now make sense."
+  },
+  "Q83-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q83-prompt-1.wav",
+    "seconds": 4.792875,
+    "sha256": "e1564f2006236c6cd7ddc88f2a88ee76be94c27e8d7f3d79cb5d692897bfe8da",
+    "text": "Put the words in order. sleeping, The cat, is."
+  },
+  "Q83-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q83-reveal-1.wav",
+    "seconds": 2.129125,
+    "sha256": "f3fcf2df312b553062e4844fdee3682a2df9dc2a7ee828d8879ec3b4c86901fc",
+    "text": "The cat is sleeping."
+  },
+  "Q83-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q83-reveal-2.wav",
+    "seconds": 2.6662708333333334,
+    "sha256": "2009094ea5f347f61d3f019df4ce2271b13b209a2cbe989e4feacc4aab80d731",
+    "text": "Capital T, spaces, full stop."
+  },
+  "Q84-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q84-prompt-1.wav",
+    "seconds": 4.7949375,
+    "sha256": "fa7ce754b294c47b4fcf9948133df46d361f2ed961a2ed4bd413452d282fa94d",
+    "text": "Put the words in order. can, The frog, jump."
+  },
+  "Q84-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q84-reveal-1.wav",
+    "seconds": 2.1115833333333334,
+    "sha256": "37ef4e3d0d56e48af54decb0ee1284dc9ada19e421406e6bf94621500935c758",
+    "text": "The frog can jump."
+  },
+  "Q84-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q84-reveal-2.wav",
+    "seconds": 2.111291666666667,
+    "sha256": "48c5bc07326a6029a6e3bf3627239fab3027454156c042a0199e025e8a831863",
+    "text": "Can comes before jump."
+  },
+  "Q85-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q85-prompt-1.wav",
+    "seconds": 5.859166666666667,
+    "sha256": "a4531d49d2bd5616586905e83a5a1f307a1d0d74f1ec8cd445b2e6355e1886c4",
+    "text": "Put the words in order. in, The bird, the tree, is."
+  },
+  "Q85-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q85-reveal-1.wav",
+    "seconds": 3.144791666666667,
+    "sha256": "2b9412daeaadd41ae2f17eea265c08e86fce4a14f9f3efeda1167eba8ab259f6",
+    "text": "The bird is in the tree."
+  },
+  "Q85-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q85-reveal-2.wav",
+    "seconds": 2.1108541666666665,
+    "sha256": "fb14b2351c65bcc10ca8dc17812304ef0af0308fb344e8e6934388ea6a37aeb7",
+    "text": "The bird tells who."
+  },
+  "Q85-reveal-3": {
+    "path": "teacher-joy/audio/paced/Q85-reveal-3.wav",
+    "seconds": 2.6341041666666665,
+    "sha256": "936411f999716fa4f075a136b746548adb02a33755d96be30da2817ea668efb3",
+    "text": "In the tree tells where."
+  },
+  "Q86-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q86-prompt-1.wav",
+    "seconds": 5.85875,
+    "sha256": "c59908399c666cca9a073af79d49cb261693f28b967ba8fcd8caecb915d44e87",
+    "text": "Put the words in order. eating, The rabbit, is, a carrot."
+  },
+  "Q86-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q86-reveal-1.wav",
+    "seconds": 3.1885625,
+    "sha256": "13e71bea4ba4f0b93366572980e6a98469bb64a808683b796004deda49158257",
+    "text": "The rabbit is eating a carrot."
+  },
+  "Q86-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q86-reveal-2.wav",
+    "seconds": 2.6593333333333335,
+    "sha256": "ceae6b868d1e6fac535167a1a4aef5bc81ad64a0b0b4e028a6b13d5c820fe663",
+    "text": "This is one complete sentence."
+  },
+  "Q47-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q47-prompt-1.wav",
+    "seconds": 1.5747708333333332,
+    "sha256": "97f090ccd32092f4da88d808f63eb66bfb8f3ce8416981bd7c59abf301ffb6cb",
+    "text": "the cat sleeps."
+  },
+  "Q47-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q47-prompt-2.wav",
+    "seconds": 1.5859375,
+    "sha256": "cbaa8b069aa79b9380e409a5970c24b84e08d60d5ab0a551ab10184e6447fdee",
+    "text": "Fix the sentence."
+  },
+  "Q47-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q47-reveal-1.wav",
+    "seconds": 2.656125,
+    "sha256": "7b7ec9ca9f2f1eb691093f77efe916eaa7a3a8f337880dea97f313ebc7ec9606",
+    "text": "Capital T begins the sentence."
+  },
+  "Q47-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q47-reveal-2.wav",
+    "seconds": 2.643291666666667,
+    "sha256": "afe182fa1d120f5491851ed91203af877ce788742060492e5e9263436094954b",
+    "text": "A full stop ends it."
+  },
+  "Q48-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q48-prompt-1.wav",
+    "seconds": 0.9386666666666666,
+    "sha256": "c05f8248c14d3c4a00d8c3499190480f51805cf5682f6aa1961b1143e0f39da7",
+    "text": "Icanrun."
+  },
+  "Q48-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q48-prompt-2.wav",
+    "seconds": 4.809541666666667,
+    "sha256": "9065e9229b728e6489ec42c79925ffe1b9248d0ccfd3475d9b674f8e792f881d",
+    "text": "Add spaces to make the sentence easy to read."
+  },
+  "Q48-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q48-reveal-1.wav",
+    "seconds": 3.7292708333333335,
+    "sha256": "5d4dae29ffb0bd64ca09871198854f2ad4e28524e2c987e3793de808d851b7a0",
+    "text": "I, space, can, space, run, full stop."
+  },
+  "Q48-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q48-reveal-2.wav",
+    "seconds": 1.6172291666666667,
+    "sha256": "c86496b96faacbaac3f3ffa020878ca24266e03da0225be5500c5f438e74b8f5",
+    "text": "I can run."
+  },
+  "T-02-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-02-prompt-1.wav",
+    "seconds": 2.1107916666666666,
+    "sha256": "bb6c78f31038ac438cb6d22073931f395e1d5823f83443f3a24fdcf4c6dd73b0",
+    "text": "I see blank apple."
+  },
+  "T-02-prompt-2": {
+    "path": "teacher-joy/audio/paced/T-02-prompt-2.wav",
+    "seconds": 5.336541666666666,
+    "sha256": "cd11f7f1c038dff6541ac66e44847a260fb2016636236d01959d227399a33d0c",
+    "text": "Choose a or an to finish the sentence. a, an."
+  },
+  "T-02-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-02-reveal-1.wav",
+    "seconds": 2.12425,
+    "sha256": "90ce65db37c19ccee448d42ee90e2a0ee3f78b9d71f668d0d1b6bf91841a3e7e",
+    "text": "I see an apple."
+  },
+  "T-02-reveal-2": {
+    "path": "teacher-joy/audio/paced/T-02-reveal-2.wav",
+    "seconds": 5.354375,
+    "sha256": "545f3f07a98aa2cf5c69c0bb6a70928c21b6b2d5290496eff35cb323abca9ee2",
+    "text": "We use an before a vowel sound in this example."
+  },
+  "T-03-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-03-prompt-1.wav",
+    "seconds": 2.1282083333333333,
+    "sha256": "99b2abed47df394e64b7b2f1576f03fbec6af88e8fe6758ab6e37066d8ffca6c",
+    "text": "I see blank dog."
+  },
+  "T-03-prompt-2": {
+    "path": "teacher-joy/audio/paced/T-03-prompt-2.wav",
+    "seconds": 5.336541666666666,
+    "sha256": "cd11f7f1c038dff6541ac66e44847a260fb2016636236d01959d227399a33d0c",
+    "text": "Choose a or an to finish the sentence. a, an."
+  },
+  "T-03-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-03-reveal-1.wav",
+    "seconds": 2.1006875,
+    "sha256": "b9ce8981faf7dc5932cabd546d22b4f47767223ac644480e8f4604ba8997fecc",
+    "text": "I see a dog."
+  },
+  "T-03-reveal-2": {
+    "path": "teacher-joy/audio/paced/T-03-reveal-2.wav",
+    "seconds": 5.332770833333333,
+    "sha256": "d8d3d47e4d12d2a905949185c772169f9d9771ccd46cb9e49f0e9c1b39579ab7",
+    "text": "We use a before a consonant sound in this example."
+  },
+  "E08-open-1": {
+    "path": "teacher-joy/audio/paced/E08-open-1.wav",
+    "seconds": 1.0666666666666667,
+    "sha256": "e47f35162ee3af02817f45c25f648fb215660b3e15fc603dbdbe09f6b80c1224",
+    "text": "Look carefully."
+  },
+  "E08-open-2": {
+    "path": "teacher-joy/audio/paced/E08-open-2.wav",
+    "seconds": 4.777645833333334,
+    "sha256": "dd9c878f4b71b676d79450f3fbefba7e602e71c7e4c4b62abb1a01054e2d2bcc",
+    "text": "Find who or what, then tell what you see."
+  },
+  "E08-demo-1": {
+    "path": "teacher-joy/audio/paced/E08-demo-1.wav",
+    "seconds": 2.1321875,
+    "sha256": "d938e8f8d56248faf40bf55a4c27f09c65c93f2a5d3cc1d2a030e0f7992a9a01",
+    "text": "Look at the picture."
+  },
+  "E08-demo-2": {
+    "path": "teacher-joy/audio/paced/E08-demo-2.wav",
+    "seconds": 3.697416666666667,
+    "sha256": "2e44b8d330a49fec57935fed90cff00dfa4c26eac86ba92262094fddfb01f9c0",
+    "text": "I see a boy on a bench."
+  },
+  "E08-demo-3": {
+    "path": "teacher-joy/audio/paced/E08-demo-3.wav",
+    "seconds": 5.318708333333333,
+    "sha256": "7a5ba543d014549fa34c9c7a5c0300727a0e1177d13ff64c8151c6eacc398b5b",
+    "text": "Here is a sentence: The boy sits on a bench."
+  },
+  "E08-demo-4": {
+    "path": "teacher-joy/audio/paced/E08-demo-4.wav",
+    "seconds": 3.7395416666666668,
+    "sha256": "9b42dbd791bb36c664a2448a5b6147f274eb24880465371f490e44badeaba50e",
+    "text": "I use only what I can see."
+  },
+  "E08-close-1": {
+    "path": "teacher-joy/audio/paced/E08-close-1.wav",
+    "seconds": 3.7323125,
+    "sha256": "b1a1aadfc8ee73e14bdfcc3fb0f694740f059e28f72100384292a43e3c7d5577",
+    "text": "You practised picture descriptions and complete sentences."
+  },
+  "E08-close-2": {
+    "path": "teacher-joy/audio/paced/E08-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "Q44-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q44-prompt-1.wav",
+    "seconds": 3.19275,
+    "sha256": "44c5548849be9291fd47edf29a65ff4c2f76712e6f5a7177a1fe3f09b99533ee",
+    "text": "Write a sentence about the picture."
+  },
+  "Q44-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q44-reveal-1.wav",
+    "seconds": 4.260625,
+    "sha256": "eea0f3a19a933be19be2c7bab36850d029b5ffbb4723cec9019f8acfbad256db",
+    "text": "One possible sentence is: The dog is running."
+  },
+  "Q45-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q45-prompt-1.wav",
+    "seconds": 3.19275,
+    "sha256": "44c5548849be9291fd47edf29a65ff4c2f76712e6f5a7177a1fe3f09b99533ee",
+    "text": "Write a sentence about the picture."
+  },
+  "Q45-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q45-reveal-1.wav",
+    "seconds": 5.350479166666666,
+    "sha256": "77b4c7b8a79c76827a4c290536751689e7c9d53a48d7308e80508013dc4997e0",
+    "text": "One possible sentence is: The boy is reading a book."
+  },
+  "Q46-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q46-prompt-1.wav",
+    "seconds": 3.19275,
+    "sha256": "44c5548849be9291fd47edf29a65ff4c2f76712e6f5a7177a1fe3f09b99533ee",
+    "text": "Write a sentence about the picture."
+  },
+  "Q46-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q46-reveal-1.wav",
+    "seconds": 4.799104166666667,
+    "sha256": "5210d7b6ed126a1a94d4970a9c07a17e6179ff381cde77d12478cc7102c4338c",
+    "text": "One possible sentence is: The girl has a ball."
+  },
+  "Q49-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q49-prompt-1.wav",
+    "seconds": 3.725604166666667,
+    "sha256": "5a374aed3591a633308cbc99702754767cfc2ac65f55ccc3090e7381322d4964",
+    "text": "What can you see in the picture?"
+  },
+  "Q49-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q49-prompt-2.wav",
+    "seconds": 1.5957291666666666,
+    "sha256": "f42eec0632e83aa12117ba3368528a59797bd54671b52e79362163ffdda56168",
+    "text": "Write one sentence."
+  },
+  "Q49-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q49-reveal-1.wav",
+    "seconds": 4.808291666666666,
+    "sha256": "28bd3dc4d12c6bd3bdc51cfc97e6ee32af5653152eac73fe6e971486a01f4bdd",
+    "text": "One possible answer is: I can see a tree."
+  },
+  "Q49-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q49-reveal-2.wav",
+    "seconds": 4.790875,
+    "sha256": "001e49d838a4bed778190b29d4fbd5e1cf99099caa5da417f355af2c2c3f7b4b",
+    "text": "You may have described another thing in the picture."
+  },
+  "Q50-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q50-prompt-1.wav",
+    "seconds": 2.6569166666666666,
+    "sha256": "0f5dbc2802618fa8c11271f15d24fafc5f3f4ced4468a8a893fd995b6801fdcf",
+    "text": "What is the boy doing?"
+  },
+  "Q50-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q50-prompt-2.wav",
+    "seconds": 1.5889583333333333,
+    "sha256": "7741e716c9758b85380a725b6433374bf2f755a99e7aab07fa7755a74ede7f59",
+    "text": "Write a sentence."
+  },
+  "Q50-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q50-reveal-1.wav",
+    "seconds": 3.1786666666666665,
+    "sha256": "2e7d92fbbc73721eef14cfc9b716460ed37f80f165c0738084f93c59d4cee3cf",
+    "text": "The boy is flying a kite."
+  },
+  "Q50-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q50-reveal-2.wav",
+    "seconds": 0.704,
+    "sha256": "fb03e5201df300d67a298567cea5e4911bc0753ead864005553844ecf7af08ab",
+    "text": "Who?"
+  },
+  "Q50-reveal-3": {
+    "path": "teacher-joy/audio/paced/Q50-reveal-3.wav",
+    "seconds": 1.0582291666666668,
+    "sha256": "4d6db8a37eca38efa981cbd0d136395897ae913ba459c93b1e339e041dec01ae",
+    "text": "The boy."
+  },
+  "Q50-reveal-4": {
+    "path": "teacher-joy/audio/paced/Q50-reveal-4.wav",
+    "seconds": 1.0593541666666666,
+    "sha256": "b011112d243b30077fe4d6a65389eb5a48fed83749aed27a7f233bef89f7aa5c",
+    "text": "Doing what?"
+  },
+  "Q50-reveal-5": {
+    "path": "teacher-joy/audio/paced/Q50-reveal-5.wav",
+    "seconds": 1.5935416666666666,
+    "sha256": "7711344041a4a15878c46410d8c7540e1614378aa711d23c5f2032d57795f5a2",
+    "text": "Flying a kite."
+  },
+  "Q51-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q51-prompt-1.wav",
+    "seconds": 3.1864583333333334,
+    "sha256": "e1814eed75a1685b77e3255eae971b56e80dfa888623249357730c5c384e8724",
+    "text": "Write one sentence about the picture."
+  },
+  "Q51-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q51-reveal-1.wav",
+    "seconds": 5.873375,
+    "sha256": "2d4f6f5214c9341e6eff48d0578871a71d01d5ada343decefbf53a032bc16d93",
+    "text": "One possible sentence is: The girl is sitting on a swing."
+  },
+  "Q52-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q52-prompt-1.wav",
+    "seconds": 3.1864583333333334,
+    "sha256": "e1814eed75a1685b77e3255eae971b56e80dfa888623249357730c5c384e8724",
+    "text": "Write one sentence about the picture."
+  },
+  "Q52-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q52-reveal-1.wav",
+    "seconds": 5.8795,
+    "sha256": "70a5ac7c771dd8ada8b30f2472315fdd82d8e4d8cd1f788e86e058eae35c170b",
+    "text": "One possible sentence is: A blue butterfly is in the garden."
+  },
+  "Q87-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q87-prompt-1.wav",
+    "seconds": 3.7278125,
+    "sha256": "7ebabca5d81d98def0be11be15667dbbaf8128b8efb619c113c8cd1cdc187cd6",
+    "text": "Write one complete sentence about the picture."
+  },
+  "Q87-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q87-reveal-1.wav",
+    "seconds": 5.341875,
+    "sha256": "6633fafb69127496a4179a26358f646204e5664e690e9f4597b902def3cf4b9a",
+    "text": "One possible sentence is: A bird sits in a tree."
+  },
+  "Q87-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q87-reveal-2.wav",
+    "seconds": 3.1855208333333334,
+    "sha256": "e8ea008f7e3d3052fad4a7aeceb317779762fff06f16f722aa8f261c79618203",
+    "text": "Check the capital and full stop."
+  },
+  "T-01-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-01-prompt-1.wav",
+    "seconds": 4.817020833333333,
+    "sha256": "e1d10a8d590a8aa99b733422619096456267520cbcb1af9ff7f839efaaef61f5",
+    "text": "Write a sentence about a child holding an umbrella."
+  },
+  "T-01-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-01-reveal-1.wav",
+    "seconds": 4.799854166666667,
+    "sha256": "564d7eacc9dae8ce411b8d8fcad2e4630065ead8ff057790bb6eee0f8c4a76ad",
+    "text": "One possible sentence is: The child has an umbrella."
+  },
+  "T-04-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-04-prompt-1.wav",
+    "seconds": 4.797729166666667,
+    "sha256": "343aaa248461bc62194b7940581b7d8fd00d89917696b17deebb582037523d4b",
+    "text": "Write a sentence about what the children are doing."
+  },
+  "T-04-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-04-reveal-1.wav",
+    "seconds": 4.265833333333333,
+    "sha256": "b1eccc295225b7291ddd5ed2ec07d5e23383aa1d87593a6fda5f62d74f068ce5",
+    "text": "One possible sentence is: The children are playing."
+  },
+  "E09-open-1": {
+    "path": "teacher-joy/audio/paced/E09-open-1.wav",
+    "seconds": 1.5865625,
+    "sha256": "e79a55a75abb0faaa45a8fcb1ad5ed086b569f55161c9f448bfa18f7f91f8d53",
+    "text": "Read the words."
+  },
+  "E09-open-2": {
+    "path": "teacher-joy/audio/paced/E09-open-2.wav",
+    "seconds": 2.663625,
+    "sha256": "c6773cc54340ea4de737bc1dcb97f576d6cd2622420f4dbd0c677004aabc3116",
+    "text": "Find the information you need."
+  },
+  "E09-demo-1": {
+    "path": "teacher-joy/audio/paced/E09-demo-1.wav",
+    "seconds": 1.5989166666666668,
+    "sha256": "1c711bf5c5fb3834bb436de547f8b9d4899f6f6b303dda9739a80e0d3d9f1814",
+    "text": "Read the sentence."
+  },
+  "E09-demo-2": {
+    "path": "teacher-joy/audio/paced/E09-demo-2.wav",
+    "seconds": 2.6385,
+    "sha256": "1213d6e232cd510ae8a49b212fa09580df171641f185297f8a905001eecda5e0",
+    "text": "A bird has a nest."
+  },
+  "E09-demo-3": {
+    "path": "teacher-joy/audio/paced/E09-demo-3.wav",
+    "seconds": 2.619083333333333,
+    "sha256": "e8fedb95db4b3a46c39ce25beb6f69a8d96c9661a1366104f1871d565f648768",
+    "text": "The bird has a nest."
+  },
+  "E09-demo-4": {
+    "path": "teacher-joy/audio/paced/E09-demo-4.wav",
+    "seconds": 9.592895833333333,
+    "sha256": "1d6b6866d20a2425779eab3c5ef7cbc71eeba0e5e37fc6e947d0ffd4d39947fb",
+    "text": "The sentence tells us what the bird has, but it does not tell us where the nest is."
+  },
+  "E09-close-1": {
+    "path": "teacher-joy/audio/paced/E09-close-1.wav",
+    "seconds": 3.723708333333333,
+    "sha256": "aebc991a5b2af5539069f9f1f2d2b44e72b13972cc6b9ecd652da2b3954db4af",
+    "text": "You practised finding facts in short texts."
+  },
+  "E09-close-2": {
+    "path": "teacher-joy/audio/paced/E09-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "Q53-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q53-prompt-1.wav",
+    "seconds": 2.6648958333333335,
+    "sha256": "d152b7a62d29d72945c41c585171a7b4fdeb545c2e36d7b31289e01de503a306",
+    "text": "Mimi sleeps on a mat."
+  },
+  "Q53-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q53-prompt-2.wav",
+    "seconds": 2.1245833333333333,
+    "sha256": "6e14b2d2330a8da767cba0b31963c4cf507aefecda492cf4306bdbdd6fd7c865",
+    "text": "Where does Mimi sleep?"
+  },
+  "Q53-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q53-prompt-3.wav",
+    "seconds": 6.3824375,
+    "sha256": "99f1135345b8429463fe34792a13787f2b01df77162427b5e63774dace004a2b",
+    "text": "A, in a box, B, on a mat, C, on a chair."
+  },
+  "Q53-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q53-reveal-1.wav",
+    "seconds": 2.6648958333333335,
+    "sha256": "d152b7a62d29d72945c41c585171a7b4fdeb545c2e36d7b31289e01de503a306",
+    "text": "Mimi sleeps on a mat."
+  },
+  "Q53-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q53-reveal-2.wav",
+    "seconds": 3.1778333333333335,
+    "sha256": "8c3bf9b208e109480a60636b4a799d96ad05a81515a0b44779a7ccf1dadc712a",
+    "text": "The sentence tells us the place."
+  },
+  "Q54-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q54-prompt-1.wav",
+    "seconds": 1.5910833333333334,
+    "sha256": "3a257f639c5ca6fd3c369f8bf15868faff578ea14cb6563456f02fb46bf98ff6",
+    "text": "Froggy can jump."
+  },
+  "Q54-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q54-prompt-2.wav",
+    "seconds": 2.1249166666666666,
+    "sha256": "8bcf5e01c3e3665cabbf79fc534d737fa7125a172344f1f135f041c6f041f642",
+    "text": "What can Froggy do?"
+  },
+  "Q54-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q54-prompt-3.wav",
+    "seconds": 3.1942083333333335,
+    "sha256": "3763f7d039af10087fdd62e81956c4cbdbcda0542895b468ba4df5997d3052b7",
+    "text": "A, sing, B, jump, C, read."
+  },
+  "Q54-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q54-reveal-1.wav",
+    "seconds": 1.5910833333333334,
+    "sha256": "3a257f639c5ca6fd3c369f8bf15868faff578ea14cb6563456f02fb46bf98ff6",
+    "text": "Froggy can jump."
+  },
+  "Q54-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q54-reveal-2.wav",
+    "seconds": 3.7257083333333334,
+    "sha256": "58d2b729af996bae50459549b523ae75d8ff77d014cd3fbff6f4051293791b95",
+    "text": "That is the action in the sentence."
+  },
+  "Q55-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q55-prompt-1.wav",
+    "seconds": 3.1728125,
+    "sha256": "5d822b256b9dc04f79e80bed81887049ee069ba57718ae332e25a93ef4065f1e",
+    "text": "The bird sits in a tree."
+  },
+  "Q55-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q55-prompt-2.wav",
+    "seconds": 2.6372916666666666,
+    "sha256": "cc03a7d1945d2e6bd4bbaaf4909d76fecb1ce9f5ede3ebe9ad662443c714d191",
+    "text": "Where does the bird sit?"
+  },
+  "Q55-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q55-prompt-3.wav",
+    "seconds": 6.353375,
+    "sha256": "abfa296b2a78cca60a3c8bcdcbd2db854da6a7cfaf9bd4da875a00ed2e038bdd",
+    "text": "A, in a tree, B, in a box, C, on a chair."
+  },
+  "Q55-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q55-reveal-1.wav",
+    "seconds": 3.1728125,
+    "sha256": "5d822b256b9dc04f79e80bed81887049ee069ba57718ae332e25a93ef4065f1e",
+    "text": "The bird sits in a tree."
+  },
+  "Q56-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q56-prompt-1.wav",
+    "seconds": 3.1605,
+    "sha256": "47e92b1353e30f4f39b3ad09af582c0951a8e8854675065c04dc2748bf220005",
+    "text": "The dog runs in the park."
+  },
+  "Q56-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q56-prompt-2.wav",
+    "seconds": 2.6437083333333335,
+    "sha256": "d6411c11acaccbb7afdc1f35d199fbf670f142b276f6eb3c21e48d5d5f00cbc6",
+    "text": "Where does the dog run?"
+  },
+  "Q56-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q56-prompt-3.wav",
+    "seconds": 6.3641041666666665,
+    "sha256": "648e32cf59dd240727723d8a10adb3ee4873f8bc3df69b088c3c094c0aafb867",
+    "text": "A, in a room, B, in the park, C, in a shop."
+  },
+  "Q56-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q56-reveal-1.wav",
+    "seconds": 3.1605,
+    "sha256": "47e92b1353e30f4f39b3ad09af582c0951a8e8854675065c04dc2748bf220005",
+    "text": "The dog runs in the park."
+  },
+  "Q57-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q57-prompt-1.wav",
+    "seconds": 2.6564375,
+    "sha256": "9887423a4e626c46d35d8d33ead99fa6f7efa93dece1bab6004aaa864d9cc757",
+    "text": "Lily has a white cat."
+  },
+  "Q57-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q57-prompt-2.wav",
+    "seconds": 2.6570833333333335,
+    "sha256": "923d91617cae70c4067d2c118781866508c4d46359ae092414611961eaaee21a",
+    "text": "What colour is Lily’s cat?"
+  },
+  "Q57-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q57-prompt-3.wav",
+    "seconds": 3.1970625,
+    "sha256": "86c7ed56a5dbd438e76c88aa3b4edbdc5be90f5ad251dbc30619d5932a26ab3b",
+    "text": "A, black, B, brown, C, white."
+  },
+  "Q57-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q57-reveal-1.wav",
+    "seconds": 2.1196458333333332,
+    "sha256": "ee82c3aedc4ebce9615c8e5d3ed1a85d2885504ed3b030fea6b2b56661d97639",
+    "text": "Lily’s cat is white."
+  },
+  "E10-open-1": {
+    "path": "teacher-joy/audio/paced/E10-open-1.wav",
+    "seconds": 1.5923958333333332,
+    "sha256": "a95e95124996a1deb93a435770279f85e2a6c161bb94b303921aa2c47e9f937c",
+    "text": "Read Ben’s story."
+  },
+  "E10-open-2": {
+    "path": "teacher-joy/audio/paced/E10-open-2.wav",
+    "seconds": 3.706395833333333,
+    "sha256": "5d6a5747d6dbd41a87a86592596eb9e3bb9eb2d3134827f5c7708e36084d3344",
+    "text": "Think about what the words tell us."
+  },
+  "E10-demo-1": {
+    "path": "teacher-joy/audio/paced/E10-demo-1.wav",
+    "seconds": 1.5988958333333334,
+    "sha256": "6193170e5f0d82765b1b7df95ae31cf18020125ee50e062dfeb9e264b0f5f09e",
+    "text": "Read the story."
+  },
+  "E10-demo-2": {
+    "path": "teacher-joy/audio/paced/E10-demo-2.wav",
+    "seconds": 4.240291666666667,
+    "sha256": "d0640e42ab7ecc50958031b099b6472094a7ea45d6c646b3471f579b22d4f2ab",
+    "text": "Look for the words that answer the question."
+  },
+  "E10-close-1": {
+    "path": "teacher-joy/audio/paced/E10-close-1.wav",
+    "seconds": 4.7949375,
+    "sha256": "bd080ae94da6bd12e80b9d1f1895f0aaf1bd3c0444278f8d3fce334260c59d8e",
+    "text": "You practised reading and finding details in Ben’s story."
+  },
+  "E10-close-2": {
+    "path": "teacher-joy/audio/paced/E10-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "S1-line-1-1": {
+    "path": "teacher-joy/audio/paced/S1-line-1-1.wav",
+    "seconds": 3.1995416666666667,
+    "sha256": "085cf7871ac633e92a26f142c39f7100939c9edf5ad89921b457e4f006b6b860",
+    "text": "Ben is a little white rabbit."
+  },
+  "S1-line-2-1": {
+    "path": "teacher-joy/audio/paced/S1-line-2-1.wav",
+    "seconds": 2.63975,
+    "sha256": "768f2db4bb8019a818c230e9357fbe0d5a9d2379d23a7fe17ac064666135104d",
+    "text": "He lives in a garden."
+  },
+  "S1-line-3-1": {
+    "path": "teacher-joy/audio/paced/S1-line-3-1.wav",
+    "seconds": 2.6405,
+    "sha256": "98b6b6f9ff8df0a2c8133db52071cf5735a9db218b27acf09e5a83680c779049",
+    "text": "Ben likes to eat carrots."
+  },
+  "S1-line-4-1": {
+    "path": "teacher-joy/audio/paced/S1-line-4-1.wav",
+    "seconds": 4.254270833333333,
+    "sha256": "853356074cf032bfb89796b2073b17e363a4982566836e3037f926ca71e04515",
+    "text": "Every morning, he hops near a big tree."
+  },
+  "S1-line-5-1": {
+    "path": "teacher-joy/audio/paced/S1-line-5-1.wav",
+    "seconds": 3.7283958333333334,
+    "sha256": "21c1aad03817400c59ce853e8a603327a5086198453de737478e4f6f35974077",
+    "text": "After playing, Ben sleeps under the tree."
+  },
+  "S1-Q01-prompt-1": {
+    "path": "teacher-joy/audio/paced/S1-Q01-prompt-1.wav",
+    "seconds": 3.1786041666666667,
+    "sha256": "6f950c9a10494d4fd6ee02da76b84a79e377caab7f44d9002d6df2844ebce6c2",
+    "text": "What colour is Ben the rabbit?"
+  },
+  "S1-Q01-reveal-1": {
+    "path": "teacher-joy/audio/paced/S1-Q01-reveal-1.wav",
+    "seconds": 3.1995416666666667,
+    "sha256": "085cf7871ac633e92a26f142c39f7100939c9edf5ad89921b457e4f006b6b860",
+    "text": "Ben is a little white rabbit."
+  },
+  "S1-Q02-prompt-1": {
+    "path": "teacher-joy/audio/paced/S1-Q02-prompt-1.wav",
+    "seconds": 2.1193333333333335,
+    "sha256": "8fdc1288c98cb0d5c047cd07669b049cadd4c71e42bb552c97891d4e3388bae7",
+    "text": "Where does Ben live?"
+  },
+  "S1-Q02-reveal-1": {
+    "path": "teacher-joy/audio/paced/S1-Q02-reveal-1.wav",
+    "seconds": 2.652791666666667,
+    "sha256": "c17430e5301e28cd968189f4d71495c8da6689020850e8a5a6fb113aa7ca96bc",
+    "text": "Ben lives in a garden."
+  },
+  "S1-Q03-prompt-1": {
+    "path": "teacher-joy/audio/paced/S1-Q03-prompt-1.wav",
+    "seconds": 3.1651458333333333,
+    "sha256": "9cd060f279f8c32caa32e65c49bc9108c03fce1879b198ad25c4a76eaa1238b1",
+    "text": "What does Ben like to eat?"
+  },
+  "S1-Q03-reveal-1": {
+    "path": "teacher-joy/audio/paced/S1-Q03-reveal-1.wav",
+    "seconds": 2.6405,
+    "sha256": "98b6b6f9ff8df0a2c8133db52071cf5735a9db218b27acf09e5a83680c779049",
+    "text": "Ben likes to eat carrots."
+  },
+  "S1-Q04-prompt-1": {
+    "path": "teacher-joy/audio/paced/S1-Q04-prompt-1.wav",
+    "seconds": 4.230375,
+    "sha256": "293a385e29fea9fe9d1679b19fd775ebc0593c5a4f1d6eb58f72709b250c93f5",
+    "text": "When does Ben hop near the big tree?"
+  },
+  "S1-Q04-reveal-1": {
+    "path": "teacher-joy/audio/paced/S1-Q04-reveal-1.wav",
+    "seconds": 4.254458333333333,
+    "sha256": "8bcebab346749992274ffcb0b16f23cdad7a879c688490851b93302d307c4a9f",
+    "text": "Every morning, Ben hops near a big tree."
+  },
+  "S1-Q05-prompt-1": {
+    "path": "teacher-joy/audio/paced/S1-Q05-prompt-1.wav",
+    "seconds": 3.1966041666666665,
+    "sha256": "e9d08b73d6bc26dbdc4a1d49f90b6f442299ce45c73d3b0215c077c04752c42b",
+    "text": "Where does Ben sleep after playing?"
+  },
+  "S1-Q05-reveal-1": {
+    "path": "teacher-joy/audio/paced/S1-Q05-reveal-1.wav",
+    "seconds": 3.7266458333333334,
+    "sha256": "ea25b5e666875216da9ae6aae59cc86c6f4c1bb96842913774e7a94bd805ad85",
+    "text": "Ben sleeps under the tree after playing."
+  },
+  "T-07-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-07-prompt-1.wav",
+    "seconds": 4.2560625,
+    "sha256": "b46699e0f8bbc0882f3aaf1af3552a518767dec2d681ccd34004588bb9e6f500",
+    "text": "Write a complete sentence about where Ben sleeps."
+  },
+  "T-07-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-07-reveal-1.wav",
+    "seconds": 4.8121875,
+    "sha256": "6f92063f3a188e419a4418ed3921812d81c91ff24bc46d8931548818aa75b650",
+    "text": "One possible sentence is: Ben sleeps under the tree."
+  },
+  "E11-open-1": {
+    "path": "teacher-joy/audio/paced/E11-open-1.wav",
+    "seconds": 3.7529791666666665,
+    "sha256": "913104c0732f36b4aa73355cda4a6f8265c5b7cce632eee2415e7d2cac1cd716",
+    "text": "Let’s read about Lily and her puppy."
+  },
+  "E11-open-2": {
+    "path": "teacher-joy/audio/paced/E11-open-2.wav",
+    "seconds": 1.1306666666666667,
+    "sha256": "fe9abe7fa97a99d422541a88881be7e595387d039ea108d6fc78e2262ebd08e9",
+    "text": "Read carefully."
+  },
+  "E11-demo-1": {
+    "path": "teacher-joy/audio/paced/E11-demo-1.wav",
+    "seconds": 1.5988958333333334,
+    "sha256": "6193170e5f0d82765b1b7df95ae31cf18020125ee50e062dfeb9e264b0f5f09e",
+    "text": "Read the story."
+  },
+  "E11-demo-2": {
+    "path": "teacher-joy/audio/paced/E11-demo-2.wav",
+    "seconds": 4.240291666666667,
+    "sha256": "d0640e42ab7ecc50958031b099b6472094a7ea45d6c646b3471f579b22d4f2ab",
+    "text": "Look for the words that answer the question."
+  },
+  "E11-close-1": {
+    "path": "teacher-joy/audio/paced/E11-close-1.wav",
+    "seconds": 4.817458333333334,
+    "sha256": "87f8c123e5a95404206f2bd0f416396f917a80988ccfe7968de7e8d7f9aeea22",
+    "text": "You practised details, sequence and reasons in Lily’s story."
+  },
+  "E11-close-2": {
+    "path": "teacher-joy/audio/paced/E11-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "S2-line-1-1": {
+    "path": "teacher-joy/audio/paced/S2-line-1-1.wav",
+    "seconds": 3.214875,
+    "sha256": "c35b686c8880b4036acd1822aceb7dd0381442b36eaf1390d8cd21fa6ed8dde2",
+    "text": "Lily has a small brown puppy."
+  },
+  "S2-line-2-1": {
+    "path": "teacher-joy/audio/paced/S2-line-2-1.wav",
+    "seconds": 2.105125,
+    "sha256": "8dac166ad6e78c576696e68e15b32311a1a5b5a4b796da46af623f10258b791c",
+    "text": "His name is Max."
+  },
+  "S2-line-3-1": {
+    "path": "teacher-joy/audio/paced/S2-line-3-1.wav",
+    "seconds": 4.266604166666666,
+    "sha256": "25b568f410edbcbe39b1c864dad8f86599480d352b824fdf73b1ff3126386584",
+    "text": "Max loves to play with a red ball."
+  },
+  "S2-line-4-1": {
+    "path": "teacher-joy/audio/paced/S2-line-4-1.wav",
+    "seconds": 4.2645625,
+    "sha256": "cbaaed81a07c79bb517ecdfdfb24be7f1be2ab7bad2843072359261fd65fb89b",
+    "text": "Every afternoon, Lily takes Max to the park."
+  },
+  "S2-line-5-1": {
+    "path": "teacher-joy/audio/paced/S2-line-5-1.wav",
+    "seconds": 2.6586875,
+    "sha256": "bca349d48c24aded0f2ea5730b6792ee0878fbff973f5d57626177ce5af3b0ff",
+    "text": "Max drinks water after playing."
+  },
+  "S2-line-6-1": {
+    "path": "teacher-joy/audio/paced/S2-line-6-1.wav",
+    "seconds": 2.641770833333333,
+    "sha256": "15d2af44e3623ed08177a044fb9862173694869e2d32ddcb98c0718cf304d814",
+    "text": "Then they go home together."
+  },
+  "S2-Q01-prompt-1": {
+    "path": "teacher-joy/audio/paced/S2-Q01-prompt-1.wav",
+    "seconds": 3.6997916666666666,
+    "sha256": "f4d4a88d71fad97d0ae546eeaa6ed4af91d5b6e049e83de3dd47a534af5084e6",
+    "text": "What is the name of Lily's puppy?"
+  },
+  "S2-Q01-reveal-1": {
+    "path": "teacher-joy/audio/paced/S2-Q01-reveal-1.wav",
+    "seconds": 2.6694166666666668,
+    "sha256": "b69009d33a1d6abc30d2e47ff7b204af70e8feb80249f355f2ba6da0864a30d7",
+    "text": "Lily’s puppy is named Max."
+  },
+  "S2-Q02-prompt-1": {
+    "path": "teacher-joy/audio/paced/S2-Q02-prompt-1.wav",
+    "seconds": 2.664375,
+    "sha256": "b94b44fd0b363262bab68cc7fb2181b32a156b7bb82aad68e20aa859b8aee2de",
+    "text": "What colour is Max's ball?"
+  },
+  "S2-Q02-reveal-1": {
+    "path": "teacher-joy/audio/paced/S2-Q02-reveal-1.wav",
+    "seconds": 2.1325625,
+    "sha256": "c2c7b98bfa3b15fe35542e15d7d29ca07fe2744662547abf76b14776e691501e",
+    "text": "Max’s ball is red."
+  },
+  "S2-Q03-prompt-1": {
+    "path": "teacher-joy/audio/paced/S2-Q03-prompt-1.wav",
+    "seconds": 3.726020833333333,
+    "sha256": "df5dff59c60ee3318b4790ccfff34f8e40e1b057199f0d96fdc10fd771db0fe6",
+    "text": "Where does Lily take Max every afternoon?"
+  },
+  "S2-Q03-reveal-1": {
+    "path": "teacher-joy/audio/paced/S2-Q03-reveal-1.wav",
+    "seconds": 4.259625,
+    "sha256": "29d09b4247310b69264b8830e77077ce74f0917f0835f2ccef8f483fde0467df",
+    "text": "Lily takes Max to the park every afternoon."
+  },
+  "S2-Q04-prompt-1": {
+    "path": "teacher-joy/audio/paced/S2-Q04-prompt-1.wav",
+    "seconds": 3.1860416666666667,
+    "sha256": "ab7cc420753413aaf17592d4fee4b6ecef5b3e17ad13506aa983e54c863a0530",
+    "text": "What does Max drink after playing?"
+  },
+  "S2-Q04-reveal-1": {
+    "path": "teacher-joy/audio/paced/S2-Q04-reveal-1.wav",
+    "seconds": 2.6586875,
+    "sha256": "bca349d48c24aded0f2ea5730b6792ee0878fbff973f5d57626177ce5af3b0ff",
+    "text": "Max drinks water after playing."
+  },
+  "S2-Q05-prompt-1": {
+    "path": "teacher-joy/audio/paced/S2-Q05-prompt-1.wav",
+    "seconds": 4.254583333333334,
+    "sha256": "72090d883b98440368d4789de3e57a5f3e7fdf05c58f2557e44dfa7f033e1e0e",
+    "text": "Where do Lily and Max go after playing?"
+  },
+  "S2-Q05-reveal-1": {
+    "path": "teacher-joy/audio/paced/S2-Q05-reveal-1.wav",
+    "seconds": 3.7247708333333334,
+    "sha256": "8c24d43e8ded0b5d66f262959654d1481a41be0b24d10f6e688304ab3748667e",
+    "text": "Lily and Max go home after playing."
+  },
+  "T-06-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-06-prompt-1.wav",
+    "seconds": 4.796708333333333,
+    "sha256": "40a3b7fc23a5571dc463a12749160ae22ca7728a832a286de8367744babe90ba",
+    "text": "What happens just before Lily and Max go home?"
+  },
+  "T-06-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-06-reveal-1.wav",
+    "seconds": 1.5897708333333334,
+    "sha256": "06e4f8e2928e5820e086cef07e2413d131cf13c1b8ee1325fd0756b1dd6a0c24",
+    "text": "Max drinks water."
+  },
+  "T-06-reveal-2": {
+    "path": "teacher-joy/audio/paced/T-06-reveal-2.wav",
+    "seconds": 2.641770833333333,
+    "sha256": "15d2af44e3623ed08177a044fb9862173694869e2d32ddcb98c0718cf304d814",
+    "text": "Then they go home together."
+  },
+  "T-08-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-08-prompt-1.wav",
+    "seconds": 3.727104166666667,
+    "sha256": "0db0933435db8dee27cbaad27d533b3276d77df82f9084d67fc0dcd4235043e1",
+    "text": "Why might Max drink water after playing?"
+  },
+  "T-08-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-08-reveal-1.wav",
+    "seconds": 3.189229166666667,
+    "sha256": "a28194e92ba4976f87a0c391591831acd948c573408018b1766ce400c9f2b644",
+    "text": "He may be thirsty after playing."
+  },
+  "T-08-reveal-2": {
+    "path": "teacher-joy/audio/paced/T-08-reveal-2.wav",
+    "seconds": 8.0105,
+    "sha256": "38ef45a8757b37777655f97a36cc1454fe219d8f93b1b1337217338c2380aedc",
+    "text": "The story tells us he drinks water; it does not say exactly how he feels."
+  },
+  "E12-open-1": {
+    "path": "teacher-joy/audio/paced/E12-open-1.wav",
+    "seconds": 3.191520833333333,
+    "sha256": "d4f327854cbbc855ef8a337233c628595887264b595ebb0b38eda9311e05fe99",
+    "text": "Let’s read about Tom’s rainy day."
+  },
+  "E12-demo-1": {
+    "path": "teacher-joy/audio/paced/E12-demo-1.wav",
+    "seconds": 1.5988958333333334,
+    "sha256": "6193170e5f0d82765b1b7df95ae31cf18020125ee50e062dfeb9e264b0f5f09e",
+    "text": "Read the story."
+  },
+  "E12-demo-2": {
+    "path": "teacher-joy/audio/paced/E12-demo-2.wav",
+    "seconds": 4.240291666666667,
+    "sha256": "d0640e42ab7ecc50958031b099b6472094a7ea45d6c646b3471f579b22d4f2ab",
+    "text": "Look for the words that answer the question."
+  },
+  "E12-close-1": {
+    "path": "teacher-joy/audio/paced/E12-close-1.wav",
+    "seconds": 4.2645,
+    "sha256": "d4652b4788cf82c050fc9f75f3e2ae6f679878d06de9bd0cf3a5564be6ff9f1c",
+    "text": "You practised details and reasons in Tom’s story."
+  },
+  "E12-close-2": {
+    "path": "teacher-joy/audio/paced/E12-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "S3-line-1-1": {
+    "path": "teacher-joy/audio/paced/S3-line-1-1.wav",
+    "seconds": 3.198166666666667,
+    "sha256": "fbfb022a3b3e106141ef15179d79ef4d48197d7213e4ba30398e751c92736289",
+    "text": "Tom wakes up early on Sunday."
+  },
+  "S3-line-2-1": {
+    "path": "teacher-joy/audio/paced/S3-line-2-1.wav",
+    "seconds": 3.195479166666667,
+    "sha256": "14414a71568023c17715a3bd9b7b1f0bc738e7a1174d8e38a7fc0d6f97b59af1",
+    "text": "He looks outside and sees rain."
+  },
+  "S3-line-3-1": {
+    "path": "teacher-joy/audio/paced/S3-line-3-1.wav",
+    "seconds": 2.654145833333333,
+    "sha256": "90e0825365e941e725b6d8b18d1449015ea003376003a57925d73eb7bc1272cb",
+    "text": "Tom takes his yellow umbrella."
+  },
+  "S3-line-4-1": {
+    "path": "teacher-joy/audio/paced/S3-line-4-1.wav",
+    "seconds": 3.1800625,
+    "sha256": "7672720d649837c7541e46cb62dd21ef44953eee247450339b0be925efad7f51",
+    "text": "He puts on his blue boots."
+  },
+  "S3-line-5-1": {
+    "path": "teacher-joy/audio/paced/S3-line-5-1.wav",
+    "seconds": 5.8484375,
+    "sha256": "01ed4006faba24ac5abad38710be71240e41757c5fdc0953c6d6c93acadadbfc",
+    "text": "On the way, he sees a little bird under a tree."
+  },
+  "S3-line-6-1": {
+    "path": "teacher-joy/audio/paced/S3-line-6-1.wav",
+    "seconds": 3.1813541666666665,
+    "sha256": "6665aae8863497cf6cb44e42ba73829cf188dd54719826ba01d15b59fb71f31a",
+    "text": "Tom gives the bird some bread."
+  },
+  "S3-line-7-1": {
+    "path": "teacher-joy/audio/paced/S3-line-7-1.wav",
+    "seconds": 3.2205416666666666,
+    "sha256": "5a7ca2158019153c5b12497a010f06a5fe8c6f3f9e4ed6c3b94597d88fe63fdb",
+    "text": "The bird eats the bread happily."
+  },
+  "S3-Q01-prompt-1": {
+    "path": "teacher-joy/audio/paced/S3-Q01-prompt-1.wav",
+    "seconds": 4.26575,
+    "sha256": "22ae3623bf3c55a90e22e17c028a79ef5e7025596433d3c16059ff85d4639243",
+    "text": "On which day does Tom wake up early?"
+  },
+  "S3-Q01-reveal-1": {
+    "path": "teacher-joy/audio/paced/S3-Q01-reveal-1.wav",
+    "seconds": 3.198166666666667,
+    "sha256": "fbfb022a3b3e106141ef15179d79ef4d48197d7213e4ba30398e751c92736289",
+    "text": "Tom wakes up early on Sunday."
+  },
+  "S3-Q02-prompt-1": {
+    "path": "teacher-joy/audio/paced/S3-Q02-prompt-1.wav",
+    "seconds": 2.6551875,
+    "sha256": "af68c09fe13d1b45b55e6f1b30db4b9cf400cd534db3261038bbf19f69cf85b5",
+    "text": "What colour is Tom's umbrella?"
+  },
+  "S3-Q02-reveal-1": {
+    "path": "teacher-joy/audio/paced/S3-Q02-reveal-1.wav",
+    "seconds": 2.654145833333333,
+    "sha256": "90e0825365e941e725b6d8b18d1449015ea003376003a57925d73eb7bc1272cb",
+    "text": "Tom takes his yellow umbrella."
+  },
+  "S3-Q03-prompt-1": {
+    "path": "teacher-joy/audio/paced/S3-Q03-prompt-1.wav",
+    "seconds": 2.6595625,
+    "sha256": "30e95f90e0fa92fdd6fa52586a557df2eb3312e9a97270b86bd1b00866d1ea14",
+    "text": "What colour are Tom's boots?"
+  },
+  "S3-Q03-reveal-1": {
+    "path": "teacher-joy/audio/paced/S3-Q03-reveal-1.wav",
+    "seconds": 3.1891875,
+    "sha256": "9a9c8f4c2c1388fcf2cb72f56bf74b381923a64285402316fbd4646b87f84ebf",
+    "text": "Tom puts on his blue boots."
+  },
+  "S3-Q04-prompt-1": {
+    "path": "teacher-joy/audio/paced/S3-Q04-prompt-1.wav",
+    "seconds": 3.717,
+    "sha256": "31a176a7d7e8698ae2f7ef03ad4c44d948774a7570ed3687fe89aee0eb179f7d",
+    "text": "Where does Tom see the little bird?"
+  },
+  "S3-Q04-reveal-1": {
+    "path": "teacher-joy/audio/paced/S3-Q04-reveal-1.wav",
+    "seconds": 4.2371875,
+    "sha256": "2d3cbf8a7d06c0a7c8176b4289ba3cf3069439e2e62e648d48922acc6f45cdb7",
+    "text": "Tom sees the little bird under a tree."
+  },
+  "S3-Q04-reveal-2": {
+    "path": "teacher-joy/audio/paced/S3-Q04-reveal-2.wav",
+    "seconds": 5.296979166666667,
+    "sha256": "1083286f8aa2a479d8a89cc1aa423f71d05aa2066837b855db8b14bc7f72504f",
+    "text": "The story does not say how big the tree is."
+  },
+  "S3-Q05-prompt-1": {
+    "path": "teacher-joy/audio/paced/S3-Q05-prompt-1.wav",
+    "seconds": 4.28075,
+    "sha256": "54d4fb15a10308f008ad7b5b44141b3fda3d1f31bcfb55707b0bbfc9c3ce910d",
+    "text": "What does Tom give the bird to eat?"
+  },
+  "S3-Q05-reveal-1": {
+    "path": "teacher-joy/audio/paced/S3-Q05-reveal-1.wav",
+    "seconds": 3.1813541666666665,
+    "sha256": "6665aae8863497cf6cb44e42ba73829cf188dd54719826ba01d15b59fb71f31a",
+    "text": "Tom gives the bird some bread."
+  },
+  "T-05-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-05-prompt-1.wav",
+    "seconds": 3.1868333333333334,
+    "sha256": "2ddca7936ab5f35871cea7dc9e1ed3ab2460ce3573f827301b9febc5834fff92",
+    "text": "Why does Tom take an umbrella?"
+  },
+  "T-05-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-05-reveal-1.wav",
+    "seconds": 1.5806041666666666,
+    "sha256": "1047ac5fb8add0b3f88709e7377a772fa1d7c40e2c6d7cca4a6a960b6c37e8f3",
+    "text": "It is raining."
+  },
+  "T-05-reveal-2": {
+    "path": "teacher-joy/audio/paced/T-05-reveal-2.wav",
+    "seconds": 4.260854166666666,
+    "sha256": "74ef47901ccc51ccb898638ecefad5ecde320fe597928f72e265d2e7ad0b0d31",
+    "text": "Tom takes an umbrella to help stay dry."
+  },
+  "T-05-reveal-3": {
+    "path": "teacher-joy/audio/paced/T-05-reveal-3.wav",
+    "seconds": 5.849145833333333,
+    "sha256": "565f005374bd35d0cb870b5a7b637e27f33e97f3707d26868acb9c3aae0e8398",
+    "text": "This is a reason we can work out from the story."
+  },
+  "T-09-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-09-prompt-1.wav",
+    "seconds": 5.860916666666666,
+    "sha256": "af92c9c2e0df2e41be6985bf01b0048e6f99e902286eaf65e9320c652c7f0d67",
+    "text": "Write one sentence to tell what Tom does for the bird."
+  },
+  "T-09-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-09-reveal-1.wav",
+    "seconds": 5.3450625,
+    "sha256": "23e6f40cf4f4ba6c06220c774725dfdfa41c71fc32b835950a2e049ff356ec32",
+    "text": "One possible sentence is: Tom gives the bird some bread."
+  },
+  "E13-open-1": {
+    "path": "teacher-joy/audio/paced/E13-open-1.wav",
+    "seconds": 3.7249166666666667,
+    "sha256": "0d44058537d475dcbf75a757f2326e2f518595f18904d03d90585a4bb6c8eb40",
+    "text": "Now try different kinds of English questions."
+  },
+  "E13-open-2": {
+    "path": "teacher-joy/audio/paced/E13-open-2.wav",
+    "seconds": 1.5926666666666667,
+    "sha256": "6be42a13fac1676c003737351330619ec4c8fa64ec20ab778c9fe6b9dc3ce93e",
+    "text": "Think before checking."
+  },
+  "E13-demo-1": {
+    "path": "teacher-joy/audio/paced/E13-demo-1.wav",
+    "seconds": 2.129875,
+    "sha256": "46a994c5d7309404b24699fb36c6c790c4b8dfae9b95dec6dc1784b6b1df53b9",
+    "text": "Try the question first."
+  },
+  "E13-demo-2": {
+    "path": "teacher-joy/audio/paced/E13-demo-2.wav",
+    "seconds": 3.1753125,
+    "sha256": "3d2d85f0f0fd5d2881c7e1f3f265edcfcf1348721b5b588778e7289a26f3b05f",
+    "text": "Pause if you need more time."
+  },
+  "E13-demo-3": {
+    "path": "teacher-joy/audio/paced/E13-demo-3.wav",
+    "seconds": 2.126708333333333,
+    "sha256": "b648b848a6278a590b2dc479624b24407c63ce085a00bd1ef7f391146eb72c41",
+    "text": "Then check the answer."
+  },
+  "E13-close-1": {
+    "path": "teacher-joy/audio/paced/E13-close-1.wav",
+    "seconds": 2.6622291666666666,
+    "sha256": "54bfe2f6f10c0abbbb9e284d0a983d2290579c663af8edd88bf38338e935ab47",
+    "text": "You practised mixed English revision."
+  },
+  "E13-close-2": {
+    "path": "teacher-joy/audio/paced/E13-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "Q88-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q88-prompt-1.wav",
+    "seconds": 6.3946875,
+    "sha256": "cbf61bd2c5e54925ae00f3d04d6339875c1bbc0f208a4c32ac42752a13cca81f",
+    "text": "A girl plays with a dog and a ball near a tree."
+  },
+  "Q88-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q88-prompt-2.wav",
+    "seconds": 3.1931458333333333,
+    "sha256": "620f657316dcdf490dede36e71bfc5d466fbf59e687a29d055cd6ad765b77348",
+    "text": "Find three nouns in this sentence."
+  },
+  "Q88-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q88-reveal-1.wav",
+    "seconds": 4.2604375,
+    "sha256": "4cb7b055213625848a04c000352165aaca46d93b56e3f17fa5c22539dcc9ab4a",
+    "text": "Girl, dog, ball and tree are naming words."
+  },
+  "Q88-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q88-reveal-2.wav",
+    "seconds": 3.1964166666666665,
+    "sha256": "e1627403323bebb7ff374e88d1adb3f3b692ca1b4b9a8e592137d342ce00b8c0",
+    "text": "Any three of these are correct."
+  },
+  "Q89-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q89-prompt-1.wav",
+    "seconds": 2.1085625,
+    "sha256": "7cfdb5066bae21b45ab7dd4c13fbe26bc3077e13e300c52890914127212e315a",
+    "text": "The kitten drinks milk."
+  },
+  "Q89-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q89-prompt-2.wav",
+    "seconds": 3.173625,
+    "sha256": "1c7a8b75cc68b07a182992b909127bee33c787975a7734e13606f8d78598d56d",
+    "text": "Which word is the action word?"
+  },
+  "Q89-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q89-prompt-3.wav",
+    "seconds": 3.192645833333333,
+    "sha256": "51e4724587b28ada5babb696ded2f843944970f03301f19ac2641adc94f88b50",
+    "text": "A, kitten, B, drinks, C, milk."
+  },
+  "Q89-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q89-reveal-1.wav",
+    "seconds": 2.6517708333333334,
+    "sha256": "4174b501c85761aaf3f2f8a036cbfa12e1e346b7bef1e28f4e88f84410f7ee72",
+    "text": "Drinks is the action word."
+  },
+  "Q90-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q90-prompt-1.wav",
+    "seconds": 0.6826666666666666,
+    "sha256": "f9b131a7c64551816d76cae208ab1bc600bb836a13b876623c651a36b08a18c8",
+    "text": "CAP."
+  },
+  "Q90-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q90-prompt-2.wav",
+    "seconds": 3.7233125,
+    "sha256": "ad1eda6879550238eb7fd357ae207c7235e256b86d3a4b15be3b81b5e0cbdcb5",
+    "text": "Which letter is the vowel in CAP?"
+  },
+  "Q90-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q90-prompt-3.wav",
+    "seconds": 3.1557916666666666,
+    "sha256": "a96d4f917479b0ee013a802054b7cdbcbbac6e16983219e89c9a9b02fb395a97",
+    "text": "A, c, B, p, C, a."
+  },
+  "Q90-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q90-reveal-1.wav",
+    "seconds": 1.5933958333333333,
+    "sha256": "44d17091ae78ba9649cd5c74116d7297272423089263a29b760366a50e9b2e07",
+    "text": "C, a, p."
+  },
+  "Q90-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q90-reveal-2.wav",
+    "seconds": 3.1665,
+    "sha256": "5efa37a4a10b87f4b97f0562aecb84ee09a4f6280f5bf59984f13711981b5b2e",
+    "text": "A is the vowel in cap."
+  },
+  "Q91-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q91-prompt-1.wav",
+    "seconds": 3.718875,
+    "sha256": "9f71019208dce6fc786d3b6c6881f43deb2f3a41c7540cf3636b4f2098ac881e",
+    "text": "Which letter pair does GRAPES begin with?"
+  },
+  "Q91-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q91-prompt-2.wav",
+    "seconds": 4.780666666666667,
+    "sha256": "7e9979df8785c8ac17aaaaba01c0ffd61a0d03425fa4b73f26c427f65e061e64",
+    "text": "A, B b, B, G g, C, M m."
+  },
+  "Q91-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q91-reveal-1.wav",
+    "seconds": 2.1214791666666666,
+    "sha256": "da0f0e3bd246a45ceb96eeb99e7e07cd710802b8b0bdf39479fa209e734ef086",
+    "text": "Grapes begins with /g/."
+  },
+  "Q91-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q91-reveal-2.wav",
+    "seconds": 1.06325,
+    "sha256": "8266fabd656466a757bc564876c0693d13f460e29a8a503abb487a2c05b8602b",
+    "text": "G g."
+  },
+  "Q92-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q92-prompt-1.wav",
+    "seconds": 2.6596458333333333,
+    "sha256": "d3bab4adabe4bd24363c473377b024134e3d9c68eb527f338c65cf66557fddaa",
+    "text": "P p blank R r."
+  },
+  "Q92-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q92-prompt-2.wav",
+    "seconds": 2.6434166666666665,
+    "sha256": "cf3805bb5ae843ca5207e9997cdcbbd08ae0415f579765438960ab54c31d6829",
+    "text": "Which letter pair is missing?"
+  },
+  "Q92-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q92-prompt-3.wav",
+    "seconds": 4.778041666666667,
+    "sha256": "b0480a53f3d09ecab3fe1b229f4f1983ef377935163044dc25787a05015643a2",
+    "text": "A, S s, B, O o, C, Q q."
+  },
+  "Q92-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q92-reveal-1.wav",
+    "seconds": 1.57825,
+    "sha256": "3b12f68657efd1022c232e7455130b650e1f8a62682e8d60efa1aa4ddd7f18bf",
+    "text": "P, Q, R."
+  },
+  "Q92-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q92-reveal-2.wav",
+    "seconds": 2.1084375,
+    "sha256": "e819a40410a7428f358c8146a3c868274be1c93f54831f9b10ae4b9d94fbd2d1",
+    "text": "Q q is missing."
+  },
+  "Q93-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q93-prompt-1.wav",
+    "seconds": 2.6617083333333333,
+    "sha256": "fad53b6dfac849ae1b26fa97dfd3c099d0c86499e827528f4082e79777faf8d6",
+    "text": "Sam has a little cat."
+  },
+  "Q93-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q93-prompt-2.wav",
+    "seconds": 2.125208333333333,
+    "sha256": "28fb2d59403ec762f72678d0180a7e9fa057e17b81356ad3cf27ae94fe0ff778",
+    "text": "The cat likes fish."
+  },
+  "Q93-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q93-prompt-3.wav",
+    "seconds": 2.6403541666666666,
+    "sha256": "0b772155ee9988e4510ee8f7c45f0865e5a981dd8b903f3d697765617c9507a4",
+    "text": "It sleeps under the bed."
+  },
+  "Q93-prompt-4": {
+    "path": "teacher-joy/audio/paced/Q93-prompt-4.wav",
+    "seconds": 3.6972708333333335,
+    "sha256": "9a5b8092ea65efaaa85417c73a27b4ea2bdd8df32f3b37766028932b686e1c35",
+    "text": "What does Sam's cat like to eat?"
+  },
+  "Q93-prompt-5": {
+    "path": "teacher-joy/audio/paced/Q93-prompt-5.wav",
+    "seconds": 3.19475,
+    "sha256": "440d5b50c2a58dee52bad3ba382739184ab12738cafa992f42d0cbf2f064bbc5",
+    "text": "A, Milk, B, Fish, C, Apples."
+  },
+  "Q93-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q93-reveal-1.wav",
+    "seconds": 2.1271666666666667,
+    "sha256": "a0f18b04b579a480b28c99dbba0455b4a8829719e3d7df4099618e91bd089367",
+    "text": "Sam’s cat likes fish."
+  },
+  "Q93-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q93-reveal-2.wav",
+    "seconds": 3.18925,
+    "sha256": "6908b344ddb4a30f1135b66c1161751b8039bbdfa82469802b4802b30455703b",
+    "text": "That is what the story says."
+  },
+  "Q94-prompt-1": {
+    "path": "teacher-joy/audio/paced/Q94-prompt-1.wav",
+    "seconds": 2.6597916666666666,
+    "sha256": "c9624e67d03542c75408d0654debd71ae8d18e987852ee62a7c47575fef727d0",
+    "text": "The rabbit eats a carrot."
+  },
+  "Q94-prompt-2": {
+    "path": "teacher-joy/audio/paced/Q94-prompt-2.wav",
+    "seconds": 3.724479166666667,
+    "sha256": "5f1510b672bfe5b7f160c87b181da35f1192df7dc8473c26a0bc8774c7539c03",
+    "text": "Which word is the verb (action word)?"
+  },
+  "Q94-prompt-3": {
+    "path": "teacher-joy/audio/paced/Q94-prompt-3.wav",
+    "seconds": 3.1971458333333334,
+    "sha256": "daace0d53d4f9436aefff953bc1a2597feab521bc8bae4b27b65bc17562b4229",
+    "text": "A, rabbit, B, carrot, C, eats."
+  },
+  "Q94-reveal-1": {
+    "path": "teacher-joy/audio/paced/Q94-reveal-1.wav",
+    "seconds": 2.1060416666666666,
+    "sha256": "2e41dd955a9a42b86821734d61584f56e7e7a87c88cc982b39e5b6de7ca062c2",
+    "text": "Eats is the verb."
+  },
+  "Q94-reveal-2": {
+    "path": "teacher-joy/audio/paced/Q94-reveal-2.wav",
+    "seconds": 3.18975,
+    "sha256": "b7d75eaa4f04634623203914f833539df21968b336a86ed7c99b143b41a2a868",
+    "text": "It tells what the rabbit does."
+  },
+  "E14-open-1": {
+    "path": "teacher-joy/audio/paced/E14-open-1.wav",
+    "seconds": 2.6563541666666666,
+    "sha256": "3e2f70a4afa553ac9ac680178727f7d2b4879a0c7271410d69a83fd849e73e7c",
+    "text": "Here is a new story."
+  },
+  "E14-open-2": {
+    "path": "teacher-joy/audio/paced/E14-open-2.wav",
+    "seconds": 3.197791666666667,
+    "sha256": "63f918e878a6c50eb0fd3b185512b4428a94c78dda8b7ff14459920a4816bf85",
+    "text": "Read it at your own pace."
+  },
+  "E14-demo-1": {
+    "path": "teacher-joy/audio/paced/E14-demo-1.wav",
+    "seconds": 4.217020833333334,
+    "sha256": "2ed21ff17baaeef3fdf8ff9671d7f4935962fc4fbcdc52859e088d08d87afb03",
+    "text": "Read the new story at your own pace."
+  },
+  "E14-demo-2": {
+    "path": "teacher-joy/audio/paced/E14-demo-2.wav",
+    "seconds": 3.1862916666666665,
+    "sha256": "46ea322b34dd52595a1c1226756f985a7d5fc6f223bea5c25e48e32d0569ca70",
+    "text": "You can pause to finish reading."
+  },
+  "E14-close-1": {
+    "path": "teacher-joy/audio/paced/E14-close-1.wav",
+    "seconds": 5.329458333333333,
+    "sha256": "37e2d6dc918ba58905d8b4219842ae77d4b5a6e9c052dd99cdd88d9004226273",
+    "text": "You practised reading a new story and working out reasons."
+  },
+  "E14-close-2": {
+    "path": "teacher-joy/audio/paced/E14-close-2.wav",
+    "seconds": 3.171708333333333,
+    "sha256": "67ae8fcc01641529570f98184b8fcb12b79e736f8833ff7130fe5675d5ec9c59",
+    "text": "Take a break if you like."
+  },
+  "T-10-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-10-prompt-1.wav",
+    "seconds": 3.1930625,
+    "sha256": "dece4c527cb3a0a585cab5441ec61d0385178860e2ee84d73ec2637adf72f8c2",
+    "text": "What colour is Sara’s watering can?"
+  },
+  "T-10-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-10-reveal-1.wav",
+    "seconds": 2.657375,
+    "sha256": "2331220cdc0783b6784c1216fe602654d6ebe1ebeb9f8c3f623fbad7cc44ff27",
+    "text": "Sara’s watering can is green."
+  },
+  "T-11-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-11-prompt-1.wav",
+    "seconds": 3.7239583333333335,
+    "sha256": "d0ae6dcabcd5e8973215f0ac9dd514091a8e216c9a628a1c3380d0326a3e191b",
+    "text": "When does Sara go to the garden?"
+  },
+  "T-11-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-11-reveal-1.wav",
+    "seconds": 3.7301458333333333,
+    "sha256": "894f5284da42e25911033a1a3cf6c0c0dcd122d5e4900d6782e61e636595e874",
+    "text": "Sara goes to the garden after breakfast."
+  },
+  "T-12-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-12-prompt-1.wav",
+    "seconds": 3.706625,
+    "sha256": "98be73c4e761e1e1fd6fa16bf02d4ff5ab4524996a3afacc84b18f3aee71fce9",
+    "text": "Where does Sara put the watering can?"
+  },
+  "T-12-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-12-reveal-1.wav",
+    "seconds": 3.7243333333333335,
+    "sha256": "8407dda07c3bdf4b2416541aa628ff1b0ca80821eae37836411c95cea1febb2f",
+    "text": "Sara puts the can beside the door."
+  },
+  "T-13-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-13-prompt-1.wav",
+    "seconds": 6.379666666666667,
+    "sha256": "80feb77cca0287705db2ea661bbe701c1156f043fbb3d30d2d1aaacf8d85fd2c",
+    "text": "What does Sara do after she puts the can beside the door?"
+  },
+  "T-13-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-13-reveal-1.wav",
+    "seconds": 2.6584166666666667,
+    "sha256": "482790b9bc5d9a1ff3592211bb2d9348ed6f8affb0ef1e925acbfe11c02530cb",
+    "text": "Then Sara washes her hands."
+  },
+  "T-14-prompt-1": {
+    "path": "teacher-joy/audio/paced/T-14-prompt-1.wav",
+    "seconds": 3.1860833333333334,
+    "sha256": "831460d6a97727b1afcf805ea60d959a06ff93cd2737b9e67354b00c8854ea7e",
+    "text": "Why might Sara water the plant?"
+  },
+  "T-14-reveal-1": {
+    "path": "teacher-joy/audio/paced/T-14-reveal-1.wav",
+    "seconds": 2.1187916666666666,
+    "sha256": "c13a587ed3590391e94990894bc6d67ddba3575b0f3ef4c52fefa34d4d06a25f",
+    "text": "The soil is dry."
+  },
+  "T-14-reveal-2": {
+    "path": "teacher-joy/audio/paced/T-14-reveal-2.wav",
+    "seconds": 4.7620625,
+    "sha256": "2117a31ebe56902154baae1363651a432f196c457bb26842732fc92de17f6a85",
+    "text": "Sara may water the plant to help it grow."
+  },
+  "T-14-reveal-3": {
+    "path": "teacher-joy/audio/paced/T-14-reveal-3.wav",
+    "seconds": 3.1797708333333334,
+    "sha256": "1323cfb23c862161c5f00971fe3c72d37f0ae81625f003f3350806501d95a1dc",
+    "text": "We can work out this reason."
+  }
+}

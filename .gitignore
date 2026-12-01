@@ -17,3 +17,10 @@ public/deliverables/science-explorer-video-only.mp4
 
 # The parent answer guide is supplied privately.
 /grade5-delivery/parent/
+
+/.teacher-joy-runtime/
+/public/teacher-joy/audio/
+/teacher-joy-delivery/
+/src/teacher-joy/audio.vertex.json
+/scripts/teacher-joy/__pycache__/
+/src/teacher-joy/audio.json.tmp

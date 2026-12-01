@@ -1,0 +1,2615 @@
+{
+  "episodes": [
+    {
+      "id": "E01",
+      "title": "Action Safari",
+      "goal": "I can…; animal movements; action vocabulary",
+      "order": [
+        "Q01",
+        "Q02",
+        "Q03",
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q08",
+        "Q09",
+        "Q10",
+        "Q11",
+        "Q12",
+        "Q13",
+        "Q14",
+        "Q15",
+        "WA-01",
+        "WA-02",
+        "WA-03",
+        "WA-04",
+        "WA-05",
+        "WA-06"
+      ],
+      "open": "We are word detectives. Let’s discover what things can do.",
+      "demo": "This child can walk. Walk tells an action. I can walk. This child can sleep. Sleep is an action too.",
+      "close": "You practised action words and I can sentences. Take a break if you like."
+    },
+    {
+      "id": "E02",
+      "title": "Alphabet Station",
+      "goal": "Capital and small letters; order; handwriting",
+      "order": [
+        "Q16",
+        "Q17",
+        "Q18",
+        "Q19",
+        "Q20",
+        "Q58",
+        "Q59",
+        "Q60",
+        "Q61",
+        "Q62",
+        "WB-01",
+        "WB-02",
+        "WB-03",
+        "WB-04",
+        "WB-05",
+        "WB-06",
+        "WB-07"
+      ],
+      "open": "Letters have names. A capital letter and a small letter can be partners.",
+      "demo": "Capital letters and small letters belong together. A, B, C, D, E. F, G, H, I, J. K, L, M, N, O. P, Q, R, S, T. U, V, W, X, Y, Z. Here is capital C and small c. Letters go in order. F, G, H.",
+      "close": "You practised capital letters, small letters and alphabet order. Take a break if you like."
+    },
+    {
+      "id": "E03",
+      "title": "Sound Detectives",
+      "goal": "Beginning sounds; identify and write pairs",
+      "order": [
+        "Q21",
+        "Q22",
+        "Q23",
+        "Q24",
+        "Q25",
+        "Q63",
+        "Q64",
+        "Q65",
+        "Q66",
+        "Q67",
+        "WB-08",
+        "WB-09",
+        "WB-10",
+        "WB-11",
+        "WB-12",
+        "WB-13",
+        "WB-14",
+        "WB-15",
+        "WB-16",
+        "WB-17"
+      ],
+      "open": "Listen for the very first sound. Then find its letter.",
+      "demo": "Listen to leaf. The first sound is /l/. The letter name is L. Capital L and small l. Listen to top. The first sound is /t/.",
+      "close": "You practised first sounds and their letters. Take a break if you like."
+    },
+    {
+      "id": "E04",
+      "title": "Vowel Garden",
+      "goal": "Five vowel letters; find vowels; uppercase/lowercase",
+      "order": [
+        "Q68",
+        "Q69",
+        "Q70",
+        "Q71",
+        "Q72",
+        "WB-18",
+        "WB-19",
+        "WB-20",
+        "WB-21",
+        "WB-22",
+        "WB-23",
+        "WB-24",
+        "WB-25",
+        "WB-26",
+        "WB-27"
+      ],
+      "open": "We are looking for five special vowel letters: a, e, i, o, u.",
+      "demo": "These five vowel letters are A, E, I, O, U. Listen to the first sounds in apple, egg, igloo, pot and umbrella. In bed, E is the vowel letter. Some vowel letters have different sounds in other words.",
+      "close": "You practised the five vowel letters. Take a break if you like."
+    },
+    {
+      "id": "E05",
+      "title": "Naming Word Museum",
+      "goal": "Nouns: person, animal, place, thing",
+      "order": [
+        "Q04",
+        "Q33",
+        "Q34",
+        "Q35",
+        "Q36",
+        "Q37",
+        "Q38",
+        "Q39",
+        "Q40",
+        "Q78",
+        "Q79",
+        "Q80",
+        "Q81",
+        "Q82"
+      ],
+      "open": "A noun names a person, an animal, a place or a thing.",
+      "demo": "A noun is a naming word. Doctor names a person. Horse names an animal. Library names a place. Cup names a thing. Horse and bell are both naming words.",
+      "close": "You practised nouns that name people, animals, places and things. Take a break if you like."
+    },
+    {
+      "id": "E06",
+      "title": "Action Word Lab",
+      "goal": "Verbs: movement, action in sentences; -s and -ing forms",
+      "order": [
+        "Q27",
+        "Q28",
+        "Q29",
+        "Q30",
+        "Q31",
+        "Q32",
+        "Q73",
+        "Q74",
+        "Q75",
+        "Q76",
+        "Q77"
+      ],
+      "open": "An action word tells what someone or something does.",
+      "demo": "Clap is an action word. The child claps. Claps tells what the child does. The child is clapping. The words can tell about an action.",
+      "close": "You practised verbs and action words. Take a break if you like."
+    },
+    {
+      "id": "E07",
+      "title": "Sentence Builder Workshop",
+      "goal": "Jumbled sentences; who + action; capitals, spaces, punctuation",
+      "order": [
+        "Q26",
+        "Q41",
+        "Q42",
+        "Q43",
+        "Q83",
+        "Q84",
+        "Q85",
+        "Q86",
+        "Q47",
+        "Q48",
+        "T-02",
+        "T-03"
+      ],
+      "open": "A sentence is a group of words that makes sense.",
+      "demo": "These words are mixed up. First, A child. Next, reads. Last, a story. A child reads a story. Start with a capital, leave spaces, end with a full stop. A cup. An egg. Listen to the sound at the beginning.",
+      "close": "You practised word order, capitals, spaces and full stops. Take a break if you like."
+    },
+    {
+      "id": "E08",
+      "title": "Picture Detective Studio",
+      "goal": "Describe visible facts; sentence production",
+      "order": [
+        "Q44",
+        "Q45",
+        "Q46",
+        "Q49",
+        "Q50",
+        "Q51",
+        "Q52",
+        "Q87",
+        "T-01",
+        "T-04"
+      ],
+      "open": "Look carefully. Find who or what, then tell what you see.",
+      "demo": "Look at the picture. I see a boy on a bench. Here is a sentence: The boy sits on a bench. I use only what I can see.",
+      "close": "You practised picture descriptions and complete sentences. Take a break if you like."
+    },
+    {
+      "id": "E09",
+      "title": "Reading Detective Warm-Up",
+      "goal": "Short factual reading; what, where, colour",
+      "order": [
+        "Q53",
+        "Q54",
+        "Q55",
+        "Q56",
+        "Q57"
+      ],
+      "open": "Read the words. Find the information you need.",
+      "demo": "Read the sentence. A bird has a nest. The bird has a nest. The sentence tells us what the bird has, but it does not tell us where the nest is.",
+      "close": "You practised finding facts in short texts. Take a break if you like."
+    },
+    {
+      "id": "E10",
+      "title": "The Little Rabbit",
+      "goal": "Original conversation passage; five questions; sentence transfer",
+      "order": [
+        "S1",
+        "S1-Q01",
+        "S1-Q02",
+        "S1-Q03",
+        "S1-Q04",
+        "S1-Q05",
+        "T-07"
+      ],
+      "open": "Read Ben’s story. Think about what the words tell us.",
+      "demo": "Read the story. Look for the words that answer the question.",
+      "close": "You practised reading and finding details in Ben’s story. Take a break if you like."
+    },
+    {
+      "id": "E11",
+      "title": "Lily and Her Puppy",
+      "goal": "Original conversation passage; five questions; sequence and inference",
+      "order": [
+        "S2",
+        "S2-Q01",
+        "S2-Q02",
+        "S2-Q03",
+        "S2-Q04",
+        "S2-Q05",
+        "T-06",
+        "T-08"
+      ],
+      "open": "Let’s read about Lily and her puppy. Read carefully.",
+      "demo": "Read the story. Look for the words that answer the question.",
+      "close": "You practised details, sequence and reasons in Lily’s story. Take a break if you like."
+    },
+    {
+      "id": "E12",
+      "title": "The Rainy Day",
+      "goal": "Original conversation passage; five questions; evidence and inference",
+      "order": [
+        "S3",
+        "S3-Q01",
+        "S3-Q02",
+        "S3-Q03",
+        "S3-Q04",
+        "S3-Q05",
+        "T-05",
+        "T-09"
+      ],
+      "open": "Let’s read about Tom’s rainy day.",
+      "demo": "Read the story. Look for the words that answer the question.",
+      "close": "You practised details and reasons in Tom’s story. Take a break if you like."
+    },
+    {
+      "id": "E13",
+      "title": "Mixed Revision Challenge",
+      "goal": "Five mixed questions plus two exam-style prompts",
+      "order": [
+        "Q88",
+        "Q89",
+        "Q90",
+        "Q91",
+        "Q92",
+        "Q93",
+        "Q94"
+      ],
+      "open": "Now try different kinds of English questions. Think before checking.",
+      "demo": "Try the question first. Pause if you need more time. Then check the answer.",
+      "close": "You practised mixed English revision. Take a break if you like."
+    },
+    {
+      "id": "E14",
+      "title": "New Story Challenge",
+      "goal": "Unfamiliar original passage; independent transfer",
+      "order": [
+        "S4",
+        "T-10",
+        "T-11",
+        "T-12",
+        "T-13",
+        "T-14"
+      ],
+      "open": "Here is a new story. Read it at your own pace.",
+      "demo": "Read the new story at your own pace. You can pause to finish reading.",
+      "close": "You practised reading a new story and working out reasons. Take a break if you like."
+    }
+  ],
+  "items": {
+    "Q01": {
+      "id": "Q01",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "Which action word matches the cat in the picture?",
+      "visual": "Cat curled up asleep on a mat; neutral word cards: running / sleeping / eating.",
+      "accepted": "sleeping",
+      "reveal": "Sleeping. The cat is sleeping.",
+      "pictures": [
+        "cat-sleep"
+      ],
+      "options": [
+        "running",
+        "sleeping",
+        "eating"
+      ]
+    },
+    "Q02": {
+      "id": "Q02",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "Match the boy to the correct word.",
+      "visual": "Boy eating from a plate; word cards: eating / sleeping / jumping.",
+      "accepted": "eating",
+      "reveal": "Eating. The boy is eating.",
+      "pictures": [
+        "boy-eat"
+      ],
+      "options": [
+        "eating",
+        "sleeping",
+        "jumping"
+      ]
+    },
+    "Q03": {
+      "id": "Q03",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "Match the children to the correct word.",
+      "visual": "Two children playing with a ball; cards: reading / playing / sleeping.",
+      "accepted": "playing",
+      "reveal": "Playing. The children are playing.",
+      "pictures": [
+        "children-ball"
+      ],
+      "options": [
+        "reading",
+        "playing",
+        "sleeping"
+      ]
+    },
+    "Q04": {
+      "id": "Q04",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word is a noun?",
+      "visual": "Text-only cards: A. run; B. tree; C. sleep.",
+      "accepted": "B. tree",
+      "reveal": "Tree is a naming word. A tree is a thing.",
+      "options": [
+        "A. run",
+        "B. tree",
+        "C. sleep"
+      ]
+    },
+    "Q05": {
+      "id": "Q05",
+      "source": "R",
+      "skill": "Action",
+      "template": "W",
+      "prompt": "Draw an animal that can hop.",
+      "visual": "Blank paper and pencil icon; no animal before reveal.",
+      "accepted": "rabbit; any plausible hopping animal",
+      "reveal": "A rabbit can hop. A frog can hop, too. Your picture can be different."
+    },
+    "Q06": {
+      "id": "Q06",
+      "source": "R",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "Which animal can swim?",
+      "visual": "Cards with a fish, cat and cheetah; use the intended familiar example rather than claim others cannot swim.",
+      "accepted": "fish; other scientifically plausible answer accepted if open response",
+      "reveal": "A fish can swim. Look at it moving through the water.",
+      "pictures": [
+        "fish",
+        "cat",
+        "cheetah"
+      ]
+    },
+    "Q07": {
+      "id": "Q07",
+      "source": "R",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "A cheetah can ___.",
+      "visual": "Cheetah standing; cards: run / write / sing; animate running only after reveal.",
+      "accepted": "run",
+      "reveal": "Run. A cheetah can run.",
+      "pictures": [
+        "cheetah"
+      ],
+      "options": [
+        "run",
+        "write",
+        "sing"
+      ]
+    },
+    "Q08": {
+      "id": "Q08",
+      "source": "R",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "A frog can ___.",
+      "visual": "Frog crouched; cards: read / jump / draw.",
+      "accepted": "jump",
+      "reveal": "Jump. A frog can jump.",
+      "pictures": [
+        "frog"
+      ],
+      "options": [
+        "read",
+        "jump",
+        "draw"
+      ]
+    },
+    "Q09": {
+      "id": "Q09",
+      "source": "R",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "I can ___. Which word matches the action?",
+      "visual": "Child skipping with a rope; cards: sleep / skip / swim.",
+      "accepted": "skip",
+      "reveal": "Skip. I can skip.",
+      "pictures": [
+        "child-skip"
+      ],
+      "options": [
+        "sleep",
+        "skip",
+        "swim"
+      ]
+    },
+    "Q10": {
+      "id": "Q10",
+      "source": "O",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "Which action is the child doing?",
+      "visual": "Child walking; cards: walk / sleep / jump.",
+      "accepted": "walk",
+      "reveal": "Walk. The child can walk.",
+      "pictures": [
+        "child-walk"
+      ],
+      "options": [
+        "walk",
+        "sleep",
+        "jump"
+      ]
+    },
+    "Q11": {
+      "id": "Q11",
+      "source": "O",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "Which action is the child doing?",
+      "visual": "Child asleep on a pillow; cards: run / sleep / skip.",
+      "accepted": "sleep",
+      "reveal": "Sleep. The child is sleeping.",
+      "pictures": [
+        "child-sleep"
+      ],
+      "options": [
+        "run",
+        "sleep",
+        "skip"
+      ]
+    },
+    "Q12": {
+      "id": "Q12",
+      "source": "O",
+      "skill": "Action",
+      "template": "W",
+      "prompt": "Write the sentence: I can run.",
+      "visual": "Show model in COPY mode with blank ruled line; never call this independent recall.",
+      "accepted": "I can run.",
+      "reveal": "I can run. A capital I, spaces, and a full stop.",
+      "display": "I can run."
+    },
+    "Q13": {
+      "id": "Q13",
+      "source": "O",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "Which picture matches I can jump?",
+      "visual": "Two equally sized neutral pictures: child jumping vertically and child sleeping; text above.",
+      "accepted": "jumping child",
+      "reveal": "This child is jumping. I can jump.",
+      "pictures": [
+        "child-jump",
+        "child-sleep"
+      ]
+    },
+    "Q14": {
+      "id": "Q14",
+      "source": "O",
+      "skill": "Action",
+      "template": "W",
+      "prompt": "Draw one action you like to do.",
+      "visual": "Three text choices: jump / run / hop; blank canvas.",
+      "accepted": "any chosen action drawing",
+      "reveal": "Each of these is an action. Your choice is welcome.",
+      "options": [
+        "jump",
+        "run",
+        "hop"
+      ]
+    },
+    "Q15": {
+      "id": "Q15",
+      "source": "O",
+      "skill": "Action",
+      "template": "W",
+      "prompt": "Write any two action words.",
+      "visual": "Word bank in worksheet order: jump, skip, sleep, walk, hop, run.",
+      "accepted": "any two distinct words from bank",
+      "reveal": "Here are two examples: jump and walk. Other choices from the list are fine.",
+      "display": "jump   skip   sleep   walk   hop   run"
+    },
+    "Q16": {
+      "id": "Q16",
+      "source": "O",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which small letter matches A?",
+      "visual": "Large A; cards b / a / c.",
+      "accepted": "a",
+      "reveal": "Capital A and small a belong together.",
+      "display": "A",
+      "options": [
+        "b",
+        "a",
+        "c"
+      ]
+    },
+    "Q17": {
+      "id": "Q17",
+      "source": "O",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which capital letter matches m?",
+      "visual": "Large m; cards M / N / W.",
+      "accepted": "M",
+      "reveal": "Capital M and small m belong together.",
+      "display": "m",
+      "options": [
+        "M",
+        "N",
+        "W"
+      ]
+    },
+    "Q18": {
+      "id": "Q18",
+      "source": "O",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which letter pair is missing?",
+      "visual": "A a, blank, C c; cards D d / B b / E e.",
+      "accepted": "B b",
+      "reveal": "A, B, C. B b is missing.",
+      "display": "A a     ___     C c",
+      "options": [
+        "D d",
+        "B b",
+        "E e"
+      ]
+    },
+    "Q19": {
+      "id": "Q19",
+      "source": "O",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which letter pair comes after G g?",
+      "visual": "G g followed by blank; cards H h / F f / I i.",
+      "accepted": "H h",
+      "reveal": "G, H. H h comes next.",
+      "display": "G g     ___",
+      "options": [
+        "H h",
+        "F f",
+        "I i"
+      ]
+    },
+    "Q20": {
+      "id": "Q20",
+      "source": "O",
+      "skill": "Alphabet",
+      "template": "W",
+      "prompt": "Write the capital and small letter for the letter S.",
+      "visual": "Display only capital S for prompt; leave two ruled spaces.",
+      "accepted": "S s",
+      "reveal": "Capital S. Small s. Both are the letter S.",
+      "display": "S"
+    },
+    "Q21": {
+      "id": "Q21",
+      "source": "O",
+      "skill": "Phonics",
+      "template": "V",
+      "prompt": "Which letter pair begins monkey?",
+      "visual": "Unlabelled monkey; cards T t / M m / F f.",
+      "accepted": "M m",
+      "reveal": "Monkey begins with /m/. M m.",
+      "pictures": [
+        "monkey"
+      ],
+      "options": [
+        "T t",
+        "M m",
+        "F f"
+      ]
+    },
+    "Q22": {
+      "id": "Q22",
+      "source": "O",
+      "skill": "Phonics",
+      "template": "V",
+      "prompt": "Which letter pair begins hat?",
+      "visual": "Unlabelled hat; cards H h / B b / D d.",
+      "accepted": "H h",
+      "reveal": "Hat begins with /h/. H h.",
+      "pictures": [
+        "hat"
+      ],
+      "options": [
+        "H h",
+        "B b",
+        "D d"
+      ]
+    },
+    "Q23": {
+      "id": "Q23",
+      "source": "O",
+      "skill": "Phonics",
+      "template": "V",
+      "prompt": "Which letter pair begins igloo?",
+      "visual": "Unlabelled snow-block igloo; cards E e / A a / I i.",
+      "accepted": "I i",
+      "reveal": "Igloo begins with the short i sound. I i.",
+      "pictures": [
+        "igloo"
+      ],
+      "options": [
+        "E e",
+        "A a",
+        "I i"
+      ]
+    },
+    "Q24": {
+      "id": "Q24",
+      "source": "O",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter does Apple begin with?",
+      "visual": "Unlabelled apple; cards A / B / C. Recovered unnumbered example placed here as original-slot replacement.",
+      "accepted": "A",
+      "reveal": "Apple begins with A. Its first sound is short a.",
+      "pictures": [
+        "apple"
+      ],
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "Q25": {
+      "id": "Q25",
+      "source": "O",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter does Elephant begin with?",
+      "visual": "Unlabelled elephant; cards A / E / O. Recovered unnumbered example placed here as original-slot replacement.",
+      "accepted": "E",
+      "reveal": "Elephant begins with E. Its first sound is short e.",
+      "pictures": [
+        "elephant"
+      ],
+      "options": [
+        "A",
+        "E",
+        "O"
+      ]
+    },
+    "Q26": {
+      "id": "Q26",
+      "source": "R",
+      "skill": "Jumbled",
+      "template": "J",
+      "prompt": "Put the words in order.",
+      "visual": "Tiles: playing / The children / are. Original response B, distractor options unavailable.",
+      "accepted": "The children are playing.",
+      "reveal": "The children are playing. Start with the children. Then are, then playing. Add a full stop.",
+      "options": [
+        "playing",
+        "The children",
+        "are"
+      ]
+    },
+    "Q27": {
+      "id": "Q27",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "What is the action word in this sentence?",
+      "visual": "The boy can run. Plain text.",
+      "accepted": "run",
+      "reveal": "Run is the action word.",
+      "display": "The boy can run."
+    },
+    "Q28": {
+      "id": "Q28",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "What is the action word in this sentence?",
+      "visual": "The frog can jump. Plain text.",
+      "accepted": "jump",
+      "reveal": "Jump is the action word.",
+      "display": "The frog can jump."
+    },
+    "Q29": {
+      "id": "Q29",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "What is the action word in this sentence?",
+      "visual": "The fish can swim. Plain text.",
+      "accepted": "swim",
+      "reveal": "Swim is the action word.",
+      "display": "The fish can swim."
+    },
+    "Q30": {
+      "id": "Q30",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "What is the action word in this sentence?",
+      "visual": "The girl can dance. Plain text.",
+      "accepted": "dance",
+      "reveal": "Dance is the action word.",
+      "display": "The girl can dance."
+    },
+    "Q31": {
+      "id": "Q31",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "What is the action word in this sentence?",
+      "visual": "I can write. Plain text.",
+      "accepted": "write",
+      "reveal": "Write is the action word.",
+      "display": "I can write."
+    },
+    "Q32": {
+      "id": "Q32",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "What is the action word in this sentence?",
+      "visual": "We can sing. Plain text.",
+      "accepted": "sing",
+      "reveal": "Sing is the action word.",
+      "display": "We can sing."
+    },
+    "Q33": {
+      "id": "Q33",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word names a person?",
+      "visual": "Cards: run / teacher / jump.",
+      "accepted": "teacher",
+      "reveal": "Teacher names a person.",
+      "options": [
+        "run",
+        "teacher",
+        "jump"
+      ]
+    },
+    "Q34": {
+      "id": "Q34",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word names a thing?",
+      "visual": "Cards: swim / bag / dance.",
+      "accepted": "bag",
+      "reveal": "Bag names a thing.",
+      "options": [
+        "swim",
+        "bag",
+        "dance"
+      ]
+    },
+    "Q35": {
+      "id": "Q35",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word names a place?",
+      "visual": "Cards: eat / jump / park.",
+      "accepted": "park",
+      "reveal": "Park names a place.",
+      "options": [
+        "eat",
+        "jump",
+        "park"
+      ]
+    },
+    "Q36": {
+      "id": "Q36",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word names an animal?",
+      "visual": "Cards: write / dog / sleep.",
+      "accepted": "dog",
+      "reveal": "Dog names an animal.",
+      "options": [
+        "write",
+        "dog",
+        "sleep"
+      ]
+    },
+    "Q37": {
+      "id": "Q37",
+      "source": "R",
+      "skill": "Noun",
+      "template": "W",
+      "prompt": "Find three naming words in the sentence.",
+      "visual": "A girl plays with a dog and a ball. No highlights.",
+      "accepted": "girl, dog, ball; any order",
+      "reveal": "Girl names a person. Dog names an animal. Ball names a thing.",
+      "display": "A girl plays with a dog and a ball."
+    },
+    "Q38": {
+      "id": "Q38",
+      "source": "O",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word names a person?",
+      "visual": "Cards: mum / run / jump.",
+      "accepted": "mum",
+      "reveal": "Mum names a person.",
+      "options": [
+        "mum",
+        "run",
+        "jump"
+      ]
+    },
+    "Q39": {
+      "id": "Q39",
+      "source": "O",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word names a place?",
+      "visual": "Cards: sleep / school / sing.",
+      "accepted": "school",
+      "reveal": "School names a place.",
+      "options": [
+        "sleep",
+        "school",
+        "sing"
+      ]
+    },
+    "Q40": {
+      "id": "Q40",
+      "source": "O",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word names a thing?",
+      "visual": "Cards: hop / pencil / swim.",
+      "accepted": "pencil",
+      "reveal": "Pencil names a thing.",
+      "options": [
+        "hop",
+        "pencil",
+        "swim"
+      ]
+    },
+    "Q41": {
+      "id": "Q41",
+      "source": "O",
+      "skill": "Jumbled",
+      "template": "J",
+      "prompt": "Put these words in order.",
+      "visual": "Tiles: ball / a / has / Sam.",
+      "accepted": "Sam has a ball.",
+      "reveal": "Sam has a ball. Start with Sam and finish with a full stop.",
+      "options": [
+        "ball",
+        "a",
+        "has",
+        "Sam"
+      ]
+    },
+    "Q42": {
+      "id": "Q42",
+      "source": "O",
+      "skill": "Jumbled",
+      "template": "J",
+      "prompt": "Put these words in order.",
+      "visual": "Tiles: runs / dog / The.",
+      "accepted": "The dog runs.",
+      "reveal": "The dog runs. The dog tells who. Runs tells what it does.",
+      "options": [
+        "runs",
+        "dog",
+        "The"
+      ]
+    },
+    "Q43": {
+      "id": "Q43",
+      "source": "O",
+      "skill": "Jumbled",
+      "template": "J",
+      "prompt": "Put these words in order.",
+      "visual": "Tiles: a book / reads / Lily.",
+      "accepted": "Lily reads a book.",
+      "reveal": "Lily reads a book. The words now make sense.",
+      "options": [
+        "a book",
+        "reads",
+        "Lily"
+      ]
+    },
+    "Q44": {
+      "id": "Q44",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "W",
+      "prompt": "Write a sentence about the picture.",
+      "visual": "One dog running across grass; no model answer during think.",
+      "accepted": "The dog runs. / The dog is running. / another grammatical supported sentence",
+      "reveal": "One possible sentence is: The dog is running.",
+      "pictures": [
+        "dog-run"
+      ]
+    },
+    "Q45": {
+      "id": "Q45",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "W",
+      "prompt": "Write a sentence about the picture.",
+      "visual": "One boy reading a book under a tree.",
+      "accepted": "The boy is reading a book. / The boy reads. / other supported sentence",
+      "reveal": "One possible sentence is: The boy is reading a book.",
+      "pictures": [
+        "boy-read"
+      ]
+    },
+    "Q46": {
+      "id": "Q46",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "W",
+      "prompt": "Write a sentence about the picture.",
+      "visual": "One girl holding a ball.",
+      "accepted": "The girl has a ball. / The girl is holding a ball. / equivalent",
+      "reveal": "One possible sentence is: The girl has a ball.",
+      "pictures": [
+        "girl-ball"
+      ]
+    },
+    "Q47": {
+      "id": "Q47",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "J",
+      "prompt": "Fix the sentence.",
+      "visual": "Display: the cat sleeps (no capital/full stop).",
+      "accepted": "The cat sleeps.",
+      "reveal": "Capital T begins the sentence. A full stop ends it.",
+      "display": "the cat sleeps"
+    },
+    "Q48": {
+      "id": "Q48",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "J",
+      "prompt": "Add spaces to make the sentence easy to read.",
+      "visual": "Display: Icanrun.",
+      "accepted": "I can run.",
+      "reveal": "I, space, can, space, run, full stop. I can run.",
+      "display": "Icanrun"
+    },
+    "Q49": {
+      "id": "Q49",
+      "source": "O",
+      "skill": "Picture",
+      "template": "W",
+      "prompt": "What can you see in the picture? Write one sentence.",
+      "visual": "Original garden illustration: one tree, a red ball and a brown dog. No other objects.",
+      "accepted": "Any accurate sentence about visible elements",
+      "reveal": "One possible answer is: I can see a tree. You may have described another thing in the picture.",
+      "pictures": [
+        "garden"
+      ]
+    },
+    "Q50": {
+      "id": "Q50",
+      "source": "O",
+      "skill": "Picture",
+      "template": "W",
+      "prompt": "What is the boy doing? Write a sentence.",
+      "visual": "Boy flying a kite; kite attached to string in his hand; no labels.",
+      "accepted": "The boy is flying a kite. / The boy flies a kite.",
+      "reveal": "The boy is flying a kite. Who? The boy. Doing what? Flying a kite.",
+      "pictures": [
+        "boy-kite"
+      ]
+    },
+    "Q51": {
+      "id": "Q51",
+      "source": "R",
+      "skill": "Picture",
+      "template": "W",
+      "prompt": "Write one sentence about the picture.",
+      "visual": "Girl sitting on a swing, feet relaxed; no extra actions.",
+      "accepted": "The girl is sitting on a swing. / equivalent",
+      "reveal": "One possible sentence is: The girl is sitting on a swing.",
+      "pictures": [
+        "girl-swing"
+      ]
+    },
+    "Q52": {
+      "id": "Q52",
+      "source": "R",
+      "skill": "Picture",
+      "template": "W",
+      "prompt": "Write one sentence about the picture.",
+      "visual": "Blue butterfly in a garden; original scene, no unsupported reconstruction of the historical picture.",
+      "accepted": "A blue butterfly is in the garden. / equivalent",
+      "reveal": "One possible sentence is: A blue butterfly is in the garden.",
+      "pictures": [
+        "butterfly"
+      ]
+    },
+    "Q53": {
+      "id": "Q53",
+      "source": "R",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Where does Mimi sleep?",
+      "visual": "TEXT ONLY: Mimi sleeps on a mat. Original short text reconstructed from recovered answer; cards: A. in a box; B. on a mat; C. on a chair.",
+      "accepted": "B. on a mat",
+      "reveal": "Mimi sleeps on a mat. The sentence tells us the place.",
+      "display": "Mimi sleeps on a mat.",
+      "options": [
+        "A. in a box",
+        "B. on a mat",
+        "C. on a chair"
+      ]
+    },
+    "Q54": {
+      "id": "Q54",
+      "source": "R",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What can Froggy do?",
+      "visual": "TEXT ONLY: Froggy can jump. Cards: A. sing; B. jump; C. read.",
+      "accepted": "B. jump",
+      "reveal": "Froggy can jump. That is the action in the sentence.",
+      "display": "Froggy can jump.",
+      "options": [
+        "A. sing",
+        "B. jump",
+        "C. read"
+      ]
+    },
+    "Q55": {
+      "id": "Q55",
+      "source": "R",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Where does the bird sit?",
+      "visual": "TEXT ONLY: The bird sits in a tree. Cards: A. in a tree; B. in a box; C. on a chair.",
+      "accepted": "A. in a tree",
+      "reveal": "The bird sits in a tree.",
+      "display": "The bird sits in a tree.",
+      "options": [
+        "A. in a tree",
+        "B. in a box",
+        "C. on a chair"
+      ]
+    },
+    "Q56": {
+      "id": "Q56",
+      "source": "R",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Where does the dog run?",
+      "visual": "TEXT ONLY: The dog runs in the park. Cards: A. in a room; B. in the park; C. in a shop.",
+      "accepted": "B. in the park",
+      "reveal": "The dog runs in the park.",
+      "display": "The dog runs in the park.",
+      "options": [
+        "A. in a room",
+        "B. in the park",
+        "C. in a shop"
+      ]
+    },
+    "Q57": {
+      "id": "Q57",
+      "source": "R",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What colour is Lily’s cat?",
+      "visual": "TEXT ONLY: Lily has a white cat. Cards: A. black; B. brown; C. white.",
+      "accepted": "C. white",
+      "reveal": "Lily’s cat is white.",
+      "display": "Lily has a white cat.",
+      "options": [
+        "A. black",
+        "B. brown",
+        "C. white"
+      ]
+    },
+    "Q58": {
+      "id": "Q58",
+      "source": "R",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which small letter matches B?",
+      "visual": "B; A. d; B. b; C. p.",
+      "accepted": "B. b",
+      "reveal": "B b. Capital B and small b belong together.",
+      "display": "B",
+      "options": [
+        "A. d",
+        "B. b",
+        "C. p"
+      ]
+    },
+    "Q59": {
+      "id": "Q59",
+      "source": "R",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which letter pair is missing?",
+      "visual": "D d, blank, F f; A. C c; B. E e; C. G g.",
+      "accepted": "B. E e",
+      "reveal": "D, E, F. E e is missing.",
+      "display": "D d     ___     F f",
+      "options": [
+        "A. C c",
+        "B. E e",
+        "C. G g"
+      ]
+    },
+    "Q60": {
+      "id": "Q60",
+      "source": "R",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which letter pair is missing?",
+      "visual": "M m, blank, O o; A. P p; B. L l; C. N n.",
+      "accepted": "C. N n",
+      "reveal": "M, N, O. N n is missing.",
+      "display": "M m     ___     O o",
+      "options": [
+        "A. P p",
+        "B. L l",
+        "C. N n"
+      ]
+    },
+    "Q61": {
+      "id": "Q61",
+      "source": "R",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which small letter matches R?",
+      "visual": "R; A. n; B. r; C. p.",
+      "accepted": "B. r",
+      "reveal": "R r. Capital R and small r belong together.",
+      "display": "R",
+      "options": [
+        "A. n",
+        "B. r",
+        "C. p"
+      ]
+    },
+    "Q62": {
+      "id": "Q62",
+      "source": "R",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which letter pair is missing?",
+      "visual": "W w, blank, Y y; A. Z z; B. V v; C. X x.",
+      "accepted": "C. X x",
+      "reveal": "W, X, Y. X x is missing.",
+      "display": "W w     ___     Y y",
+      "options": [
+        "A. Z z",
+        "B. V v",
+        "C. X x"
+      ]
+    },
+    "Q63": {
+      "id": "Q63",
+      "source": "R",
+      "skill": "Phonics",
+      "template": "V",
+      "prompt": "Which letter pair does DOG begin with?",
+      "visual": "Unlabelled dog; A. B b; B. D d; C. M m.",
+      "accepted": "B. D d",
+      "reveal": "Dog begins with /d/. D d.",
+      "pictures": [
+        "dog"
+      ],
+      "options": [
+        "A. B b",
+        "B. D d",
+        "C. M m"
+      ]
+    },
+    "Q64": {
+      "id": "Q64",
+      "source": "R",
+      "skill": "Phonics",
+      "template": "V",
+      "prompt": "Which letter pair does SUN begin with?",
+      "visual": "Unlabelled sun; A. H h; B. M m; C. S s.",
+      "accepted": "C. S s",
+      "reveal": "Sun begins with /s/. S s.",
+      "pictures": [
+        "sun"
+      ],
+      "options": [
+        "A. H h",
+        "B. M m",
+        "C. S s"
+      ]
+    },
+    "Q65": {
+      "id": "Q65",
+      "source": "R",
+      "skill": "Phonics",
+      "template": "V",
+      "prompt": "Which letter pair does ELEPHANT begin with?",
+      "visual": "Unlabelled elephant; A. I i; B. E e; C. H h.",
+      "accepted": "B. E e",
+      "reveal": "Elephant begins with short e. E e.",
+      "pictures": [
+        "elephant"
+      ],
+      "options": [
+        "A. I i",
+        "B. E e",
+        "C. H h"
+      ]
+    },
+    "Q66": {
+      "id": "Q66",
+      "source": "R",
+      "skill": "Phonics",
+      "template": "V",
+      "prompt": "Which letter pair does BOAT begin with?",
+      "visual": "Unlabelled boat; A. D d; B. B b; C. M m.",
+      "accepted": "B. B b",
+      "reveal": "Boat begins with /b/. B b.",
+      "pictures": [
+        "boat"
+      ],
+      "options": [
+        "A. D d",
+        "B. B b",
+        "C. M m"
+      ]
+    },
+    "Q67": {
+      "id": "Q67",
+      "source": "R",
+      "skill": "Phonics",
+      "template": "V",
+      "prompt": "Which letter pair does FISH begin with?",
+      "visual": "Unlabelled fish; A. S s; B. H h; C. F f.",
+      "accepted": "C. F f",
+      "reveal": "Fish begins with /f/. F f.",
+      "pictures": [
+        "fish"
+      ],
+      "options": [
+        "A. S s",
+        "B. H h",
+        "C. F f"
+      ]
+    },
+    "Q68": {
+      "id": "Q68",
+      "source": "R",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in PEN?",
+      "visual": "Text PEN; A. p; B. e; C. n. No colored letter.",
+      "accepted": "B. e",
+      "reveal": "P, e, n. E is the vowel in pen.",
+      "display": "PEN",
+      "options": [
+        "A. p",
+        "B. e",
+        "C. n"
+      ]
+    },
+    "Q69": {
+      "id": "Q69",
+      "source": "R",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in SUN?",
+      "visual": "Text SUN; A. s; B. n; C. u.",
+      "accepted": "C. u",
+      "reveal": "S, u, n. U is the vowel in sun.",
+      "display": "SUN",
+      "options": [
+        "A. s",
+        "B. n",
+        "C. u"
+      ]
+    },
+    "Q70": {
+      "id": "Q70",
+      "source": "R",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in DOG?",
+      "visual": "Text DOG; A. d; B. o; C. g.",
+      "accepted": "B. o",
+      "reveal": "D, o, g. O is the vowel in dog.",
+      "display": "DOG",
+      "options": [
+        "A. d",
+        "B. o",
+        "C. g"
+      ]
+    },
+    "Q71": {
+      "id": "Q71",
+      "source": "R",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in RING?",
+      "visual": "Text RING; A. r; B. i; C. g.",
+      "accepted": "B. i",
+      "reveal": "R, i, n, g. I is the vowel in ring.",
+      "display": "RING",
+      "options": [
+        "A. r",
+        "B. i",
+        "C. g"
+      ]
+    },
+    "Q72": {
+      "id": "Q72",
+      "source": "R",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in STAR?",
+      "visual": "Text STAR; A. s; B. r; C. a. Only historical correct option C=a recovered; STAR is a new worksheet-based word choice.",
+      "accepted": "C. a",
+      "reveal": "S, t, a, r. A is the vowel in star.",
+      "display": "STAR",
+      "options": [
+        "A. s",
+        "B. r",
+        "C. a"
+      ]
+    },
+    "Q73": {
+      "id": "Q73",
+      "source": "R",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "A frog can ___.",
+      "visual": "Unlabelled frog; A. run; B. jump; C. write.",
+      "accepted": "B. jump",
+      "reveal": "A frog can jump.",
+      "pictures": [
+        "frog"
+      ],
+      "options": [
+        "A. run",
+        "B. jump",
+        "C. write"
+      ]
+    },
+    "Q74": {
+      "id": "Q74",
+      "source": "R",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "A cheetah can ___.",
+      "visual": "Unlabelled cheetah; A. read; B. fly; C. run.",
+      "accepted": "C. run",
+      "reveal": "A cheetah can run.",
+      "pictures": [
+        "cheetah"
+      ],
+      "options": [
+        "A. read",
+        "B. fly",
+        "C. run"
+      ]
+    },
+    "Q75": {
+      "id": "Q75",
+      "source": "R",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "A rabbit can ___.",
+      "visual": "Unlabelled rabbit; A. hop; B. sing; C. write.",
+      "accepted": "A. hop",
+      "reveal": "A rabbit can hop.",
+      "pictures": [
+        "rabbit"
+      ],
+      "options": [
+        "A. hop",
+        "B. sing",
+        "C. write"
+      ]
+    },
+    "Q76": {
+      "id": "Q76",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "Which word is the action word?",
+      "visual": "The girl walks to school. A. girl; B. walks; C. school.",
+      "accepted": "B. walks",
+      "reveal": "Walks is the action word.",
+      "display": "The girl walks to school.",
+      "options": [
+        "A. girl",
+        "B. walks",
+        "C. school"
+      ]
+    },
+    "Q77": {
+      "id": "Q77",
+      "source": "R",
+      "skill": "Verb",
+      "template": "V",
+      "prompt": "Which word is the action word?",
+      "visual": "The fish swims. A. the; B. fish; C. swims.",
+      "accepted": "C. swims",
+      "reveal": "Swims is the action word.",
+      "display": "The fish swims.",
+      "options": [
+        "A. the",
+        "B. fish",
+        "C. swims"
+      ]
+    },
+    "Q78": {
+      "id": "Q78",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word is a naming word?",
+      "visual": "A. run; B. cat; C. jump. The historical retry is not a video score.",
+      "accepted": "B. cat",
+      "reveal": "Cat names an animal.",
+      "options": [
+        "A. run",
+        "B. cat",
+        "C. jump"
+      ]
+    },
+    "Q79": {
+      "id": "Q79",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word is a naming word?",
+      "visual": "A. play; B. girl; C. sleep.",
+      "accepted": "B. girl",
+      "reveal": "Girl names a person.",
+      "options": [
+        "A. play",
+        "B. girl",
+        "C. sleep"
+      ]
+    },
+    "Q80": {
+      "id": "Q80",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word is a naming word?",
+      "visual": "A. hop; B. rabbit; C. skip.",
+      "accepted": "B. rabbit",
+      "reveal": "Rabbit names an animal.",
+      "options": [
+        "A. hop",
+        "B. rabbit",
+        "C. skip"
+      ]
+    },
+    "Q81": {
+      "id": "Q81",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word is a naming word?",
+      "visual": "A. sing; B. book; C. run.",
+      "accepted": "B. book",
+      "reveal": "Book names a thing.",
+      "options": [
+        "A. sing",
+        "B. book",
+        "C. run"
+      ]
+    },
+    "Q82": {
+      "id": "Q82",
+      "source": "R",
+      "skill": "Noun",
+      "template": "V",
+      "prompt": "Which word is a naming word?",
+      "visual": "A. walk; B. write; C. park.",
+      "accepted": "C. park",
+      "reveal": "Park names a place.",
+      "options": [
+        "A. walk",
+        "B. write",
+        "C. park"
+      ]
+    },
+    "Q83": {
+      "id": "Q83",
+      "source": "R",
+      "skill": "Jumbled",
+      "template": "J",
+      "prompt": "Put the words in order.",
+      "visual": "Preserved chunks: sleeping / The cat / is.",
+      "accepted": "The cat is sleeping.",
+      "reveal": "The cat is sleeping. Capital T, spaces, full stop.",
+      "options": [
+        "sleeping",
+        "The cat",
+        "is"
+      ]
+    },
+    "Q84": {
+      "id": "Q84",
+      "source": "R",
+      "skill": "Jumbled",
+      "template": "J",
+      "prompt": "Put the words in order.",
+      "visual": "Preserved chunks: can / The frog / jump.",
+      "accepted": "The frog can jump.",
+      "reveal": "The frog can jump. Can comes before jump.",
+      "options": [
+        "can",
+        "The frog",
+        "jump"
+      ]
+    },
+    "Q85": {
+      "id": "Q85",
+      "source": "R",
+      "skill": "Jumbled",
+      "template": "J",
+      "prompt": "Put the words in order.",
+      "visual": "Preserved chunks: in / The bird / the tree / is.",
+      "accepted": "The bird is in the tree.",
+      "reveal": "The bird is in the tree. The bird tells who. In the tree tells where.",
+      "options": [
+        "in",
+        "The bird",
+        "the tree",
+        "is"
+      ]
+    },
+    "Q86": {
+      "id": "Q86",
+      "source": "R",
+      "skill": "Jumbled",
+      "template": "J",
+      "prompt": "Put the words in order.",
+      "visual": "Preserved chunks: eating / The rabbit / is / a carrot.",
+      "accepted": "The rabbit is eating a carrot.",
+      "reveal": "The rabbit is eating a carrot. This is one complete sentence.",
+      "options": [
+        "eating",
+        "The rabbit",
+        "is",
+        "a carrot"
+      ]
+    },
+    "Q87": {
+      "id": "Q87",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "W",
+      "prompt": "Write one complete sentence about the picture.",
+      "visual": "Small bird sitting in a tree; no sentence model until reveal.",
+      "accepted": "The bird is in a tree. / A bird sits in a tree. / equivalent",
+      "reveal": "One possible sentence is: A bird sits in a tree. Check the capital and full stop.",
+      "pictures": [
+        "bird-tree"
+      ]
+    },
+    "Q88": {
+      "id": "Q88",
+      "source": "R",
+      "skill": "Mixed nouns",
+      "template": "W",
+      "prompt": "Find three nouns in this sentence.",
+      "visual": "Preserved sentence: A girl plays with a dog and a ball near a tree. All words same style.",
+      "accepted": "Any three distinct of girl, dog, ball, tree",
+      "reveal": "Girl, dog, ball and tree are naming words. Any three of these are correct.",
+      "display": "A girl plays with a dog and a ball near a tree."
+    },
+    "Q89": {
+      "id": "Q89",
+      "source": "R",
+      "skill": "Mixed verbs",
+      "template": "V",
+      "prompt": "Which word is the action word?",
+      "visual": "Preserved sentence: The kitten drinks milk. A. kitten; B. drinks; C. milk.",
+      "accepted": "B. drinks",
+      "reveal": "Drinks is the action word.",
+      "display": "The kitten drinks milk.",
+      "options": [
+        "A. kitten",
+        "B. drinks",
+        "C. milk"
+      ]
+    },
+    "Q90": {
+      "id": "Q90",
+      "source": "R",
+      "skill": "Mixed vowels",
+      "template": "V",
+      "prompt": "Which letter is the vowel in CAP?",
+      "visual": "CAP; A. c; B. p; C. a.",
+      "accepted": "C. a",
+      "reveal": "C, a, p. A is the vowel in cap.",
+      "display": "CAP",
+      "options": [
+        "A. c",
+        "B. p",
+        "C. a"
+      ]
+    },
+    "Q91": {
+      "id": "Q91",
+      "source": "E",
+      "skill": "Mixed phonics",
+      "template": "V",
+      "prompt": "Which letter pair does GRAPES begin with?",
+      "visual": "Unlabelled grapes; A. B b; B. G g; C. M m.",
+      "accepted": "B. G g",
+      "reveal": "Grapes begins with /g/. G g.",
+      "pictures": [
+        "grapes"
+      ],
+      "options": [
+        "A. B b",
+        "B. G g",
+        "C. M m"
+      ]
+    },
+    "Q92": {
+      "id": "Q92",
+      "source": "E",
+      "skill": "Mixed alphabet",
+      "template": "V",
+      "prompt": "Which letter pair is missing?",
+      "visual": "P p, blank, R r; A. S s; B. O o; C. Q q.",
+      "accepted": "C. Q q",
+      "reveal": "P, Q, R. Q q is missing.",
+      "display": "P p     ___     R r",
+      "options": [
+        "A. S s",
+        "B. O o",
+        "C. Q q"
+      ]
+    },
+    "Q93": {
+      "id": "Q93",
+      "source": "E",
+      "skill": "Exam reading",
+      "template": "C",
+      "prompt": "What does Sam's cat like to eat?",
+      "visual": "TEXT ONLY: Sam has a little cat. The cat likes fish. It sleeps under the bed. A. Milk; B. Fish; C. Apples.",
+      "accepted": "B. Fish",
+      "reveal": "Sam’s cat likes fish. That is what the story says.",
+      "display": "Sam has a little cat. The cat likes fish. It sleeps under the bed.",
+      "options": [
+        "A. Milk",
+        "B. Fish",
+        "C. Apples"
+      ]
+    },
+    "Q94": {
+      "id": "Q94",
+      "source": "E",
+      "skill": "Exam grammar",
+      "template": "V",
+      "prompt": "Which word is the verb (action word)?",
+      "visual": "The rabbit eats a carrot. A. rabbit; B. carrot; C. eats. No food or action emoji.",
+      "accepted": "C. eats",
+      "reveal": "Eats is the verb. It tells what the rabbit does.",
+      "display": "The rabbit eats a carrot.",
+      "options": [
+        "A. rabbit",
+        "B. carrot",
+        "C. eats"
+      ]
+    },
+    "S1-Q01": {
+      "id": "S1-Q01",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What colour is Ben the rabbit?",
+      "visual": "",
+      "accepted": "white",
+      "reveal": "Ben is a little white rabbit.",
+      "story": "S1",
+      "evidence": [
+        "Ben is a little white rabbit."
+      ]
+    },
+    "S1-Q02": {
+      "id": "S1-Q02",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Where does Ben live?",
+      "visual": "",
+      "accepted": "garden / in a garden",
+      "reveal": "Ben lives in a garden.",
+      "story": "S1",
+      "evidence": [
+        "He lives in a garden."
+      ]
+    },
+    "S1-Q03": {
+      "id": "S1-Q03",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What does Ben like to eat?",
+      "visual": "",
+      "accepted": "carrots / carrot",
+      "reveal": "Ben likes to eat carrots.",
+      "story": "S1",
+      "evidence": [
+        "Ben likes to eat carrots."
+      ]
+    },
+    "S1-Q04": {
+      "id": "S1-Q04",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "When does Ben hop near the big tree?",
+      "visual": "",
+      "accepted": "every morning / in the morning",
+      "reveal": "Every morning, Ben hops near a big tree.",
+      "story": "S1",
+      "evidence": [
+        "Every morning, he hops near a big tree."
+      ]
+    },
+    "S1-Q05": {
+      "id": "S1-Q05",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Where does Ben sleep after playing?",
+      "visual": "",
+      "accepted": "under the tree",
+      "reveal": "Ben sleeps under the tree after playing.",
+      "story": "S1",
+      "evidence": [
+        "After playing, Ben sleeps under the tree."
+      ]
+    },
+    "S2-Q01": {
+      "id": "S2-Q01",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What is the name of Lily's puppy?",
+      "visual": "",
+      "accepted": "Max",
+      "reveal": "Lily’s puppy is named Max.",
+      "story": "S2",
+      "evidence": [
+        "His name is Max."
+      ]
+    },
+    "S2-Q02": {
+      "id": "S2-Q02",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What colour is Max's ball?",
+      "visual": "",
+      "accepted": "red",
+      "reveal": "Max’s ball is red.",
+      "story": "S2",
+      "evidence": [
+        "Max loves to play with a red ball."
+      ]
+    },
+    "S2-Q03": {
+      "id": "S2-Q03",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Where does Lily take Max every afternoon?",
+      "visual": "",
+      "accepted": "park / to the park",
+      "reveal": "Lily takes Max to the park every afternoon.",
+      "story": "S2",
+      "evidence": [
+        "Every afternoon, Lily takes Max to the park."
+      ]
+    },
+    "S2-Q04": {
+      "id": "S2-Q04",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What does Max drink after playing?",
+      "visual": "",
+      "accepted": "water",
+      "reveal": "Max drinks water after playing.",
+      "story": "S2",
+      "evidence": [
+        "Max drinks water after playing."
+      ]
+    },
+    "S2-Q05": {
+      "id": "S2-Q05",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Where do Lily and Max go after playing?",
+      "visual": "",
+      "accepted": "home / they go home",
+      "reveal": "Lily and Max go home after playing.",
+      "story": "S2",
+      "evidence": [
+        "Then they go home together."
+      ]
+    },
+    "S3-Q01": {
+      "id": "S3-Q01",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "On which day does Tom wake up early?",
+      "visual": "",
+      "accepted": "Sunday",
+      "reveal": "Tom wakes up early on Sunday.",
+      "story": "S3",
+      "evidence": [
+        "Tom wakes up early on Sunday."
+      ]
+    },
+    "S3-Q02": {
+      "id": "S3-Q02",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What colour is Tom's umbrella?",
+      "visual": "",
+      "accepted": "yellow",
+      "reveal": "Tom takes his yellow umbrella.",
+      "story": "S3",
+      "evidence": [
+        "Tom takes his yellow umbrella."
+      ]
+    },
+    "S3-Q03": {
+      "id": "S3-Q03",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What colour are Tom's boots?",
+      "visual": "",
+      "accepted": "blue",
+      "reveal": "Tom puts on his blue boots.",
+      "story": "S3",
+      "evidence": [
+        "He puts on his blue boots."
+      ]
+    },
+    "S3-Q04": {
+      "id": "S3-Q04",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Where does Tom see the little bird?",
+      "visual": "",
+      "accepted": "under a tree / under the tree",
+      "reveal": "Tom sees the little bird under a tree. The story does not say how big the tree is.",
+      "story": "S3",
+      "evidence": [
+        "On the way, he sees a little bird under a tree."
+      ]
+    },
+    "S3-Q05": {
+      "id": "S3-Q05",
+      "source": "E",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What does Tom give the bird to eat?",
+      "visual": "",
+      "accepted": "some bread / bread",
+      "reveal": "Tom gives the bird some bread.",
+      "story": "S3",
+      "evidence": [
+        "Tom gives the bird some bread."
+      ]
+    },
+    "WA-01": {
+      "id": "WA-01",
+      "source": "W",
+      "skill": "Action",
+      "template": "W",
+      "prompt": "Draw an animal that can jump.",
+      "visual": "Blank paper; no animal on screen before reveal.",
+      "accepted": "frog/rabbit or other plausible jumping animal",
+      "reveal": "A frog can jump. A rabbit can jump too. Your drawing may be different."
+    },
+    "WA-02": {
+      "id": "WA-02",
+      "source": "W",
+      "skill": "Action",
+      "template": "P",
+      "prompt": "Choose one action and show it safely.",
+      "visual": "Words: jump / run / hop; offer seated pointing or pretend movement.",
+      "accepted": "any one action or spoken choice",
+      "reveal": "You chose an action word. Each word tells something we can do.",
+      "options": [
+        "jump",
+        "run",
+        "hop"
+      ]
+    },
+    "WA-03": {
+      "id": "WA-03",
+      "source": "W",
+      "skill": "Action",
+      "template": "V",
+      "prompt": "Which animal matches walk?",
+      "visual": "Original cards: cat, fish, bird; select intended walking cat; avoid universal claims.",
+      "accepted": "cat; if open response, accept other walking animals",
+      "reveal": "A cat can walk. Other animals can walk too.",
+      "pictures": [
+        "cat",
+        "fish",
+        "bird"
+      ]
+    },
+    "WA-04": {
+      "id": "WA-04",
+      "source": "W",
+      "skill": "Preference",
+      "template": "P",
+      "prompt": "Do you like to skip?",
+      "visual": "Neutral yes/no text cards; show child holding a skipping rope at rest.",
+      "accepted": "yes or no; no score",
+      "reveal": "You can like different activities. Both answers are okay.",
+      "pictures": [
+        "rope"
+      ],
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "WA-05": {
+      "id": "WA-05",
+      "source": "W",
+      "skill": "Preference",
+      "template": "P",
+      "prompt": "Do you like to sleep?",
+      "visual": "Neutral yes/no text cards; pillow illustration.",
+      "accepted": "yes or no; no score",
+      "reveal": "Yes and no are both fine answers about what you like.",
+      "pictures": [
+        "pillow"
+      ],
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "WA-06": {
+      "id": "WA-06",
+      "source": "W",
+      "skill": "Action",
+      "template": "P",
+      "prompt": "Say or act out: I can hop.",
+      "visual": "Model sentence; seated finger hops on desk or say it.",
+      "accepted": "participation only",
+      "reveal": "I can hop. Hop is the action word.",
+      "display": "I can hop."
+    },
+    "WB-01": {
+      "id": "WB-01",
+      "source": "W",
+      "skill": "Alphabet",
+      "template": "W",
+      "prompt": "Write A a through Z z in your notebook.",
+      "visual": "Show first example A a only, then alphabet-free writing paper. Split into six visible groups after reveal; explicitly pause video.",
+      "accepted": "all 26 capital/lowercase pairs in order",
+      "reveal": "Compare your pairs with the alphabet. Check one group at a time.",
+      "display": "A a"
+    },
+    "WB-02": {
+      "id": "WB-02",
+      "source": "W",
+      "skill": "Alphabet",
+      "template": "W",
+      "prompt": "Fill the missing alphabet pairs in the first row.",
+      "visual": "A a / blank / C c / D d / blank; originally grouped worksheet row; sequentially check one gap at a time.",
+      "accepted": "B b, E e",
+      "reveal": "B b and E e. A, B, C, D, E.",
+      "options": [
+        "A a",
+        "blank",
+        "C c",
+        "D d",
+        "blank"
+      ]
+    },
+    "WB-03": {
+      "id": "WB-03",
+      "source": "W",
+      "skill": "Alphabet",
+      "template": "W",
+      "prompt": "Fill the missing alphabet pairs in the second row.",
+      "visual": "F f / blank / H h / blank / blank; one row only.",
+      "accepted": "G g, I i, J j",
+      "reveal": "F, G, H, I, J. Check each pair.",
+      "options": [
+        "F f",
+        "blank",
+        "H h",
+        "blank",
+        "blank"
+      ]
+    },
+    "WB-04": {
+      "id": "WB-04",
+      "source": "W",
+      "skill": "Alphabet",
+      "template": "W",
+      "prompt": "Fill the missing alphabet pairs in the third row.",
+      "visual": "blank / L l / blank / blank / O o.",
+      "accepted": "K k, M m, N n",
+      "reveal": "K, L, M, N, O. Check each pair.",
+      "options": [
+        "blank",
+        "L l",
+        "blank",
+        "blank",
+        "O o"
+      ]
+    },
+    "WB-05": {
+      "id": "WB-05",
+      "source": "W",
+      "skill": "Alphabet",
+      "template": "W",
+      "prompt": "Fill the missing alphabet pairs in the fourth row.",
+      "visual": "blank / Q q / blank / blank / T t.",
+      "accepted": "P p, R r, S s",
+      "reveal": "P, Q, R, S, T. Check each pair.",
+      "options": [
+        "blank",
+        "Q q",
+        "blank",
+        "blank",
+        "T t"
+      ]
+    },
+    "WB-06": {
+      "id": "WB-06",
+      "source": "W",
+      "skill": "Alphabet",
+      "template": "W",
+      "prompt": "Fill the missing alphabet pairs in the fifth row.",
+      "visual": "blank / V v / blank / blank / Y y.",
+      "accepted": "U u, W w, X x",
+      "reveal": "U, V, W, X, Y. Check each pair.",
+      "options": [
+        "blank",
+        "V v",
+        "blank",
+        "blank",
+        "Y y"
+      ]
+    },
+    "WB-07": {
+      "id": "WB-07",
+      "source": "W",
+      "skill": "Alphabet",
+      "template": "V",
+      "prompt": "Which letter pair comes after Y y?",
+      "visual": "Y y / blank; no distractors.",
+      "accepted": "Z z",
+      "reveal": "Y, Z. Z z is the last pair.",
+      "options": [
+        "Y y",
+        "blank"
+      ]
+    },
+    "WB-08": {
+      "id": "WB-08",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of monkey.",
+      "visual": "Unlabelled monkey; two blanks.",
+      "accepted": "M m",
+      "reveal": "Monkey starts with /m/. M m.",
+      "pictures": [
+        "monkey"
+      ]
+    },
+    "WB-09": {
+      "id": "WB-09",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of boat.",
+      "visual": "Unlabelled boat; two blanks.",
+      "accepted": "B b",
+      "reveal": "Boat starts with /b/. B b.",
+      "pictures": [
+        "boat"
+      ]
+    },
+    "WB-10": {
+      "id": "WB-10",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of sun.",
+      "visual": "Unlabelled sun; two blanks.",
+      "accepted": "S s",
+      "reveal": "Sun starts with /s/. S s.",
+      "pictures": [
+        "sun"
+      ]
+    },
+    "WB-11": {
+      "id": "WB-11",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of snail.",
+      "visual": "Unlabelled snail; two blanks.",
+      "accepted": "S s",
+      "reveal": "Snail starts with /s/, just like sun. S s.",
+      "pictures": [
+        "snail"
+      ]
+    },
+    "WB-12": {
+      "id": "WB-12",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of dog.",
+      "visual": "Unlabelled dog; two blanks.",
+      "accepted": "D d",
+      "reveal": "Dog starts with /d/. D d.",
+      "pictures": [
+        "dog"
+      ]
+    },
+    "WB-13": {
+      "id": "WB-13",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of hat.",
+      "visual": "Unlabelled hat; two blanks.",
+      "accepted": "H h",
+      "reveal": "Hat starts with /h/. H h.",
+      "pictures": [
+        "hat"
+      ]
+    },
+    "WB-14": {
+      "id": "WB-14",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of grapes.",
+      "visual": "Unlabelled grapes; two blanks.",
+      "accepted": "G g",
+      "reveal": "Grapes starts with /g/. G g.",
+      "pictures": [
+        "grapes"
+      ]
+    },
+    "WB-15": {
+      "id": "WB-15",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of elephant.",
+      "visual": "Unlabelled elephant; two blanks.",
+      "accepted": "E e",
+      "reveal": "Elephant starts with short e. E e.",
+      "pictures": [
+        "elephant"
+      ]
+    },
+    "WB-16": {
+      "id": "WB-16",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of igloo.",
+      "visual": "Unlabelled igloo; two blanks.",
+      "accepted": "I i",
+      "reveal": "Igloo starts with short i. I i.",
+      "pictures": [
+        "igloo"
+      ]
+    },
+    "WB-17": {
+      "id": "WB-17",
+      "source": "W",
+      "skill": "Phonics",
+      "template": "W",
+      "prompt": "Write the capital and small letter at the start of fish.",
+      "visual": "Unlabelled fish; two blanks.",
+      "accepted": "F f",
+      "reveal": "Fish starts with /f/. F f.",
+      "pictures": [
+        "fish"
+      ]
+    },
+    "WB-18": {
+      "id": "WB-18",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "W",
+      "prompt": "Write the five vowel letters.",
+      "visual": "Five blanks; no visible vowel legend.",
+      "accepted": "a e i o u; uppercase equivalent for identification",
+      "reveal": "A, E, I, O, U. These are the five vowel letters we are learning.",
+      "display": "___   ___   ___   ___   ___"
+    },
+    "WB-19": {
+      "id": "WB-19",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in CAP?",
+      "visual": "Plain text cap; original vector picture of cap may be shown with no letter highlight. No choices needed.",
+      "accepted": "a",
+      "reveal": "A is the vowel letter in cap.",
+      "display": "cap"
+    },
+    "WB-20": {
+      "id": "WB-20",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in DOG?",
+      "visual": "Plain text dog; original vector picture of dog may be shown with no letter highlight. No choices needed.",
+      "accepted": "o",
+      "reveal": "O is the vowel letter in dog.",
+      "display": "dog"
+    },
+    "WB-21": {
+      "id": "WB-21",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in SUN?",
+      "visual": "Plain text sun; original vector picture of sun may be shown with no letter highlight. No choices needed.",
+      "accepted": "u",
+      "reveal": "U is the vowel letter in sun.",
+      "display": "sun"
+    },
+    "WB-22": {
+      "id": "WB-22",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in PEN?",
+      "visual": "Plain text pen; original vector picture of pen may be shown with no letter highlight. No choices needed.",
+      "accepted": "e",
+      "reveal": "E is the vowel letter in pen.",
+      "display": "pen"
+    },
+    "WB-23": {
+      "id": "WB-23",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in POT?",
+      "visual": "Plain text pot; original vector picture of pot may be shown with no letter highlight. No choices needed.",
+      "accepted": "o",
+      "reveal": "O is the vowel letter in pot.",
+      "display": "pot"
+    },
+    "WB-24": {
+      "id": "WB-24",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in STAR?",
+      "visual": "Plain text star; original vector picture of star may be shown with no letter highlight. No choices needed.",
+      "accepted": "a",
+      "reveal": "A is the vowel letter in star.",
+      "display": "star"
+    },
+    "WB-25": {
+      "id": "WB-25",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in RING?",
+      "visual": "Plain text ring; original vector picture of ring may be shown with no letter highlight. No choices needed.",
+      "accepted": "i",
+      "reveal": "I is the vowel letter in ring.",
+      "display": "ring"
+    },
+    "WB-26": {
+      "id": "WB-26",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "V",
+      "prompt": "Which letter is the vowel in BALL?",
+      "visual": "Plain text ball; original vector picture of ball may be shown with no letter highlight. No choices needed.",
+      "accepted": "a",
+      "reveal": "A is the vowel letter in ball.",
+      "display": "ball"
+    },
+    "WB-27": {
+      "id": "WB-27",
+      "source": "W",
+      "skill": "Vowel",
+      "template": "W",
+      "prompt": "Find the five vowel letters in the grid.",
+      "visual": "Exact grid: b o e h / a f k t / i j m u. Keep row order; one multi-answer task; neutral equal tiles.",
+      "accepted": "a, e, i, o, u in any order",
+      "reveal": "A, E, I, O, U. Check your five choices.",
+      "display": "b   o   e   h\na   f   k   t\ni   j   m   u"
+    },
+    "T-01": {
+      "id": "T-01",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "W",
+      "prompt": "Write a sentence about a child holding an umbrella.",
+      "visual": "Original child under umbrella; no printed answer.",
+      "accepted": "Any grammatical supported sentence",
+      "reveal": "One possible sentence is: The child has an umbrella.",
+      "pictures": [
+        "umbrella"
+      ]
+    },
+    "T-02": {
+      "id": "T-02",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "J",
+      "prompt": "Choose a or an to finish the sentence.",
+      "visual": "I see ___ apple. Cards: a / an; no model during wait.",
+      "accepted": "an",
+      "reveal": "I see an apple. We use an before a vowel sound in this example.",
+      "display": "I see ___ apple.",
+      "options": [
+        "a",
+        "an"
+      ]
+    },
+    "T-03": {
+      "id": "T-03",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "J",
+      "prompt": "Choose a or an to finish the sentence.",
+      "visual": "I see ___ dog. Cards: a / an.",
+      "accepted": "a",
+      "reveal": "I see a dog. We use a before a consonant sound in this example.",
+      "display": "I see ___ dog.",
+      "options": [
+        "a",
+        "an"
+      ]
+    },
+    "T-04": {
+      "id": "T-04",
+      "source": "O",
+      "skill": "Picture",
+      "template": "W",
+      "prompt": "Write a sentence about what the children are doing.",
+      "visual": "Two children playing together with a ball.",
+      "accepted": "The children are playing. / equivalent",
+      "reveal": "One possible sentence is: The children are playing.",
+      "pictures": [
+        "children-ball"
+      ]
+    },
+    "T-05": {
+      "id": "T-05",
+      "source": "O",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Why does Tom take an umbrella?",
+      "visual": "Rainy Day passage only, unchanged. No picture, weather sound or hint.",
+      "accepted": "because it is raining / to stay dry",
+      "reveal": "It is raining. Tom takes an umbrella to help stay dry. This is a reason we can work out from the story.",
+      "story": "S3",
+      "evidence": [
+        "He looks outside and sees rain.",
+        "Tom takes his yellow umbrella."
+      ]
+    },
+    "T-06": {
+      "id": "T-06",
+      "source": "O",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What happens just before Lily and Max go home?",
+      "visual": "Lily and Her Puppy passage only, unchanged.",
+      "accepted": "Max drinks water after playing / he drinks water",
+      "reveal": "Max drinks water. Then they go home together.",
+      "story": "S2",
+      "evidence": [
+        "Max drinks water after playing.",
+        "Then they go home together."
+      ]
+    },
+    "T-07": {
+      "id": "T-07",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "W",
+      "prompt": "Write a complete sentence about where Ben sleeps.",
+      "visual": "Little Rabbit passage only; ask sentence writing, not score as new comprehension.",
+      "accepted": "Ben sleeps under the tree. / equivalent",
+      "reveal": "One possible sentence is: Ben sleeps under the tree.",
+      "story": "S1",
+      "evidence": [
+        "After playing, Ben sleeps under the tree."
+      ]
+    },
+    "T-08": {
+      "id": "T-08",
+      "source": "O",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Why might Max drink water after playing?",
+      "visual": "Lily and Her Puppy passage only, unchanged.",
+      "accepted": "he may be thirsty / to get a drink after exercise; reasonable inference",
+      "reveal": "He may be thirsty after playing. The story tells us he drinks water; it does not say exactly how he feels.",
+      "story": "S2",
+      "evidence": [
+        "Max drinks water after playing."
+      ]
+    },
+    "T-09": {
+      "id": "T-09",
+      "source": "O",
+      "skill": "Sentence",
+      "template": "W",
+      "prompt": "Write one sentence to tell what Tom does for the bird.",
+      "visual": "Rainy Day passage only; no model or illustration during response.",
+      "accepted": "Tom gives the bird some bread. / equivalent",
+      "reveal": "One possible sentence is: Tom gives the bird some bread.",
+      "story": "S3",
+      "evidence": [
+        "Tom gives the bird some bread."
+      ]
+    },
+    "T-10": {
+      "id": "T-10",
+      "source": "O",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What colour is Sara’s watering can?",
+      "visual": "Original transfer passage S4; plain text.",
+      "accepted": "green",
+      "reveal": "Sara’s watering can is green.",
+      "story": "S4",
+      "evidence": [
+        "Sara has a small green watering can."
+      ]
+    },
+    "T-11": {
+      "id": "T-11",
+      "source": "O",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "When does Sara go to the garden?",
+      "visual": "S4 plain text.",
+      "accepted": "after breakfast",
+      "reveal": "Sara goes to the garden after breakfast.",
+      "story": "S4",
+      "evidence": [
+        "She goes to the garden after breakfast."
+      ]
+    },
+    "T-12": {
+      "id": "T-12",
+      "source": "O",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Where does Sara put the watering can?",
+      "visual": "S4 plain text.",
+      "accepted": "beside the door / next to the door",
+      "reveal": "Sara puts the can beside the door.",
+      "story": "S4",
+      "evidence": [
+        "She puts the can beside the door."
+      ]
+    },
+    "T-13": {
+      "id": "T-13",
+      "source": "O",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "What does Sara do after she puts the can beside the door?",
+      "visual": "S4 plain text.",
+      "accepted": "washes her hands",
+      "reveal": "Then Sara washes her hands.",
+      "story": "S4",
+      "evidence": [
+        "Then Sara washes her hands."
+      ]
+    },
+    "T-14": {
+      "id": "T-14",
+      "source": "O",
+      "skill": "Reading",
+      "template": "C",
+      "prompt": "Why might Sara water the plant?",
+      "visual": "S4 plain text.",
+      "accepted": "the soil is dry / the plant needs water",
+      "reveal": "The soil is dry. Sara may water the plant to help it grow. We can work out this reason.",
+      "story": "S4",
+      "evidence": [
+        "A plant has dry soil.",
+        "Sara pours water onto the soil."
+      ]
+    }
+  },
+  "stories": {
+    "S1": [
+      "Ben is a little white rabbit.",
+      "He lives in a garden.",
+      "Ben likes to eat carrots.",
+      "Every morning, he hops near a big tree.",
+      "After playing, Ben sleeps under the tree."
+    ],
+    "S2": [
+      "Lily has a small brown puppy.",
+      "His name is Max.",
+      "Max loves to play with a red ball.",
+      "Every afternoon, Lily takes Max to the park.",
+      "Max drinks water after playing.",
+      "Then they go home together."
+    ],
+    "S3": [
+      "Tom wakes up early on Sunday.",
+      "He looks outside and sees rain.",
+      "Tom takes his yellow umbrella.",
+      "He puts on his blue boots.",
+      "On the way, he sees a little bird under a tree.",
+      "Tom gives the bird some bread.",
+      "The bird eats the bread happily."
+    ],
+    "S4": [
+      "Sara has a small green watering can.",
+      "She goes to the garden after breakfast.",
+      "A plant has dry soil.",
+      "Sara pours water onto the soil.",
+      "She puts the can beside the door.",
+      "Then Sara washes her hands."
+    ]
+  }
+}
