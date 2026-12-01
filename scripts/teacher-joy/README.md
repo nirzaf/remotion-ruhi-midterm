@@ -2,20 +2,13 @@
 
 The 14 chapters and 156 activities live in `src/teacher-joy/content.json`. The chapter list, stories, and verbatim scripts come from the supplied atomic production specification. The content import extracts the teaching tables without importing the private learner profile.
 
-## Build
+## Local preview and delivery
 
-1. Install the repository dependencies with the pinned Bun workflow. All Remotion packages use 4.0.547.
-2. Create a Python 3.12 virtual environment and install `kokoro-onnx==0.6.1`, `onnxruntime==1.23.2`, `soundfile`, `scipy`, `faster-whisper`, and `imageio-ffmpeg`.
-3. Place the official Kokoro v1.0 ONNX model and voice bank in `%LOCALAPPDATA%/TeacherJoyModels` as `kokoro.onnx` and `voices.bin`. Run `python scripts/teacher-joy/narrate.py` with the environment from step 2. On Windows, install the Visual C++ runtime or point `TEACHER_JOY_DLL_DIR` at its x64 DLL directory.
-4. Run `python scripts/teacher-joy/align.py` for local Whisper alignment. Set `TEACHER_JOY_WHISPER_MODEL=base.en` for a refinement pass. Export chapter and master WebVTT with `bun scripts/teacher-joy/word-captions.ts`. Unmatched words remain in phrase-level captions.
-5. Run `bun scripts/teacher-joy/check.ts --all`, `bun run teacher-joy:documents`, and `bun run teacher-joy:render`. The export script supports `TEACHER_JOY_FFMPEG`, `TEACHER_JOY_FFPROBE`, and `TEACHER_JOY_CHROME` when those executables are external. On this Windows setup, `scripts/teacher-joy/render-as-ready.ps1` uses the isolated Python environment's FFmpeg and renders each chapter once the narration is ready.
-6. Preview with `bun run teacher-joy:studio`. Chapter compositions use frame-exact phases. The export uses Remotion PNGs at each visual change and emits frame-matched 1080p30 H.264/AAC with BT.709 metadata.
+Use `bun run teacher-joy:preview` to render a 10-second 540p smoke test. The clip is saved to `teacher-joy-delivery/preview/TeacherJoy_E01_smoke.mp4`. Use Remotion Studio to inspect a different lesson or move the preview frame range to the part you changed.
 
-Generated output is in `teacher-joy-delivery`. The `parent` folder contains the answer key and observation sheet. The `work` folder contains intermediary PNG frames, mix WAVs and render metadata. Render intermediates and local narration WAVs are ignored by Git.
+Local playback needs narration assets. Install the repository dependencies with Bun and prepare the Kokoro model and local WAVs if they are missing. The narration script accepts `TEACHER_JOY_MODELS_DIR`, and on Windows the default model location is `%LOCALAPPDATA%/TeacherJoyModels`. Install the required Python packages from the render workflow. Windows also needs the Visual C++ runtime.
 
-## GitHub Actions
-
-Each push to main starts the Render Teacher Joy workflow and renders from that commit. The workflow regenerates Kokoro narration and Whisper captions, verifies all 14 chapter videos and the master, and uploads the videos, captions, thumbnails, and verification files as a workflow artifact. It also supports manual runs from the Actions tab.
+After checking the short clip, commit and push to main. GitHub Actions generates the full Teacher Joy package for that commit, including Kokoro narration, Whisper captions, all 14 chapter MP4s, and the continuous master. Download the verified package from that run in the Actions tab. The artifact, master MP4, and matching master subtitles use the course name, short commit SHA, run ID, and attempt number. Per-chapter files retain E01 through E14 inside each artifact.
 
 ## Production sources
 

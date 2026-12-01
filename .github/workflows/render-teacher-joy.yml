@@ -93,10 +93,20 @@ jobs:
           bun scripts/teacher-joy/verify-media.ts
           bun scripts/teacher-joy/check-delivery.ts
 
+      - name: Name the verified master and its captions
+        id: output-name
+        shell: bash
+        run: |
+          name="TeacherJoy_Class1_English_Adventure_${GITHUB_SHA:0:12}_run${GITHUB_RUN_ID}_attempt${GITHUB_RUN_ATTEMPT}"
+          for extension in mp4 srt vtt; do
+            mv "teacher-joy-delivery/EnglishAdventureMaster.$extension" "teacher-joy-delivery/$name.$extension"
+          done
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
       - name: Upload the video package
         uses: actions/upload-artifact@v4
         with:
-          name: teacher-joy-video-${{ github.run_id }}-${{ github.run_attempt }}
+          name: ${{ steps.output-name.outputs.name }}
           if-no-files-found: error
           retention-days: 14
           compression-level: 0
